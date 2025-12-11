@@ -1,0 +1,41 @@
+Hier sind die extrahierten Daten aus dem Dokument:
+
+1. **Kopfzeile:**
+   - Institution: Sparda-Bank
+   - Filiale: Sparda-Bank Hessen eG
+   - Rückfragen: 069/7537-0
+   - Kunden-Nr.: (nicht angegeben)
+   - Erstellungsdatum: 09.02.2021
+
+2. **Adressinformationen:**
+   - Sparda-Bank Hessen eG
+   - Postf. 111732
+   - 60052 Frankfurt
+   - Premiumadresse: P
+   - BE 2FFF C310 67 F006 BC40
+   - DV 02.21 0,80 Deutsche Post
+
+3. **Empfänger:**
+   - Frau Maria Mustermann
+   - Musterallee 1
+   - 54321 Musterdorf
+
+4. **Steuerbescheinigung:**
+   - Bescheinigung für alle Privatkonten und/oder -depots
+   - Für Frau Maria Mustermann
+   - Kalenderjahr 2020
+
+5. **Angaben zur Steuerbescheinigung:**
+   - Höhe der Kapitalerträge
+     - Zeile 7 Anlage KAP: 19,50 EUR
+   - Kapitalerträge
+     - Zeile 37 Anlage KAP: 4,68 EUR
+   - Solidaritätszuschlag
+     - Zeile 38 Anlage KAP: 0,26 EUR
+
+6. **Allgemeiner Hinweis:**
+   - Sind Sie bereits an das Finanzamt abgeführt.
+
+7. **Fußzeile:**
+   - Diese Bescheinigung ist maschinell erstellt und wird nicht unterschrieben.
+   - Seite 1 von 1

@@ -1,0 +1,53 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Absender:**
+- Inh. Dirk Winkler
+- Zimmerstraße 51
+- 63165 Mühlheim am Main
+- Tel. 06108-7969960
+- Tel. 069-833989
+- www.boehm-schreinerei-glaserei.de
+- info@boehm-schreinerei-glaserei.de
+
+**Empfänger:**
+- Herr Max Mustermann
+- Musterstraße 1
+- 12345 Musterstadt
+
+**Rechnung:**
+- Nr. 23 / 336
+- Datum: 18.12.2023
+- 2 Jahre Aufbewahrungsfrist
+
+**Rechnungseinzelpositionen:**
+1. Pos.: 1
+   - Anzahl: 1
+   - Betr.: RUKU-Kipptor:
+     - Montagearbeiten vom 05.12. – 15.12.2023:
+       - Garagentor überprüft, Motor defekt.
+       - Neuen Antrieb geliefert, montiert und eingestellt.
+       - Antrieb RB 310
+       - In dem Preis ist die Arbeitszeit, in Höhe von 250,00 € netto, enthalten.
+   - Einzelpreis: 796,00 €
+   - Gesamtpreis: 796,00 €
+
+**Zusammenfassung:**
+- Netto-Wert: 796,00 €
+- MwSt. 19 %: 151,24 €
+- Rechnungsbetrag: 947,24 €
+
+**Bankverbindungen:**
+- Sparkasse Offenbach
+- IBAN: DE07 5055 0020 0000 0533 76
+- Swift-BIC: HELADEF1OFF
+
+**Weitere Informationen:**
+- Freistellung lt. Finanzamt Offenbach (Stadt), gemäß § 48 b, Abs. 1, Satz 1 des EStG, # 2844000012236
+- Steuer Nr. 044 882 02505
+- Handelsregister: 5 HRA 9531
+
+**Zahlungsbedingungen:**
+- Zahlbar innerhalb 10 Tagen rein Netto ohne jeden Abzug
+
+**Seitenzahl:**
+- Seite:

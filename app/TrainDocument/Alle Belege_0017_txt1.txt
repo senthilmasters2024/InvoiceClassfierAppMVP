@@ -1,0 +1,61 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Dokumentinformationen:**
+- Ort und Datum: Zürich, 05.04.2024
+- Kundennummer: 0157965
+- Name: Frau Maria Mustermann
+- Titel: Zusammenfassung der Einkünfte aus Kapitalvermögen in EUR - KAP 2023
+- Seitenzahlangabe: Seite 1/11
+
+**Tabellen:**
+
+1. **Kapitalerträge, die dem inländischen Steuerabzug unterliegen haben:**
+   - Zelle wie in der KAP vorgegeben: 7
+   - Bezeichnung: Kapitalerträge
+   - Einnahmen: 0,00
+
+2. **Kapitalerträge, die nicht dem inländischen Steuerabzug unterliegen haben:**
+   - Zelle wie in der KAP vorgegeben: 18
+     - Bezeichnung: Inländische Kapitalerträge (ohne Beträge laut Zeilen 24 bis 26)
+     - Einnahmen: 0,00
+   - Zelle wie in der KAP vorgegeben: 19
+     - Bezeichnung: Ausländische Kapitalerträge (ohne Beträge laut Zeilen 24, 25 und 50)
+     - Einnahmen: 10.292,38
+   - Zelle wie in der KAP vorgegeben: 20
+     - Bezeichnung: In den Zeilen 18 und 19 enthaltene Gewinne aus Aktienveräußerungen i. S. d. § 20 Abs. 2 Satz 1 Nr. 1 EStG
+     - Einnahmen: 0,00
+   - Zelle wie in der KAP vorgegeben: 21
+     - Bezeichnung: In den Zeilen 18 und 19 enthaltene Einkünfte aus Stillhalterprämien und Gewinne aus Termingeschäften
+     - Einnahmen: 0,00
+   - Zelle wie in der KAP vorgegeben: 22
+     - Bezeichnung: In den Zeilen 18 und 19 enthaltene Verluste ohne Verluste aus der Veräußerung von Aktien
+     - Einnahmen: 2.582,75
+   - Zelle wie in der KAP vorgegeben: 23
+     - Bezeichnung: In den Zeilen 18 und 19 enthaltene Verluste aus der Veräußerung von Aktien i. S. d. § 20 Abs. 2 Satz 1 Nr. 1 EStG
+     - Einnahmen: 0,00
+   - Zelle wie in der KAP vorgegeben: 24
+     - Bezeichnung: Verluste aus Termingeschäften
+     - Einnahmen: 0,00
+   - Zelle wie in der KAP vorgegeben: 25
+     - Bezeichnung: Verluste aus der ganzen oder teilweisen Uneinbringlichkeit einer Kapitalforderung, Ausbuchung, Übertragung wertlos gewordener Wirtschaftsgüter i. S. d. § 20 Abs. 1 EStG oder aus einem sonstigen Ausfall von Wirtschaftsgütern i. S. d. § 20 Abs. 1 EStG
+     - Einnahmen: 0,00
+
+3. **Steuerabzugsbeträge zu Erträgen in den Zeilen 7 bis 25 und zu Investmenterträgen lt. Anlage KAP-INV:**
+   - Zelle wie in der KAP vorgegeben: 37
+     - Bezeichnung: Kapitalertragsteuer
+     - Einnahmen: 0,00
+   - Zelle wie in der KAP vorgegeben: 38
+     - Bezeichnung: Solidaritätszuschlag
+     - Einnahmen: 0,00
+   - Zelle wie in der KAP vorgegeben: 39
+     - Bezeichnung: Kirchensteuer zur Kapitalertragsteuer
+     - Einnahmen: 0,00
+   - Zelle wie in der KAP vorgegeben: 40
+     - Bezeichnung: Angerechnete ausländische Steuern
+     - Einnahmen: 0,00
+   - Zelle wie in der KAP vorgegeben: 41
+     - Bezeichnung: Anrechenbare noch nicht angerechnete ausländische Steuern
+     - Einnahmen: 1.931,27
+   - Zelle wie in der KAP vorgegeben: 42
+     - Bezeichnung: Fiktive ausländische Quellensteuer (nicht in den Zeilen 40 und / oder 41 enthalten)
+     - Einnahmen: 0,00

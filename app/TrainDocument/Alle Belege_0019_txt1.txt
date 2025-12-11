@@ -1,0 +1,44 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Dokumentinformationen:**
+- Seitenzahl: Seite 1
+
+**Steuerbescheinigung für:**
+- Frau Maria Mustermann
+
+**Bescheinigung für das Kalenderjahr:**
+- 2023
+
+**Tabelle: Angaben zur Steuerbescheinigung**
+
+1. **Spaltenüberschriften:**
+   1. Bezeichnung
+   2. Betrag in EUR
+   3. Anlage KAP zur Einkommensteuererklärung
+
+2. **Inhalt der Tabelle:**
+   - Höhe der Kapitalerträge: 5.906,61 EUR, KAP: Zeile 7
+   - davon: Gewinne aus der Veräußerung bestandsgeschützter Alt-Anteile im Sinne des § 56 Abs. 6 Satz 1 Nr. 2 InvStG (nach Teilfreistellung): 0,00 EUR, KAP: Zeile 10
+   - Ersatzbemessungsgrundlage im Sinne des § 43a Abs. 2 Satz 7, 10, 13 und 14 EStG nach Teilfreistellung und im Sinne des § 56 Abs. 3 Satz 4 InvStG: 0,00 EUR, KAP: Zeile 11
+   - Höhe des nicht ausgeglichenen Verlustes ohne Verlust aus der Veräußerung von Aktien: 0,00 EUR, KAP: Zeile 12
+   - Höhe des nicht ausgeglichenen Verlustes aus der Veräußerung von Aktien im Sinne des § 20 Abs. 2 Satz 1 Nr. 1 EStG: 0,00 EUR, KAP: Zeile 13
+   - Höhe des in Anspruch genommenen Sparer-Pauschbetrages: 0,00 EUR, KAP: Zeile 16 oder 17
+   - Kapitalertragsteuer: 1.444,17 EUR, KAP: Zeile 37
+   - Solidaritätszuschlag: 79,37 EUR, KAP: Zeile 38
+   - Kirchensteuer zur Kapitalertragsteuer Evangelische Kirche in Hessen und Nassau: 129,88 EUR, KAP: Zeile 39
+   - Summe der angerechneten ausländischen Steuer: 0,00 EUR, KAP: Zeile 40
+   - Summe der anrechenbaren noch nicht angerechneten ausländischen Steuer: 0,00 EUR, KAP: Zeile 41
+   - nur nachrichtlich: Bei Veräußerung/Rückgabe von vor dem 1. Januar 2018 erworbenen Anteilen an ausländischen Investmentfonds (Alt-Anteile im Sinne des § 56 Abs. 2 Satz 1 InvStG): Summe der als zugeflossen geltenden, noch nicht dem Steuerabzug unterworfenen Erträge aus Anteilen an ausländischen Investmentfonds im Sinne des § 7 Abs. 1 Satz 1 Nr. 3 InvStG 2004 in Verbindung mit § 56 Abs. 3 Satz 6 InvStG: 0,00 EUR
+
+**Kontaktdaten:**
+- DekaBank
+  - Depotservice
+  - Telefon: (0 69) 71 47 - 6 52
+  - Telefax: (0 69) 25 46 - 24 83
+  - www.deka.de
+- Deutsche Girozentrale
+  - DekaBank Depot
+  - 60625 Frankfurt
+- Finanzgruppe
+  - Handelsregister: Amtsgericht Frankfurt am Main, HRA 16068
+  - USt-Id-Nr.: DE 114103563

@@ -1,0 +1,62 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Kopfzeile:**
+- Dr. Leber Datentechnik GmbH
+- Zugelassen zur ärztlichen Liquidation vom Oberlandesgericht Frankfurt a. M.
+- Rechnungs-Nr.: H230061364
+- Rechnungsdatum: 16.06.2023
+- Bitte bei Zahlung stets Rechnungs-Nr. angeben!
+- Wir erlauben uns im Auftrag von Arzt A:
+  - Laborarztpraxis
+  - Rhein-Main MVZ GbR
+  - Berner Straße 117
+  - 60437 Frankfurt a. M.
+  - und Arzt B:
+    - Dr. med. B. Bechstein
+    - FÄ für Innere Medizin
+- Für die Patientin / den Patienten:
+  - HUNDERTMARK DORIS
+  - geboren am: 31.05.2023 / Labor-Nr.: 085590408
+  - folgende Leistungen nach GOÄ zu liquidieren.
+
+**Adresse:**
+- Dr. Leber Datentechnik GmbH, Falkenring 8, 63454 Hanau
+- Herrn
+- Max Mustermann
+- Musterstraße 1
+- 12345 Musterstadt
+
+**Seitenzahlangabe:**
+- Seite: 1 / 1
+
+**Zahlungsinformation:**
+1. Kontoinhaber: Dr. Leber Datentechnik GmbH
+2. IBAN: DE73 5005 0201 0200 3547 52
+3. BIC: HELADEF1822
+4. Betrag: 52,92 €
+5. Verwendungszweck: Rech.-Nr. H230061364 vom 16.06.2023
+
+**Leistungstabelle:**
+
+| Arzt | Ziffer | Leistung                     | Faktor | Betrag |
+|------|--------|-------------------------------|--------|--------|
+| B    | 1      | Beratung (auch telefonisch)   | 2,3    | 10,72  |
+| B    | 3595H1 | SGPT-Transaminase             | 1,15   | 2,68   |
+| B    | 3594H1 | SGOT-Transaminase             | 1,15   | 2,68   |
+| B    | 3592H1 | Gamma-GT                     | 1,15   | 2,68   |
+| A    | 4140   | B12 (Vitamin B12)             | 1,00   | 14,57  |
+| A    | 4138   | 25-OH-Vitamin D               | 0,7    | 19,59  |
+
+**Gesamtsumme:** 52,92 €
+
+**Fußzeile:**
+- Fremdleistung, die Liquidation erfolgt durch das beauftragte Speziallabor
+- Dr. Leber Datentechnik GmbH
+  - Sitz: Hanau
+  - Falkenring 8
+  - 63454 Hanau
+  - Handelsregister Hanau HRB 6546
+  - USt-ID DE203372965
+  - Geschäftsführer: RA Martin Leber
+  - fon: 06181-990210
+  - fax: 06181-990211

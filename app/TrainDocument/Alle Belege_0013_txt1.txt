@@ -1,0 +1,60 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Absender:**
+- Union Investment Service Bank AG
+- 60621 Frankfurt am Main
+
+**Empfänger:**
+- Frau Maria Mustermann
+- Musterallee 1
+- 54321 Musterdorf
+
+**Beratung durch:**
+- Frankfurter Volksbank Rhein/Main eG
+
+**Kundenservice:**
+- Union Investment - Kundenservice
+- Telefon: 069 2567-2075
+- E-Mail: privatfonds@union-investment.de
+
+**Depotinformationen:**
+- UnionDepot: 91682674
+- Depotinhaberin: Frau Maria Mustermann
+- Datum: 31. Dezember 2023
+
+**Steuerbescheinigung:**
+- Bescheinigung für alle Privatkonten und/oder -depots
+- Für den oben genannten Depotinhaber werden für das Kalenderjahr 2023 folgende Angaben bescheinigt:
+
+1. **Höhe der Kapitalerträge**
+   - 2.553,48 EUR
+
+2. **Höhe des in Anspruch genommenen Sparer-Pauschbetrages**
+   - 0,00 EUR
+
+3. **Kapitalertragsteuer**
+   - 624,34 EUR
+
+4. **Solidaritätszuschlag**
+   - 34,30 EUR
+
+5. **Kirchensteuer zur Kapitalertragsteuer**
+   - 56,15 EUR
+   - Evangelische Kirche in Hessen und Nassau
+
+**Freiwillige Zusatzinformationen:**
+- Die Union Investment Service Bank AG führt Kapitalertragsteuer (Abgeltungsteuer) an das Finanzamt Frankfurt am Main V unter der Steuernummer 047 221 47945 ab.
+- Weitere Informationen rund um die Abgeltungsteuer finden Sie im Internet unter www.union-investment.de.
+
+**Unternehmensinformationen:**
+- Union Investment Service Bank AG
+- 60621 Frankfurt am Main
+- Tel: 069 58998-0
+- E-Mail: service@union-investment.de
+- Internet: www.union-investment.de
+- Registergericht: Amtsgericht Frankfurt am Main HRB 54979
+- Vorstand: Christoph Pohlen, Barbara Resch, Bettina Tews - Aufsichtsratsvorsitzende: Sonja Albers - Gliäubiger-ID: DE81USB0000002100
+- Einzahlungen: DZ BANK AG Deutsche Zentral-Genossenschaftsbank, Frankfurt am Main, IBAN: DE34 5006 0400 0000 0006 86 (BIC: GENODEFFXXX)
+
+**Seitenzahlangabe:**
+- Nicht vorhanden

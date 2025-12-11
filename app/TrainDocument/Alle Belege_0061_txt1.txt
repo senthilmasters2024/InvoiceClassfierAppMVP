@@ -1,0 +1,54 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Absender:**
+- Name: Thomas Fiedler
+- Adresse: Waldstraße 68, 63128 Dietzenbach
+- E-Mail: hausmeisterservice.fiedler@t-online.de
+- Telefon: 0 60 74 / 21108 0
+- Fax: 0 60 74 / 21108 18
+- Mobil: 0151 / 52740051
+
+**Empfänger:**
+- Name: Max und Maria Mustermann
+- Adresse: Mustergasse 99, 99999 Musterhausen
+
+**Rechnungsdetails:**
+- Datum: 07.02.2023
+- Rechnungsnummer: 20230121
+- Lieferdatum: Juli-Dezember 2022
+
+**Rechnungstabelle:**
+1. **GAP STD. Gartenpflege ausgeführt**
+   - Anzahl: 34,5 Stunden
+   - Einzelpreis: 33,00 €
+   - Gesamtpreis: 1.138,50 €
+2. **Material Säck Materialverbrauch**
+   - Anzahl: 12 Sack/Säcke
+   - Einzelpreis: 10,99 €
+   - Gesamtpreis: 131,88 €
+
+**Zusammenfassung:**
+- 19,00 % MwSt.: 241,37 EUR
+- Netto: 1.270,38 EUR
+- Gesamtsumme: 1.511,75 EUR
+
+**Zahlungsinformation:**
+- sofort zahlbar ohne Abzug
+
+**Bankdetails:**
+- Bankname: Vereinigte Volksbank Maingau, VVB, Niederlassung der Frankfurter Volksbank eG
+- IBAN: DE19 5019 0000 0006 4380 59
+- BIC: FFVBDEFF
+- Steuernummer: 028 817 00599
+
+**Hinweise:**
+- Sofern nicht anders angegeben, entspricht das Liefer-/Leistungsdatum dem Rechnungsdatum.
+- Bestandteil dieser Rechnung ist ein abgesprochenes Leistungsverzeichnis. Sonderaufträge werden, nur nach schriftlicher Beauftragung, gerne per Mail od. Fax, ausgeführt.
+- Sowohl Sie unsere Leistungen als Nichtunternehmer oder als Unternehmer für ihren nichtunternehmerischen Bereich beziehen haben, sind Sie gemäß §14 Absatz 1, Satz 2 UStG, verpflichtet, diese Rechnung für mindestens 2 Jahre aufzubewahren.
+- Diese Aufbewahrungspflicht beginnt mit dem Schluss des Kalenderjahres, indem die Rechnung ausgestellt worden ist.
+- Für Sonderaufträge berechnen wir An-Abfahrtskosten. Energiekosten und eine Maschinen-Pauschale zu der benötigten Arbeitszeit und den Entsorgungskosten (bei Bedarf). Bitte geben Sie bei Ihren Überweisungen immer die Rechnungsnummer an.
+- Diese Rechnung enthält, wenn nicht extra aufgeführt, keine Materialkosten. Die Verarbeitung personenbezogener Daten z.B. Name, Anschrift, E-Mailadresse oder Telefonnummer einer betroffenen Person, erfolgt stets im Einklang mit der Datenschutz-Grundverordnung. Einwilligung ist jede von der Betroffenen Person freiwillig für den bestimmten Fall in informierter Weise und unmissverständlich abgegebene Willensbekundung in Form einer Erklärung oder einer sonstigen eindeutig bestätigenden Handlung, mit der die betroffene Person zu verstehen gibt, dass sie mit der Verarbeitung der sie betreffenden personenbezogenen Daten einverstanden ist.
+- Datenschutzbeauftragter ist die Deutsche Gesellschaft für Datenschutz. Wie Sie selbst täglich erleben, hält die Preisdynamik bei Kraftstoff-, Energie- und Umwelt-Kosten ungebremst an. Damit wir Sie auch in Zukunft weiterhin beliefern können, sehen wir uns jedoch gezwungen, Teile der Kostensteigerungen zum 01.01.2022 durch weitere Anpassungen der Verkaufspreise um 6,5 %, auszugleichen.
+
+**Seitenzahlangabe:**
+- Seite 1 von 1

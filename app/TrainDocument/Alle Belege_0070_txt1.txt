@@ -1,0 +1,31 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Allgemeine Informationen:**
+- Bank: Frankfurter Volksbank RHEIN/MAIN
+- Seite: 1 von 1
+- Erstellt am: 23.02.2024
+- Kundennummer:
+- Empfänger: Herr und Frau Max und Maria Mustermann, Mustergasse 99, 99999 Musterhausen
+- Absender: Frankfurter Volksbank Rhein/Main eG, Börsenstraße 7-11, 60313 Frankfurt am Main, +49 (0)69 2172-0
+
+**Steuerbescheinigung:**
+- Bescheinigung für alle Privatkonten und / oder -depots
+- Für (Gläubiger): Herr und Frau Max und Maria Mustermann, Mustergasse 99, 99999 Musterhausen
+
+**Tabelle:**
+1. Höhe der Kapitalerträge
+   - Nach Berücksichtigung der teilweise Steuerfreistellung im Sinne des § 20 Abs. 1 Nr. 6 Satz 9 EStG (ohne Kapitalerträge aus Lebensversicherungen im Sinne des § 20 Abs. 1 Nr. 6 Satz 2 EStG)
+     - Zeile 7 Anlage KAP: 1.776,79 EUR/CT
+2. Höhe des in Anspruch genommenen Sparer-Pauschbetrages
+   - Zeile 16 oder 17 Anlage KAP: 1.261,65 EUR/CT
+3. Kapitalertragsteuer
+   - Zeile 37 Anlage KAP: 79,85 EUR/CT
+4. Solidaritätszuschlag
+   - Zeile 38 Anlage KAP: 4,36 EUR/CT
+5. Kirchensteuer zur Kapitalertragsteuer
+   - Zeile 39 Anlage KAP: 0,00 EUR/CT
+6. Summe der angerechneten ausländischen Steuer
+   - Zeile 40 Anlage KAP: 49,14 EUR/CT
+
+**Weitere Informationen:**
+- Leistungen aus dem Einlagekonto (§ 27 Abs. 1 - 7 KStG)

@@ -1,0 +1,58 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Allgemeine Informationen:**
+- Apotheke: Bad-Apotheke
+- Apotheker: H.-P. Fichter e.K.
+- Adresse: Frankfurter Straße 27, 49214 Bad Rothenfelde
+- Telefon: 0800/1011422
+- Telefax: 05424/216447
+- E-Mail: info@bad-apotheke.com
+- Website: www.apotal.de
+- Bank: Commerzbank AG
+- IBAN: DE 76 2654 0070 0545 0465 01
+- BIC: COBADEFFXXX
+- Rechnungsnummer: 22-1399878
+- Rechnungsdatum: 10.05.2022
+- Seite: 1
+- Kunde: Max Mustermann, Musterstraße 1, 12345 Musterstadt
+
+**Rechnungseinzelpositionen:**
+1. Datum: 09.05.2022
+   - Art.-Nr: 10832865
+   - Artikel-Bezeichnung: Kytta Schmerzsalbe
+   - Darreichungsform: Creme
+   - Einheit: 150 G
+   - PreisBasis: 14.99
+   - Zu/Abschl.: -
+   - Preis: 14.99
+   - Menge: 1
+   - Betrag: 14.99
+
+**Zusammenfassung:**
+- Summe ohne Mwst:
+  - 0.00 EUR
+  - 12.60 EUR
+- Zzgl. gesetzliche Mwst:
+  - 0.00 EUR
+  - 2.39 EUR
+- Gesamtbetrag:
+  - 0.00 EUR
+  - 14.99 EUR
+
+**Zahlungsinformationen:**
+- Bitte immer die Kunden-Nr. und Rechnungs-Nr. angeben.
+- Der Rechnungsbetrag ist ohne Abzug bis zum 20.05.2022 zu zahlen.
+
+**Zusätzliche Informationen:**
+- Bad-Apotheke, 49214 Bad Rothenfelde
+- HRA: 110264 Osnabrück
+- Ust-Id Nr.: DE 117585157
+- St-Nr.: 6520704427
+- Zu Risiken und Nebenwirkungen lesen Sie die Packungsbeilage und fragen Sie Ihren Arzt oder Apotheker.
+- Sie haben noch Fragen zu Ihren Medikamenten? Wir beraten Sie gerne!
+- Kostenlose pharmazeutische Beratung Mo. - Fr. 8.00 - 20.00 Uhr / Sa. 9.00 - 14.00 Uhr
+- Zertifiziert gemäß EG-Öko-Verordnung 834/2007 - fuer Bio-Lebensmittel gilt DE-ÖKO-039
+
+**Handschriftliche Notizen:**
+- "bkz"
+- "13.5.22"

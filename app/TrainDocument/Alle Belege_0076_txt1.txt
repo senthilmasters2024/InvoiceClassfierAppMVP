@@ -1,0 +1,62 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Kopfzeile:**
+- Bank: Banque de Luxembourg
+- Ort und Datum: Luxembourg, 09.04.2021
+- Seite: 1 von 9
+- Depot:
+- Berichtszeitraum: 01.01.2020 - 31.12.2020
+
+**Summenausweis – Kapitalerträge, die dem inländischen Steuerabzug unterlegen haben:**
+1. Kapitalerträge
+   - Kapitalerträge (i. S. v. Anlage KAP Zeile 7)
+     - Einnahmen (EUR): 2.802,90
+
+**Summenausweis – Kapitalerträge, die nicht dem Inländischen Steuerabzug unterlegen haben:**
+1. Kapitalerträge
+   - Inländische Kapitalerträge (i. S. v. Anlage KAP Zeile 18)
+     - Einnahmen (EUR): 0,00
+   - Ausländische Kapitalerträge (i. S. v. Anlage KAP Zeile 19)
+     - Einnahmen (EUR): 0,00
+   - In den Gewinnen enthaltene Gewinne aus Aktienveräußerungen i. S. d. § 20 Abs 2 Satz 1 Nr 1 EstG (i. S. v. Anlage KAP Zeile 20)
+     - Einnahmen (EUR): 0,00
+   - Verluste ohne Verluste aus der Veräußerung von Aktien (i. S. v. Anlage KAP Zeile 22)
+     - Einnahmen (EUR): 0,00
+   - Verluste aus der Veräußerung von Aktien (i. S. v. Anlage KAP Zeile 23)
+     - Einnahmen (EUR): 0,00
+   - Verluste aus der Uneinbringlichkeit einer Kapitalforderung, Ausbuchung, Übertragung oder sonstigem Ausfall von Wirtschaftsgütern (i. S. v. Anlage KAP Zeile 25)
+     - Einnahmen (EUR): 0,00
+
+**Steuerabzugsbeträge zu Erträgen und Veräußerungsgewinnen:**
+1. Steuerbeträge
+   - Kapitalertragsteuer (i. S. v. Anlage KAP Zeile 37)
+     - Betrag (EUR): 700,73
+   - Solidaritätszuschlag (i. S. v. Anlage KAP Zeile 38)
+     - Betrag (EUR): 38,55
+   - Anrechenbare noch nicht angerechnete ausländische Steuern (i. S. v. Anlage KAP Zeile 41)
+     - Betrag (EUR): 0,00
+   - Anrechenbare noch nicht angerechnete fiktive ausländische Quellensteuern (i. S. v. Anlage KAP Zeile 42)
+     - Betrag (EUR): 0,00
+
+**Pauschale Vermögensverwaltungsgebühr (All-in-Fee):**
+1. Transaktionsgebühr
+   - Gezahlte pauschale Vermögensverwaltungsgebühr inkl. Transaktionskostenanteil (All-in-Fee)
+     - Betrag (EUR): 0,00
+   - Darin enthaltener Transaktionskostenanteil %
+     - Betrag (EUR): 0,00
+
+**Private Veräußerungsgeschäfte:**
+1. Andere Wirtschaftsgüter
+   - Gewinn / Verlust (i. S. v. Anlage SO Zeile 47)
+     - Betrag (EUR): 0,00
+
+**Erträge aus sonstigen Leistungen:**
+1. Erträge aus Wertpapierleihe
+   - Erträge aus Wertpapierleihe (i. S. v. Anlage SO Zeile 10)
+     - Betrag (EUR): 0,00
+1. Erträge aus Staking
+   - Erträge aus Staking (i.S.v. Anlage SO Zeile 11)
+     - Betrag (EUR): 0,00
+
+**Referenznummer:**
+- Ref 03213567_03213567_001

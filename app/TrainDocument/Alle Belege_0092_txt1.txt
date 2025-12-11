@@ -1,0 +1,40 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+---
+
+**Empfänger:**
+- Name: Herr und Frau Max und Maria Mustermann
+- Adresse: Mustergasse 99, 99999 Musterhausen
+
+**Datum und Ort:**
+- Mühlheim, den 28.06.2024
+
+**Titel:**
+- Steuerbescheinigung für das Steuerjahr 2024
+
+**Art der Bescheinigung:**
+- Einzelsteuerbescheinigung für m.inv20-0056
+
+**Zeitraum:**
+- 01.07.2023 bis 30.06.2024
+
+**Kapitalerträge:**
+1. Kapitalerträge im Sinne des § 43 Abs. 1 Satz 1 Nr. 7 EStG: 410,00 €
+2. Summe Kapitalertragsteuer in Höhe von 25%: 102,50 €
+3. Summe Solidaritätszuschlag: 5,64 €
+4. Summe Kirchensteuer zur Kapitalertragsteuer (0,0 % Kirchensteuerabzug): 0,00 €
+5. Höhe des in Anspruch genommenen Sparer-Pauschbetrages: 0,00 €
+
+**Finanzamt:**
+- Finanzamt Offenbach unter St.Nr. 044/226/70163
+
+**Hinweis:**
+- Kapitalerträge sind einkommensteuerpflichtig, bzw. unterliegen der Abgeltungssteuer.
+- Dieses Schreiben wurde maschinell erstellt und ist auch ohne Unterschrift gültig.
+
+**Seitenzahlangabe:**
+- Nicht vorhanden
+
+---
+
+Die Tabellen wurden als nummerierte Liste mit verschachtelten Details dargestellt, da sie Spaltenüberschriften enthalten.

@@ -1,0 +1,43 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Absender:**
+- ING-DiBA AG
+- Theodor-Heuss-Allee 2
+- 60486 Frankfurt/Main
+- Frankfurt/Main, 31.12.2023
+- Referenznummer: 5043 915 566
+
+**Empfänger:**
+- Herr und Frau
+- Max und Maria Mustermann
+- Mustergasse 99
+- 99999 Musterhausen
+
+**Dokumenttyp:** Steuerbescheinigung
+
+**Bescheinigung für:** alle Privatkonten und / oder -depots
+
+**Für:** Herr und Frau Max und Maria Mustermann
+
+**Bescheinigte Angaben für das Kalenderjahr 2023:**
+
+1. Höhe der Kapitalerträge
+   - Zeile 7 Anlage KAP (ohne Kapitalerträge aus Lebensversicherungen im Sinne des § 20 Abs. 1 Nr. 6 Satz 2 EStG)
+     - EUR 76,94
+
+2. davon: Gewinn aus Aktienveräußerungen im Sinne des § 20 Abs. 2 Satz 1 Nr. 1 EStG
+   - Zeile 8 Anlage KAP
+     - EUR 0,00
+
+3. davon: Einkünfte aus Stillhalterprämien im Sinne des § 20 Abs. 1 Nr. 11 EStG und Gewinne aus Termingeschäften im Sinne des § 20 Abs. 2 Satz 1 Nr. 3 EStG
+   - Zeile 9 Anlage KAP
+     - EUR 0,00
+
+4. davon: Gewinne aus der Veräußerung bestandsgeschützter Alt-Anteile im Sinne des § 56 Abs. 6 Satz 1 Nr. 2 InvStG (nach Teilfreistellung)
+   - Zeile 10 Anlage KAP
+     - EUR 0,00
+
+**Seitenzahlangabe:** Fortsetzung Seite 2
+
+**Unternehmensinformationen:**
+- ING-DiBA AG - Theodor-Heuss-Allee 2 - 60486 Frankfurt am Main - Vorsitzende des Aufsichtsrates: Susanne Klöckner - Vorstand: Nick Jue (Vorsitzender), Michael Cudjeski, Eddy Hening, Sigrid Kozmiensky, Daniel Liano Moniborda, Dr. Ralph Müller - Sitz: Frankfurt am Main - AG Frankfurt am Main - HRB 7727 - Steuernummer: 047 220 28004 - USt-IdNr.: DE 114 103 475 - Internet: www.ing.de - E-Mail: info@ing.de - BIC: INGDDEFFXXX - Mitglied im Einlagensicherungsfonds

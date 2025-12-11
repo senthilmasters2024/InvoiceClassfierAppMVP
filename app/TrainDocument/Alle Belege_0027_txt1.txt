@@ -1,0 +1,71 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Rechnungsinformationen:**
+- Rechnungsnummer: 130/2023
+- Kundennummer: 126107
+- Projektnummer: 230106
+
+**Firmeninformationen:**
+- Firma: WALTER BAUER GmbH
+- Beschreibung: BAUDERORATION WALTER BAUER
+
+**Tabelleninformationen:**
+
+1. **Tabelle mit Rechnungseinzelpositionen:**
+   - Spaltenüberschriften:
+     1. Pos
+     2. Menge Einh.
+     3. Leistung / Material
+     4. EP [EUR]
+     5. GP [EUR]
+
+   - Details:
+     - Pos 1.5:
+       - Menge Einh.: nicht ausgeführt
+       - Leistung / Material: Taubenabwehr
+         - Beschreibung: Spikes für Taubenabwehr liefern und auf den 3 Längsbalken montieren.
+       - EP [EUR]: -
+       - GP [EUR]: -
+       - Für vorbeschriebene Leistungen schätzen wir unverbindlich einen Aufwand von:
+         - Facharbeiterstunde: 1,00 Std.
+         - EP [EUR]: 52,20
+         - GP [EUR]: -
+
+2. **Summe Malerarbeiten:**
+   - GP [EUR]: 3.830,00
+
+3. **Tabelle mit Bedarfs- und Wahlpositionen:**
+   - Spaltenüberschriften:
+     1. Titel
+     2. Pos
+     3. Menge Einh.
+     4. Leistung / Material
+     5. EP [EUR]
+     6. GP [EUR]
+
+   - Details:
+     - Titel 2:
+       - Pos 2.1:
+         - Menge Einh.: 0,00 Stck
+         - Leistung / Material: nicht ausgeführt
+           - Beschreibung: Baustellen WC liefern und vorhalten
+             - Liefern und vorhalten einer Baustellentoilette (sofern bauseits keine Toilette zur Verfügung steht)
+             - Grundstandzeit 4 Wochen
+         - EP [EUR]: 120,00
+         - GP [EUR]: (0,00)
+       - Pos 2.2:
+         - Menge Einh.: nicht ausgeführt
+         - Leistung / Material: Facharbeiterstunde
+           - Beschreibung: Für unvorhergesehene Arbeiten, die nicht in diesem Angebot enthalten sind und nur auf besondere Anweisung und gegen Nachweis zur Ausführung gelangen, berechnen wir für eine Facharbeiterstunde (einschließlich Rüst- und Fahrzeit)
+         - EP [EUR]: -
+         - GP [EUR]: -
+         - Facharbeiterstunde: 1,00 Std.
+         - EP [EUR]: 52,20
+         - Materialkosten anteilig: 20,00 %
+         - EP [EUR]: 10,44
+
+4. **Summe Bedarfs- und Wahlpositionen:**
+   - GP [EUR]: 0,00
+
+**Seitenzahlangabe:**
+- Seite 2

@@ -1,0 +1,18 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+Seitenzahlangabe:
+- Seite 2 von 2
+
+Tabelle:
+1. Mehrwertsteuer 19,00 %
+   - Gesamtpreis: 230,57 €
+2. Bruttosumme
+   - Gesamtpreis: 1.444,09 €
+
+Zusätzliche Informationen:
+- Steuerbonus für Handwerksleistungen gemäß §35 a Abs. 3 EStG
+  - Gesamtarbeitskosten Netto: 126,00 €
+  - Mehrwertsteuer: 23,94 €
+  - Brutto: 149,94 €
+- Zahlungsziel: Bis spätestens 10.02.2023 ohne Abzug
+- Die Ware bleibt bis zur vollständigen Bezahlung unser Eigentum.

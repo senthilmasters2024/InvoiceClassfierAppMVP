@@ -1,0 +1,38 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+---
+
+**Empfänger:**
+- Name: Herr und Frau Max und Maria Mustermann
+- Adresse: Mustergasse 99, 99999 Musterhausen
+
+**Absender:**
+- Name: Advanzia Bank S.A.
+- Adresse: 9, rue Gabriel Lippmann, L-5365 Munsbach, Luxembourg
+- Telefon: +352 26 38 75 675
+- Fax: +352 26 38 75 677
+- RCS Luxembourg: B 109 476
+- VAT: LU 20992462
+- E-Mail: advanziakonto@advanzia.com
+- Website: www.advanzia.com
+
+**Datum:** Munsbach, 13. Februar 2024
+
+**Titel:** Advanziakonto – Jahreszinsbescheinigung für das Kalenderjahr 2023
+
+**Inhalt:**
+- Zinsertrag in 2023: 272,00 Euro
+- Kontostand am 31.12.2023: 21.448,05 Euro
+
+**Hinweis:**
+- Dieses Schreiben dient zur Vorlage beim Finanzamt.
+- Diese Bescheinigung ist maschinell erstellt und daher nicht unterschrieben.
+
+**Anmerkung:**
+- Bitte prüfen Sie die Jahressteuerbescheinigung anhand Ihrer Einzahlungsbelege. Etwaige Einwände sind innerhalb von sechs Wochen nach Zugang dieser Steuerbescheinigung in Schriftform an unsere Geschäftsstelle zu richten. Verstreicht diese Frist ohne schriftlichen Einwand Ihrerseits, gilt diese Bescheinigung als genehmigt.
+
+**Akzeptiert als Kreditinstitut durch das Finanzministerium der luxemburgischen Regierung unter Nummer 47/05, der Aufsichtsbehörde des Finanzsektors (CSSF) unterliegend, 110, route d’Artons, L-2991 Luxembourg.**
+
+---
+
+**Seitenzahlangabe:** Nicht vorhanden

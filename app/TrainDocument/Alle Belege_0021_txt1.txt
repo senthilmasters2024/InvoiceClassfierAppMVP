@@ -1,0 +1,35 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+---
+
+**Schuldner der Kapitalerträge:**
+- Mustermann GmbH
+  - Musterstraße 1
+  - 50735 Köln
+
+**Empfänger der Steuerbescheinigung:**
+- Max Mustermann
+  - Musterstraße 1
+  - 50735 Köln
+
+**Art der Steuerbescheinigung:**
+- Einzelsteuerbescheinigung
+
+**Zeitraum:**
+- Beschluss vom 01.11.2024 am 04.11.2024 für 01.01.2024 - 01.11.2024
+
+**Kapitalerträge:**
+- Kapitalerträge im Sinne des § 43 Abs. 1 Satz 1 Nr. 1 EStG: 70.000,00 €
+
+**Steuerbeträge:**
+- Summe Kapitalertragsteuer in Höhe von 25%: 17.114,91 €
+- Summe Solidaritätszuschlag: 941,32 €
+- Summe Kirchensteuer zur Kapitalertragsteuer: 1.540,34 €
+- Kirchensteuererhebende Religionsgemeinschaft: Evangelische Kirche im Rheinland
+
+**Seitenzahlangabe:**
+- Seite 1 von 1
+
+---
+
+Die Tabelle enthält keine Spaltenüberschriften, sondern nur Bezeichnung und Wert.

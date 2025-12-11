@@ -1,0 +1,52 @@
+Das Dokument ist eine Steuererklärung oder ein ähnlicher Finanzbericht von der Commerzbank. Hier sind die extrahierten Daten:
+
+### Textdaten:
+1. **nur nachrichtlich:**
+   - Als bestandgeschützte Alt-Anteile im Sinne des § 56 Abs. 6 InvStG behandelte Alt-Anteile wurden veräußert, bei denen Indizien vorliegen, dass es sich um Anteile an Investmentfonds im Sinne des § 21 Abs. 2a InvStG 2004 handeln könnte (Anschaffungsdatum zwischen dem 10. November 2007 und dem 31. Dezember 2008, Anschaffungskosten betragen mindestens 100.000 Euro).
+   - Bei Anteilen an Investmentfonds im Sinne des § 21 Abs. 2a InvStG 2004 sind auch die vor 2018 eingetretenen Wertveränderungen steuerpflichtig und der persönliche Freibetrag von 100.000 Euro ist nicht anwendbar (§ 56 Abs. 6 Satz 6 InvStG). Verluste aus der Veräußerung von bestandgeschützten Alt-Anteilen sind im "devon"-Ausweis der Gewinne aus der Veräußerung bestandgeschützter Alt-Anteile im Sinne des § 56 Abs. 6 Satz 1 Nr. 2 InvStG nicht enthalten. Zur Prüfung des § 56 Abs. 6 Satz 6 InvStG i. V. m. § 21 Abs. 2a InvStG 2004 sind diese Verluste dennoch in der nachfolgenden Tabelle ausgewiesen.
+
+2. **nur nachrichtlich:**
+   - Alt-Anteile im Sinne des § 56 Abs. 2 Satz 1 InvStG, die keine bestandgeschützten Alt-Anteile im Sinne des § 56 Abs. 6 InvStG sind, wurden veräußert und für die Ermittlung des Gewinns nach § 56 Abs. 3 InvStG ist nach § 56 Abs. 3 Satz 4 InvStG folgende Ersatzbemessungsgrundlage anwendbar.
+
+3. **nur nachrichtlich:**
+   - Gegenüber dem Steuerpflichtigen wurden nach § 44b Abs. 1 EStG die auf Ausschüttungen eines Investmentfonds abgeführte Kapitalertragsteuer und der darauf entfallende Solidaritätszuschlag erstattet oder es wurde vom Steuerabzug Abstand genommen. Die Erstattung oder die Abstandnahme wurden für folgende Investmentanteile vorgenommen.
+
+4. **nur nachrichtlich:**
+   - Gewinn aus Aktienveräußerungen im Sinne des § 20 Abs. 2 Satz 1 Nr. 1 EStG vor Verrechnung mit sonstigen Verlusten im Sinne des § 20 Abs. 2 EStG.
+
+5. **nur nachrichtlich:**
+   - Einkünfte aus Stillhalterprämien im Sinne des § 20 Abs. 1 Nr. 11 EStG und Gewinne aus Termingeschäften im Sinne des § 20 Abs. 2 Satz 1 Nr. 3 EStG vor Verrechnung mit sonstigen Verlusten.
+
+### Tabellen:
+
+1. **Tabelle zur Veräußerung von Alt-Anteilen:**
+   - Spaltenüberschriften:
+     1. Bezeichnung
+     2. ISIN
+     3. Anzahl der Anteile
+     4. Gewinn/Verlust im Sinne des § 56 Abs. 6 Satz 1 Nr. 2 InvStG (nach Teilfreistellung)
+     5. Gewinn/Verlust aus der listigen Veräußerung nach § 56 Abs. 3 Satz 1 InvStG
+   - Inhalt: nicht relevant
+
+2. **Tabelle zur Ersatzbemessungsgrundlage:**
+   - Spaltenüberschriften:
+     1. Bezeichnung
+     2. ISIN
+     3. Anzahl der Anteile
+     4. Ersatzbemessungsgrundlage
+   - Inhalt: nicht relevant
+
+3. **Tabelle zur Erstattung oder Abstandnahme:**
+   - Spaltenüberschriften:
+     1. Bezeichnung
+     2. ISIN
+     3. Anzahl der Anteile
+     4. Höhe der steuerfreien Kapitalertragsrückzahlungen im Sinne des § 17 Abs. 1 InvStG pro Anteil
+   - Inhalt: nicht relevant
+
+### Finanzdaten:
+1. Gewinn aus Aktienveräußerungen im Sinne des § 20 Abs. 2 Satz 1 Nr. 1 EStG vor Verrechnung mit sonstigen Verlusten im Sinne des § 20 Abs. 2 EStG: 0,00 EUR
+2. Einkünfte aus Stillhalterprämien im Sinne des § 20 Abs. 1 Nr. 11 EStG und Gewinne aus Termingeschäften im Sinne des § 20 Abs. 2 Satz 1 Nr. 3 EStG vor Verrechnung mit sonstigen Verlusten: 0,00 EUR
+
+### Seitenzahlangabe:
+- Die Seitenzahlangabe ist nicht sichtbar im Bild.

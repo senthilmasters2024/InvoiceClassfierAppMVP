@@ -1,0 +1,130 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+### Rechnungsdetails
+- **Firma:** BAUMARKT Globus Fachmärkte GmbH & Co. KG
+- **Adresse:** 85 BFM Dietzenbach, Albert-Einstein-Str. 3, 63128 Dietzenbach
+- **Telefon:** 06074-407210
+- **Fax:** 06074-40721444
+- **WEEE-Reg-Nummer:** DE93585349
+
+### Rechnungseinzelpositionen
+1. **Capri**
+   - Menge: 1x
+   - Preis: 1,30 €
+   - Artikelnummer: #0000040581035
+
+2. **Drachenbaum**
+   - Menge: 2x
+   - Preis: 19,99 €
+   - Gesamtpreis: 39,98 €
+   - Artikelnummer: #0717432091927
+
+3. **Blumentopf**
+   - Menge: 2x
+   - Preis: 9,99 €
+   - Gesamtpreis: 19,98 €
+   - Artikelnummer: #0711904481247
+
+4. **Orchideen**
+   - Menge: 2x
+   - Preis: 13,99 €
+   - Gesamtpreis: 27,98 €
+   - Artikelnummer: #0717929929047
+
+5. **Knospenheide**
+   - Menge: 5x
+   - Preis: 2,99 €
+   - Gesamtpreis: 14,95 €
+   - Artikelnummer: #4029395100085
+
+6. **Kriechwacholder**
+   - Menge: 2x
+   - Preis: 9,99 €
+   - Gesamtpreis: 19,98 €
+   - Artikelnummer: #4250177849528
+
+7. **Feigenbaum**
+   - Menge: 2x
+   - Preis: 5,99 €
+   - Gesamtpreis: 11,98 €
+   - Artikelnummer: #071743211724
+
+8. **Chrysantheme**
+   - Menge: 3x
+   - Preis: 1,99 €
+   - Gesamtpreis: 5,97 €
+   - Artikelnummer: #0713626234347
+
+9. **Stacheldraht**
+   - Menge: 4x
+   - Preis: 1,99 €
+   - Gesamtpreis: 7,96 €
+   - Artikelnummer: #4011261025585
+
+10. **Eibe**
+    - Menge: 1x
+    - Preis: 9,99 €
+    - Artikelnummer: #4250177602293
+
+11. **Wolfsmilch**
+    - Menge: 1x
+    - Preis: 5,99 €
+    - Artikelnummer: #4260652471696
+
+- **Summe:** 166,06 €
+- **EURO ELV:** 166,06 €
+
+### Zahlungsempfänger
+- **Firma:** Globus Holding GmbH & Co. KG
+- **Adresse:** Leipziger Str. 8, 66706 St. Wendel
+
+### SEPA Lastschrift
+- **Betrag:** EUR 166,06
+- **CDGM:** #####
+- **Kurz-BLZ:** #####
+- **Konto:** #####6767
+- **Karte 1:** DE2550############6767
+- **IBAN:** DE14ZZZ00000058208
+- **G-ID:** 54121323368952408311910
+- **M-ID:** 000000
+- **AID:** 000000
+- **Datum:** 31.08.24 19:10 Uhr
+- **Zahlung erfolgt**
+
+### Steuerbescheinigung
+1. **UST**
+   - **Netto:** 136,52 €
+   - **Steuer:** 9,56 €
+   - **Brutto:** 1:** 146,08 €
+   - **Steuersatz:** 7,00 %
+
+2. **UST**
+   - **Netto:** 16,79 €
+   - **Steuer:** 3,19 €
+   - **Brutto:** 19,98 €
+   - **Steuersatz:** 19,00 %
+
+- **Summe Netto:** 153,31 €
+- **Summe Steuer:** 12,75 €
+- **Summe Brutto:** 166,06 €
+- **Anzahl Artikel:** 25
+
+### Transaktionsdetails
+- **TSE Transaktionsnummer:** 64705
+- **Seriennummer Kasse:** ers-85-32-ujcg
+- **Prüfwert:** P2vKVqD6r/wbMcwZR1T1toSE09RZk1Zm PhDnR1Ckt0035BSEkQDkPewrPAs+VvEJUvgTnyMbU euPzY/wDMx7M9Wbm03gDXqW2+/dw7386YZPU4SPE6 LojJTfs50gXM
+- **Signaturzähler:** 133365
+- **Startzeit:** 2024-08-31T17:09:08Z
+- **Endzeit:** 2024-08-31T17:10:38Z
+
+### Kassenbon
+- **Kasse/Bon:** 32/8289
+- **Datum/Uhrzeit:** 31.08.24 19:09
+- **Kassierer:** 999932
+
+### Hinweise
+- **Datum = Lieferdatum**
+- **Vielen Dank für Ihren Einkauf.**
+- **Gültig zur Vorlage beim Finanzamt**
+- **UST-ID-Nummer:** DE 163646243
+- **Achtung:** Bon vor Wärme, Nässe und Sonneneinstrahlung schützen.

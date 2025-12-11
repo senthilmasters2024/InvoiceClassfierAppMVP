@@ -1,0 +1,44 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+### Adressdaten
+- **Empfänger:**
+  - Name: Frau Maria Mustermann
+  - Adresse: Musterallee 1, 54321 Musterdorf
+
+- **Absender:**
+  - Name: BARMER
+  - Adresse: 73520 Schwäbisch Gmünd
+  - Postanschrift: BARMER, 73520 Schwäbisch Gmünd
+
+### Kontaktinformationen
+- **Telefon:** 0800 333 10 10
+- **Fax:** 0800 333 00 92
+- **Website:** www.barmer.de/kontakt
+- **E-Mail für Datenschutz:** datenschutz@barmer.de
+
+### Dokumentdetails
+- **Datum:** 29.11.2023
+- **Betreff:** Ihre Zuzahlung für Krankenhausbehandlung
+
+### Zahlungsinformationen
+- **Betrag:** 50,00 Euro
+- **Konto:** DE61 3702 0500 0008 3000 03 (BFSWDE33)
+- **Verwendungszweck:** RCM 0098 3397 66636
+
+### Wichtige Hinweise
+- **Zahlungsfrist:** Innerhalb der nächsten 21 Tage
+- **QR-Code:** Für vorausgefüllte Überweisung
+- **Onlinepostfach:** Persönlicher Bereich Meine BARMER
+
+### Zusätzliche Informationen
+- **Website für Zuzahlungen:** www.barmer.de/zuzahlungen
+- **Zuzahlungsrechner:** www.barmer.de/zuzahlungsrechner
+- **Datenschutzbeauftragter:** BARMER Lichtschalter Str. 89-4285 Wuppertal
+
+### Seitenzahlangabe
+- **Seite:** 2
+
+### Fußnote
+- **Hinweis:** Anrufe aus dem deutschen Fest- und Mobilfunknetz sind kostenfrei.
+
+Diese Informationen umfassen alle relevanten Daten aus dem Dokumentbild.

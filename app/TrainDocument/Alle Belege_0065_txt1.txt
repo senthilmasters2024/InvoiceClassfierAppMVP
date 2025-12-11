@@ -1,0 +1,59 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Allgemeine Informationen:**
+- Unternehmen: Apleona Infra Services
+- Adresse: Apleona Cleaning GmbH, Lindnerstraße 96, 46149 Oberhausen
+- Empfänger: Herr und Frau Max und Maria Mustermann, Mustergasse 99, 99999 Musterhausen
+- Rechnungsnummer: 12447006508
+- Seite: 1
+- Rechnungsdatum: 31. Oktober 2024
+- Leistungszeitraum: 01.10.24 - 31.10.24
+- Erstellungsdatum: 5. November 2024
+- Sachbearbeiter: Frau Springsguth
+- Telefon: 0208 / 65 90 - 230
+- Telefax: 0208 / 65 43 14
+- E-Mail: silke.springstuth@apleona.com
+- Auftragsnummer: B.24.047 Sonderreinigung
+
+**Rechnungseinzelpositionen:**
+1. RA: 50047
+   - Beschreibung: Reinigung des Außenbereichs
+     - Jeden Samstag und Sonntag 1 x täglich
+     - gem. Arbeitsauftrag 086661
+   - Menge ME: 1,00
+   - Einzelpreis: 586,000
+   - Gesamtpreis: 586,00
+
+**Zusammenfassung:**
+- Total: 586,00
+- 19% MwSt.: 111,34
+- Bruttobetrag EUR: 697,34
+
+**Zahlungsbedingungen:**
+- Zahlbar bis: 15.11.2024
+- Zahlungsbedingung: 10 Tage ohne Abzug
+
+**Unternehmensinformationen:**
+- Hauptsitz:
+  - Apleona Cleaning GmbH
+  - An der Gehespitz 50
+  - 63263 Neu-Isenburg
+  - Telefon: +49 6102 / 45 32 - 00
+  - Telefax: +49 6102 / 45 32 - 13
+  - Website: www.ahr.apleona.com
+- Geschäftsführung:
+  - Martin Bürger
+  - Julia Wagner
+- Bankverbindung:
+  - Deutsche Bank Mannheim
+  - Kto-Nr.: 488 239 00
+  - BLZ: 670 700 10
+  - IBAN: DE69 6707 0010 0048 8239 00
+  - BIC: DEUTDESMXXX
+
+**Registergericht:**
+- Offenbach
+- Registernummer: 044/225/01181 DE 811 645 302
+
+**Seitenzahlangabe:**
+- Seite 1 von 1

@@ -1,0 +1,64 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Kopfzeile:**
+- Firma: W&E Sonnenschutz + Technik GmbH & Co. KG
+- Adresse: Miquelallee 191, 60320 Frankfurt/M.
+- Ansprechpartner: Nadine Becker
+- Datum: 21.11.2024
+
+**Rechnungsdetails:**
+- Rechnungsnummer: 22545060
+- Unser Angebot: 24-AN-025123
+- Unser Auftrag: 24-AB-017371
+- Kommission: Reparatur 1x Außenjalousie
+
+**Leistungen und Lieferungen im November 2024:**
+
+1. **Arbeits-/Montagezeit - pro Stunde**
+   - Durchführung einer Mängelaufnahme
+     - 1 Monteur à 30 Min. - auf 0,25 Std. gerundet
+     - 0,50 Std Einsatz 12.09.2024
+     - Stundensatz: 55,50 EUR
+     - Betrag: 27,75 EUR
+   - Erneuern des Motors einer Außenjalousie vor Ort
+     - 2 Monteure à 45 Min. - auf 0,25 Std. gerundet
+     - 1,50 Std
+     - Stundensatz: 55,50 EUR
+     - Betrag: 83,25 EUR
+
+2. **Fahrtkosten-Pauschale - Bad Homburg**
+   - An-/Abfahrt
+     - 1,00 Pauschale Einsatz 12.09.2024
+     - Betrag: 55,00 EUR
+   - An-/Abfahrt
+     - 1,00 Pauschale
+     - Betrag: 55,00 EUR
+
+3. **Geiger Mittelmotor GJ56 - 10 Nm**
+   - incl. Adapter und 50 cm Anschlusskabel
+   - 1,00 Stück
+   - Betrag: 177,66 EUR
+
+**Zwischensumme:** 82,75 EUR
+
+**Gesamtsumme:** 378,66 EUR
+
+**Fußzeile:**
+- Geschäftsführer: Adam Krause
+- Persönlich haftende Gesellschafterin: W&E Verwaltungs GmbH
+- Sitz der Gesellschaft: Frankfurt/M.
+- Amtsgericht Frankfurt: HRB 106017
+- Tel.: 069/5604007-0
+- Fax: 069/563841
+- E-Mail: we@lamelle.de
+- Website: www.lamelle.de
+- Bankverbindungen:
+  - Frankfurter Sparkasse
+    - IBAN: DE08 5005 0201 0200 6384 83
+    - BIC: HELADEF1822
+  - Commerzbank AG
+    - IBAN: DE13 5004 0000 0311 1085 00
+    - BIC: COBADEFFXXX
+- Steuer-Nr.: 1337901608
+- USt-IdNr.: DE 815671346
+- Seite 1 von 2

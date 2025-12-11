@@ -1,0 +1,59 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+1. **Gewinne aus der Veräußerung bestandsgeschützter Alt-Anteile im Sinne des § 56 Abs. 6 Satz 1 Nr. 2 InvStG (nach Teilfreistellung)**
+   - Zeile 10 Anlage KAP
+   - Die ausgewiesenen Gewinne sind nach § 56 Abs. 6 Satz 1 Nr. 2 InvStG steuerfrei, soweit die insgesamt ab dem 1. Januar 2018 eingetretenen und durch Veräußerung realisierten Wertveränderungen den persönlichen Freibetrag von 100.000 € nicht übersteigen. Die Steuerfreiheit kann nur im Rahmen der Einkommensteuerveranlagung geltend gemacht werden.
+
+2. **Ersatzbemessungsgrundlage im Sinne des § 43a Abs. 2 Satz 7, 10, 13 und 14 EStG nach Teilfreistellung und im Sinne des § 56 Abs. 3 Satz 4 InvStG**
+   - Enthalten in den bescheinigten Kapitalerträgen
+   - Zeile 11 Anlage KAP
+
+3. **Höhe des nicht ausgeglichenen Verlustes ohne Verlust aus der Veräußerung von Aktien**
+   - Zeile 12 Anlage KAP
+
+4. **Höhe des nicht ausgeglichenen Verlustes aus der Veräußerung von Aktien im Sinne des § 20 Abs. 2 Satz 1 Nr. 1 EStG**
+   - Zeile 13 Anlage KAP
+
+5. **Höhe des Verlustes im Sinne des § 20 Abs. 6 Satz 5 EStG**
+   - Zeile 14 Anlage KAP
+
+6. **Höhe des Verlustes im Sinne des § 20 Abs. 6 Satz 6 EStG**
+   - Zeile 15 Anlage KAP
+
+7. **Höhe des in Anspruch genommenen Sparer-Pauschbetrages**
+   - Zeile 16 oder 17 Anlage KAP
+
+8. **Kapitalertragsteuer**
+   - Zeile 37 Anlage KAP
+   - 133,33
+
+9. **Solidaritätszuschlag**
+   - Zeile 38 Anlage KAP
+   - 7,29
+
+10. **Kirchensteuer zur Kapitalertragsteuer**
+    - Zeile 39 Anlage KAP
+    - kirchensteuererhebende Religionsgemeinschaft Evangelische Kirche in Hessen und Nassau
+    - 5,97
+
+11. **Kirchensteuer zur Kapitalertragsteuer**
+    - Zeile 39 Anlage KAP
+    - kirchensteuererhebende Religionsgemeinschaft Bistum Mainz
+    - 5,97
+
+12. **Summe der angerechneten ausländischen Steuer**
+    - Zeile 40 Anlage KAP
+    - 91,58
+
+13. **Summe der anrechenbaren noch nicht angerechneten ausländischen Steuer**
+    - Zeile 41 Anlage KAP
+    - 0,00
+
+14. **Hinweis:**
+    - Wir weisen Sie darauf hin, dass Sie bei negativem Ausweis verpflichtet sind, die hieraus resultierenden Erträge in Ihrer Einkommensteuererklärung - Zeile 19 der Anlage KAP - gemäß § 32d Abs. 3 EStG anzugeben.
+
+15. **Ein Unternehmen der VZ Holding AG Schweiz, Sitz der Gesellschaft: München (Amtsgericht München, HRB 226641), USt-Ident-Nr.: DE 307623476; Leitung: Tom Friess (Vorsitzender des Vorstands), Michael Huber (Vorstand), Christian Lange (Generalbevollmächtigter), Toni Zimmermann (Vorstand); Vorsitzender des Aufsichtsrats: Marc Weber**
+
+16. **Seite 2 von 4**
+
+Das Dokument enthält keine Tabellen mit Spaltenüberschriften oder Rechnungseinzelpositionen. Die Daten sind hauptsächlich in Form von Text und nummerierten Zeilen in der Anlage KAP organisiert.

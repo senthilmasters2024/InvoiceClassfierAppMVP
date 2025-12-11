@@ -1,0 +1,54 @@
+Hier sind die extrahierten Daten aus dem Dokument:
+
+**Kopfzeile:**
+- Firma: PERMATINGER & SCHMITT
+- Inhaber: J. Schmitt
+- Adresse: Siemensstr. 29, 63165 Mühlheim / Main
+- Telefon: 06108 / 60916
+- Fax: 06108 / 71478
+- Meisterbetrieb für Sanitärtechnik
+
+**Empfänger:**
+- Herrn und Frau Max und Maria Mustermann
+- Mustergasse 99
+- 99999 Musterhausen
+
+**Rechnungsdetails:**
+- Rechnungsnummer: 021756
+- Datum: 21.02.2023
+- Kundennummer: 04486660316
+- Steuernummer: 2 Jahre
+- Aufbewahrungspflicht: 2 Jahre
+- Ausführung: 17.02.2023
+
+**Ausgeführte Arbeiten:**
+- WT-Armatur erneuert u. Abfluss repariert.
+
+**Tabelle der Rechnungseinzelpositionen:**
+1. EUROSMART Einhebel-Waschtischarmatur, mittelhoher Auslauf, verchr.
+   - Menge: 1,00 Stk
+   - Einzelpreis: 114,00 €
+   - Summe: 114,00 €
+2. Viega Röhrengeruchsverschluss 11/4", verchr.
+   - Menge: 1,00 Stk
+   - Einzelpreis: 22,90 €
+   - Summe: 22,90 €
+3. Arbeitszeit
+   - Menge: 1,50 Std
+   - Einzelpreis: 54,00 €
+   - Summe: 81,00 €
+
+**Zusammenfassung:**
+- Netto: 217,90 €
+- Steuer 19%: 41,40 €
+- Rechnungsbetrag: 259,30 €
+
+**Bankverbindungen:**
+- Sparkasse Langen Seligenstadt BLZ 506 521 24 Kto. Nr. 8054140 IBAN: DE91 5065 2124 008 0541 40, BIC: HELADEF1SLS
+- Frankfurter Volksbank eG BLZ 501 900 00 Kto. Nr. 1824066 IBAN: DE46 5019 0000 0001 8240 66, BIC: FFVBDEFF
+
+**Hinweis:**
+- Fälligkeit der Rechnung nach Erhalt ohne Abzug.
+
+**Seitenzahlangabe:**
+- Seite 1 von 1

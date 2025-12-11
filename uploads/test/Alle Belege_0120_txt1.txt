@@ -1,0 +1,41 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Patientendaten:**
+- Name: Herr Max Mustermann
+- Adresse: Musterstraße 1, 12345 Musterstadt
+
+**Arztdaten:**
+- Name: Dr. med. H. de Groot
+- Facharzt für Augenheilkunde
+- Adresse: Marktplatz 1, 63065 Offenbach
+- Telefonnummer: 40 94863 00
+
+**Vereinbarung über gewünschte Privatbehandlung:**
+- Untersuchung: Optische Kohärenztomographie (OCT)
+
+**Kohärenztomographische Untersuchung:**
+1. **Analog GOÄ 424**
+   - Leistungslegende: Optische Kohärenztomographie (OCT)
+   - €-Betrag, Einfachsatz: 40,80
+   - Faktor: 1,8
+   - €-Betrag: 73,44
+
+**Rechnungsbetrag in €:**
+- Gesamtbetrag: 73,44
+
+**Hinweis:**
+- Die augenärztliche Untersuchung ist keine Leistung der gesetzlichen Krankenversicherung.
+- Die Kosten werden nicht übernommen.
+- Vereinbarung einer Abrechnung nach der amtlichen Gebührenordnung für Ärzte (GOÄ).
+
+**Unterschriften:**
+- Datum: 04.05.22
+- Unterschrift Patient/Patientin: [Unterschrift]
+- Unterschrift Arzt/Ärztin: [Unterschrift]
+
+**Weitere Notizen:**
+- 13AN DE 83 3006 0601 0505 1379 18
+- Deutsche Apotheker- und Ärztebank
+
+**Seitenzahlangabe:**
+- Nicht vorhanden

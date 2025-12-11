@@ -1,0 +1,177 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+1. **Tabelle: Rechnungseinzelpositionen**
+
+   - **Spaltenüberschriften:**
+     1. Datum
+     2. Geb.Nr.
+     3. Text
+     4. Faktor
+     5. Ans. allg.
+     6. K. bes.
+     7. K./Auslagen
+     8. EUR
+
+   - **Einzelpositionen:**
+     1. **Instillagel**
+        - Text: Instillagel
+        - Faktor: 1,15
+        - Ans. allg.: 1
+        - K. bes.: 1
+        - K./Auslagen: 2,50
+        - EUR: 3,35
+     2. **3511 Reagensträger**
+        - Text: Urin
+        - Faktor: 1,15
+        - Ans. allg.: 1
+        - K. bes.: 1
+        - K./Auslagen: 2,50
+        - EUR: 3,35
+     3. **3532 Urinsediment, Phasenkontrastmikroskopie**
+        - Faktor: 1,15
+        - Ans. allg.: 1
+        - K. bes.: 1
+        - K./Auslagen: 2,50
+        - EUR: 6,03
+     4. **3652 Urinstreifentest**
+        - Faktor: 1,15
+        - Ans. allg.: 1
+        - K. bes.: 1
+        - K./Auslagen: 2,35
+        - EUR: 2,35
+     5. **3654 Addis-Count**
+        - Text: Ery/Leuko
+        - Faktor: 1,15
+        - Ans. allg.: 2
+        - K. bes.: 1
+        - K./Auslagen: 10,72
+        - EUR: 10,72
+     6. **3716 Osmolarität**
+        - Faktor: 1,15
+        - Ans. allg.: 1
+        - K. bes.: 1
+        - K./Auslagen: 2,50
+        - EUR: 3,35
+     7. **4606 Keimzahl**
+        - Faktor: 1,15
+        - Ans. allg.: 1
+        - K. bes.: 1
+        - K./Auslagen: 16,76
+        - EUR: 16,76
+     8. **4607 Hemmstoffnachweis, je Material**
+        - Faktor: 1,15
+        - Ans. allg.: 1
+        - K. bes.: 1
+        - K./Auslagen: 4,02
+        - EUR: 4,02
+     9. **4715 Pilzkultur, einfach, je Nährmedium**
+        - Faktor: 1,15
+        - Ans. allg.: 1
+        - K. bes.: 1
+        - K./Auslagen: 6,70
+        - EUR: 6,70
+     10. **3911H3 TPA, Ligandenassay**
+        - Text: BTA 22
+        - Faktor: 1,15
+        - Ans. allg.: 1
+        - K. bes.: 1
+        - K./Auslagen: 30,16
+        - EUR: 30,16
+     11. **A383 Erfüllung aufwändiger Hygienemaßnahmen**
+        - Text: Hygienemaßnahme im Rahmen der Covid 19 Pandemie
+        - Faktor: 1,00
+        - Ans. allg.: 1
+        - K. bes.: 1
+        - K./Auslagen: 4,02
+        - EUR: 4,02
+     12. **5 Untersuchung, symptombezogen**
+        - Faktor: 2,30
+        - Ans. allg.: 1
+        - K. bes.: 1
+        - K./Auslagen: 10,72
+        - EUR: 10,72
+     13. **34 Beratung einer Lebensveränderung max.**
+        - Faktor: 2,30
+        - Ans. allg.: 1
+        - K. bes.: 1
+        - K./Auslagen: 40,22
+        - EUR: 40,22
+     14. **70 OP Anmeldung**
+        - Faktor: 2,30
+        - Ans. allg.: 1
+        - K. bes.: 1
+        - K./Auslagen: 5,36
+        - EUR: 5,36
+     15. **250 Blutentnahme, Venen**
+        - Text: Organ: Blase/RH
+        - Faktor: 1,80
+        - Ans. allg.: 1
+        - K. bes.: 1
+        - K./Auslagen: 4,20
+        - EUR: 4,20
+     16. **410 Sonographie, Organ**
+        - Text: Organ: Blase/RH
+        - Faktor: 2,30
+        - Ans. allg.: 1
+        - K. bes.: 1
+        - K./Auslagen: 26,81
+        - EUR: 26,81
+     17. **420 Folgesonographie, Organ max. 3 Organe**
+        - Text: Organ: Niere rechts
+        - Faktor: 2,30
+        - Ans. allg.: 1
+        - K. bes.: 1
+        - K./Auslagen: 10,72
+        - EUR: 10,72
+     18. **420 Folgesonographie, Organ max. 3 Organe**
+        - Text: Organ: Prostata
+        - Faktor: 2,30
+        - Ans. allg.: 1
+        - K. bes.: 1
+        - K./Auslagen: 10,72
+        - EUR: 10,72
+     19. **420 Folgesonographie, Organ max. 3 Organe**
+        - Text: Organ: Niere links
+        - Faktor: 2,30
+        - Ans. allg.: 1
+        - K. bes.: 1
+        - K./Auslagen: 10,72
+        - EUR: 10,72
+     20. **3557 Kalium**
+        - Faktor: 1,15
+        - Ans. allg.: 2
+        - K. bes.: 1
+        - K./Auslagen: 4,02
+        - EUR: 4,02
+     21. **4044 Ähnliche Untersuchung**
+        - Text: Freies PSA
+        - Faktor: 1,15
+        - Ans. allg.: 1
+        - K. bes.: 1
+        - K./Auslagen: 23,46
+        - EUR: 23,46
+     22. **3584H1 Harnstoff**
+        - Faktor: 1,15
+        - Ans. allg.: 2
+        - K. bes.: 1
+        - K./Auslagen: 5,36
+        - EUR: 5,36
+     23. **3573H3**
+        - Faktor: 1,15
+        - Ans. allg.: 1
+        - K. bes.: 1
+        - K./Auslagen: 4,02
+        - EUR: 4,02
+
+2. **Zusammenfassung:**
+   - **Zwischensumme:** 220,00 EUR
+   - **Steuer:** 0,00 EUR
+   - **Rechnungsbetrag:** 220,00 EUR
+
+3. **Seitenzahlangabe:**
+   - Seite 2 von 2
+
+4. **Rechnungsinformationen:**
+   - Rechnungsnummer: X731902429 vom 31.01.2022
+   - Bank: mediserv Bank GmbH
+   - Adresse: 66094 Saarbrücken

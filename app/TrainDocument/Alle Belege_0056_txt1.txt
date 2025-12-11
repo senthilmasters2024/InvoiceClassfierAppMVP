@@ -1,0 +1,70 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Absender:**
+- Name: Stephan Bach
+- Adresse: Im Eichwäldchen 35, 60488 Frankfurt am Main
+- Beruf: bevollm. Bezirksschornsteinfeger
+- Telefon: 069 - 21 0000 10
+- Steuernummer: 012 803 06555
+
+**Empfänger:**
+- Name: Frau Maria Mustermann
+- Adresse: Musterallee 1, 54321 Musterdorf
+
+**Bankdetails:**
+- Bank: Deutsche Bank
+- IBAN: DE51 5007 0024 0033 2817 00
+- BIC: DEUTDEDBFRA
+
+**Rechnungsdetails:**
+- Rechnungsnummer: J-23-02001
+- Datum: 27.07.2023
+- Zahlbar ohne Abzug bis zum: 06.08.2023
+
+**Rechnung (Leistungsbezeichnung):**
+
+1. **hoheitliche Gebühren**
+   - laut Verordnung über die Kehrung und Überprüfung von Anlagen (Kehr- und Überprüfungsordnung - KÜO) vom 16.06.2009 (BGBl. I S. 1292), zuletzt geändert am 26.10.2021 (BGBl. I S. 4740)
+     1. **Ausstellung Fst.Bescheides-bis 3 Fst./Dunst.**
+        - KÜO: 1.1
+        - Anzahl: 1
+        - Einzelbetrag EUR: 12,00
+        - Betrag EUR: 12,00
+     2. **Grundwert Feuerstättenschau je Gebäude**
+        - KÜO: 2.1
+        - Anzahl: 1
+        - Einzelbetrag EUR: 14,04
+        - Betrag EUR: 14,04
+     3. **Feuerstättenschau an Abgasanlage- /gruppe**
+        - KÜO: 2.3.1
+        - Anzahl: 1
+        - Bis m: 33
+        - Einzelbetrag EUR: 39,60
+        - Betrag EUR: 39,60
+     4. **Zuschlag je Feuerstätte/Dunstabzugshaube**
+        - KÜO: 2.4
+        - Anzahl: 3
+        - Einzelbetrag EUR: 7,20
+        - Betrag EUR: 21,60
+     5. **Überprüfung der Nachrüstung von Ausstattungen von Zentralheizungen in bestehenden Gebäuden / Pflichterfüllung**
+        - KÜO: 3.10
+        - Anzahl: 1
+        - Einzelbetrag EUR: 8,40
+        - Betrag EUR: 8,40
+     6. **Überprüfung der Wärmedämmung von Leitungen und Armaturen gemäß GEG**
+        - KÜO: 3.4
+        - Anzahl: 1
+        - Einzelbetrag EUR: 1,80
+        - Betrag EUR: 1,80
+     7. **Überprüfung der Außerbetriebnahme von Heizkesseln gemäß GEG**
+        - KÜO: 3.3
+        - Anzahl: 1
+        - Einzelbetrag EUR: 1,80
+        - Betrag EUR: 1,80
+
+**Zusammenfassung:**
+- Rechnungsendbetrag EUR: 118,10
+- 19% MwSt.: 18,86
+
+**Seitenzahlangabe:**
+- Seite 1 von 1

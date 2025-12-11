@@ -1,0 +1,59 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Datum:** 31.12.2023
+**Seite:** 2
+
+**Text:**
+Die ausgewiesenen Gewinne sind nach § 56 Abs. 6 Satz 1 Nr. 2 InvStG steuerfrei, soweit die insgesamt ab dem 1. Januar 2018 eingetretenen und durch Veräußerung realisierten Wertveränderungen den persönlichen Freibetrag von 100.000 EUR nicht übersteigen. Die Steuerfreiheit kann nur im Rahmen der Einkommensteuerveranlagung geltend gemacht werden.
+
+Ersatzbemessungsgrundlage im Sinne des § 43a Abs. 2 Satz 7, 10, 13 und 14 EStG nach Teilfreistellung und im Sinne des § 56 Abs. 3 Satz 4 InvStG
+Enthalten in den bescheinigten Kapitalerträgen
+Zeile 11 Anlage KAP
+EUR 0,00
+
+Höhe des Verlustes im Sinne des § 20 Abs. 6 Satz 5 EStG
+Zeile 14 Anlage KAP
+EUR 0,00
+
+Höhe des Verlustes im Sinne des § 20 Abs. 6 Satz 6 EStG
+Zeile 15 Anlage KAP
+EUR 0,00
+
+Höhe des in Anspruch genommenen Sparer-Pauschbetrages
+Zeile 16 oder 17 Anlage KAP
+EUR 0,00
+
+Kapitalertragsteuer
+Zeile 37 Anlage KAP
+EUR 610,51
+
+Solidaritätszuschlag
+Zeile 38 Anlage KAP
+EUR 33,57
+
+Kirchensteuer zur Kapitalertragsteuer
+Zeile 39 Anlage KAP
+EUR 0,00
+
+Summe der angerechneten ausländischen Steuer
+Zeile 40 Anlage KAP
+EUR 0,00
+
+Summe der anrechenbaren
+nach nicht angerechneten ausländischen Steuer
+Zeile 41 Anlage KAP
+EUR 0,00
+
+Wir weisen Sie darauf hin, dass Sie bei negativem Ausweis verpflichtet sind, die hieraus resultierenden Erträge in Ihrer Einkommensteuererklärung - Zeile 19 der Anlage KAP - gemäß § 32d Absatz 3 EStG anzugeben.
+
+Leistungen aus dem Einlagekonto (§ 27 Abs. 1 - 7 KStG)
+
+nur nachrichtlich:
+Gewinn aus Aktienveräußerungen im Sinne des § 20 Abs. 2 Satz 1 Nr. 1 EStG vor Verrechnung mit sonstigen Verlusten
+im Sinne des § 20 Abs. 2 EStG
+EUR 1.632,62
+
+**Fortsetzung Seite 3**
+
+**Unternehmensinformationen:**
+ING-DiBa AG - Theodor-Heuss-Allee 2 - 60486 Frankfurt am Main - Vorstand: Susanne Klöckner-Breier - Vorstand: Nick Jue (Vorsitzender), Michael Cloysdale, Eddy Hartenstein, Sigrid Kaumeyer, Daniel Liano Manibardo, Dr. Ralph Malisch - Sitz: Frankfurt am Main - AG Frankfurt am Main - HRB 7721 - Steuernummer: 047 220 28604 - USt-IdNr.: DE 114 103 475 - Internet: www.ing.de - E-Mail: info@ing.de - BIC: INGDDEFFXXX - Mitglied im Einlagensicherungsfonds

@@ -14,6 +14,8 @@ sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
 import utils.file_handler as file_handler
 import classifier as classifier
 import visualize_classification
+import first_following_classifier as ff_clf
+import first_following_classifier_top40 as ff_top40_clf
 from azuresearchclienttrail import classify_invoices_with_vector_search
 
 # Paths
@@ -27,7 +29,12 @@ CLASSIFIED_DIR = BASE_DIR / "classified"
 
 st.set_page_config(page_title="Unified Invoice App", layout="wide")
 
-tab1, tab2 = st.tabs(["\U0001F4E5 Upload & Classify", "\U0001F4CA Dashboard"])
+tab1, tab2, tab3, tab4 = st.tabs([
+    "\U0001F4E5 Upload & Classify",
+    "\U0001F4CA Dashboard",
+    "\U0001F4C4 First/Following (Full)",
+    "\U0001F3AF First/Following (Top 40%)"
+])
 
 # === Function to Create ZIP of All Classified PDFs ===
 def create_classified_zip():
@@ -168,3 +175,359 @@ with tab2:
 
     st.subheader("\U0001F4E5 Export Predictions as CSV")
     st.download_button("\U0001F4C4 Download Full Predictions CSV", df.to_csv(index=False), file_name="classified_invoices.csv", mime="text/csv")
+
+# ================== Tab 3: First/Following Classifier ==================
+with tab3:
+    st.title("\U0001F4C4 First/Following Document Classifier")
+    st.markdown("""
+    This classifier determines whether a document is a **First** page or
+    a **Following** page using **Google EmbeddingGemma** (local, free embeddings) and ground truth labels.
+
+    **Embedding Model:** `google/embeddinggemma-300m` (768 dimensions, runs locally)
+    **Training Documents:** `app/TrainDocument/` (120 text files)
+    **Ground Truth Labels:** `app/groundtruth/ground_truth_actual_pages.json`
+    """)
+
+    # Show model info if exists
+    model_info = ff_clf.get_model_info()
+    if model_info and model_info['exists']:
+        st.info(f"✅ Model exists: **{model_info['n_samples']}** training samples, **k={model_info['k_neighbors']}**")
+    else:
+        st.warning("⚠️ No trained model found. Please train the model first.")
+
+    st.markdown("---")
+
+    # Training Section
+    st.header("\U0001F393 Training")
+    st.markdown("Train the KNN classifier using training documents and ground truth labels.")
+
+    col1, col2 = st.columns(2)
+
+    with col1:
+        k_neighbors = st.number_input(
+            "Number of neighbors (k)",
+            min_value=1,
+            max_value=10,
+            value=3,
+            help="Number of nearest neighbors for KNN classification"
+        )
+
+    with col2:
+        st.write("")  # Spacer
+        st.write("")  # Spacer
+        if st.button("\U0001F52C Train First/Following Model", use_container_width=True):
+            with st.spinner("Training model with Google EmbeddingGemma (local, free)..."):
+                progress_bar = st.progress(0)
+
+                def update_progress(progress):
+                    progress_bar.progress(progress)
+
+                try:
+                    model, stats = ff_clf.train_ff_knn_model(k=k_neighbors, progress_callback=update_progress)
+
+                    st.success("✅ Training complete!")
+
+                    # Display statistics
+                    col_a, col_b, col_c = st.columns(3)
+                    with col_a:
+                        st.metric("Total Documents", stats['documents_processed'])
+                    with col_b:
+                        st.metric("First Pages", stats['first_count'])
+                    with col_c:
+                        st.metric("Following Pages", stats['following_count'])
+
+                    st.json(stats)
+                except Exception as e:
+                    st.error(f"❌ Training failed: {str(e)}")
+                    st.exception(e)
+
+    st.markdown("---")
+
+    # Classification Section
+    st.header("\U0001F50D Classify Documents")
+    st.markdown("Classify test documents from `uploads/test/` as First or Following.")
+
+    if st.button("\U0001F4CB Classify Test Documents", use_container_width=True):
+        with st.spinner("Loading model and classifying documents..."):
+            try:
+                # Load model
+                model = ff_clf.load_trained_model()
+
+                if model is None:
+                    st.error("❌ Model not found. Please train the model first.")
+                else:
+                    results, predictions_df = ff_clf.classify_ff_test_documents(model)
+
+                    if len(results) == 0:
+                        st.warning("⚠️ No test documents found in uploads/test/")
+                    else:
+                        st.success(f"✅ Classified {len(results)} documents!")
+
+                        # Display results
+                        st.subheader("Classification Results")
+                        st.dataframe(predictions_df, use_container_width=True)
+
+                        # Summary statistics
+                        st.subheader("Summary")
+                        label_counts = predictions_df['PredictedLabel'].value_counts()
+                        col1, col2 = st.columns(2)
+                        with col1:
+                            st.metric("First Pages", label_counts.get("First", 0))
+                        with col2:
+                            st.metric("Following Pages", label_counts.get("Following", 0))
+
+                        # Download button
+                        st.download_button(
+                            "\U0001F4E5 Download Results CSV",
+                            predictions_df.to_csv(index=False),
+                            file_name="ff_classification_results.csv",
+                            mime="text/csv"
+                        )
+            except Exception as e:
+                st.error(f"❌ Classification failed: {str(e)}")
+                st.exception(e)
+
+    st.markdown("---")
+
+    # Upload & Classify Individual Document
+    st.header("\U0001F4E4 Upload Single Document")
+    st.markdown("Upload a PDF or TXT file to classify it as First or Following.")
+
+    uploaded_file = st.file_uploader(
+        "Choose a file",
+        type=["pdf", "txt"],
+        key="ff_single_upload",
+        help="Upload a single document for instant classification"
+    )
+
+    if uploaded_file and st.button("Classify Uploaded Document"):
+        with st.spinner("Processing..."):
+            try:
+                # Load model
+                model = ff_clf.load_trained_model()
+
+                if model is None:
+                    st.error("❌ Model not found. Please train the model first.")
+                else:
+                    # Save temp file
+                    temp_dir = BASE_DIR / "temp"
+                    temp_dir.mkdir(exist_ok=True)
+                    temp_path = temp_dir / uploaded_file.name
+
+                    with open(temp_path, "wb") as f:
+                        f.write(uploaded_file.getbuffer())
+
+                    # Classify
+                    result = ff_clf.classify_single_document(model, temp_path)
+
+                    if "error" in result:
+                        st.error(f"❌ Error: {result['error']}")
+                    else:
+                        # Display result
+                        st.success(f"✅ Classification: **{result['prediction']}**")
+                        st.metric("Confidence", f"{result['confidence']:.2%}")
+
+                        st.subheader("Top 3 Similar Training Documents")
+                        for i, (neighbor, sim) in enumerate(
+                            zip(result['neighbors'], result['similarities']), 1
+                        ):
+                            st.markdown(f"{i}. `{neighbor}` - Similarity: **{sim:.4f}**")
+
+                    # Clean up temp file
+                    if temp_path.exists():
+                        temp_path.unlink()
+
+            except Exception as e:
+                st.error(f"❌ Classification failed: {str(e)}")
+                st.exception(e)
+
+    st.markdown("---")
+
+    # Visualization Section
+    st.header("\U0001F4CA Visualization")
+    st.markdown("Generate PCA visualizations to see the embedding space distribution.")
+
+    if st.button("\U0001F4C8 Generate First/Following PCA Plot", use_container_width=True):
+        with st.spinner("Generating visualization..."):
+            try:
+                plot_path = ff_clf.generate_ff_pca_visualization()
+                st.success("✅ Visualization generated!")
+
+                # Display plot
+                ff_plot_2d = BASE_DIR / "results" / "ff_pca_2d.html"
+                ff_plot_3d = BASE_DIR / "results" / "ff_pca_3d.html"
+
+                viz_tab1, viz_tab2 = st.tabs(["2D PCA", "3D PCA"])
+
+                with viz_tab1:
+                    if ff_plot_2d.exists():
+                        with open(ff_plot_2d, 'r', encoding='utf-8') as f:
+                            html_content = f.read()
+                        components.html(html_content, height=600, scrolling=True)
+                    else:
+                        st.warning("2D plot not generated.")
+
+                with viz_tab2:
+                    if ff_plot_3d.exists():
+                        with open(ff_plot_3d, 'r', encoding='utf-8') as f:
+                            html_content = f.read()
+                        components.html(html_content, height=700, scrolling=True, width=1100)
+                    else:
+                        st.info("3D plot requires at least 3 embeddings.")
+
+            except Exception as e:
+                st.error(f"❌ Visualization failed: {str(e)}")
+                st.exception(e)
+
+# ================== Tab 4: Top 40% First/Following Classifier ==================
+with tab4:
+    st.title("\U0001F3AF First/Following Classifier (Top 40%)")
+    st.markdown("""
+    This classifier uses only the **first 40% of document text** (headers/top portion) for classification.
+    This approach is more efficient and often more accurate since document headers are most distinctive.
+
+    **Embedding Model:** `google/embeddinggemma-300m` (768 dimensions, runs locally on CPU)
+    **Text Used:** Top 40% of each document
+    **Training Documents:** `app/TrainDocument/` (120 text files)
+    **Ground Truth Labels:** `app/groundtruth/ground_truth_actual_pages.json`
+    """)
+
+    # Show model info
+    model_info = ff_top40_clf.get_model_info_top40()
+    if model_info and model_info['exists']:
+        st.info(f"✅ Top 40% Model: **{model_info['n_samples']}** samples, **k={model_info['k_neighbors']}**, using **{model_info['text_percentage']}**")
+    else:
+        st.warning("⚠️ No Top 40% model trained yet. Train below.")
+
+    st.markdown("---")
+
+    # Training
+    st.header("\U0001F393 Training")
+    col1, col2 = st.columns(2)
+
+    with col1:
+        k_top40 = st.number_input("Number of neighbors (k)", 1, 10, 3, key="k_top40")
+
+    with col2:
+        st.write("")
+        st.write("")
+        if st.button("\U0001F52C Train Top 40% Model", width='stretch'):
+            with st.spinner("Training with top 40% using Google EmbeddingGemma..."):
+                progress_bar = st.progress(0)
+
+                def update_progress(p):
+                    progress_bar.progress(p)
+
+                try:
+                    model, stats = ff_top40_clf.train_ff_top40_knn_model(k=k_top40, progress_callback=update_progress)
+                    st.success("✅ Top 40% model trained!")
+
+                    col_a, col_b, col_c, col_d = st.columns(4)
+                    col_a.metric("Total", stats['documents_processed'])
+                    col_b.metric("First", stats['first_count'])
+                    col_c.metric("Following", stats['following_count'])
+                    col_d.metric("Text Used", stats['text_percentage_used'])
+
+                    st.json(stats)
+                except Exception as e:
+                    st.error(f"❌ Training failed: {str(e)}")
+                    st.exception(e)
+
+    st.markdown("---")
+
+    # Classification
+    st.header("\U0001F50D Classify Documents")
+    if st.button("\U0001F4CB Classify with Top 40% Model", width='stretch'):
+        with st.spinner("Classifying..."):
+            try:
+                model = ff_top40_clf.load_trained_model_top40()
+                if not model:
+                    st.error("❌ Train model first")
+                else:
+                    results, df = ff_top40_clf.classify_ff_top40_test_documents(model)
+                    if len(results) == 0:
+                        st.warning("⚠️ No test documents")
+                    else:
+                        st.success(f"✅ Classified {len(results)} documents!")
+                        st.dataframe(df, width='stretch')
+
+                        lc = df['PredictedLabel'].value_counts()
+                        col1, col2 = st.columns(2)
+                        col1.metric("First", lc.get("First", 0))
+                        col2.metric("Following", lc.get("Following", 0))
+
+                        st.download_button(
+                            "\U0001F4E5 Download CSV",
+                            df.to_csv(index=False),
+                            file_name="ff_top40_results.csv",
+                            mime="text/csv"
+                        )
+            except Exception as e:
+                st.error(f"❌ Failed: {str(e)}")
+                st.exception(e)
+
+    st.markdown("---")
+
+    # Single upload
+    st.header("\U0001F4E4 Single Upload")
+    uploaded = st.file_uploader("Upload file", ["pdf", "txt"], key="ff_top40_upload")
+
+    if uploaded and st.button("Classify Single"):
+        with st.spinner("Processing..."):
+            try:
+                model = ff_top40_clf.load_trained_model_top40()
+                if not model:
+                    st.error("❌ Train first")
+                else:
+                    temp_dir = BASE_DIR / "temp"
+                    temp_dir.mkdir(exist_ok=True)
+                    temp_path = temp_dir / uploaded.name
+
+                    with open(temp_path, "wb") as f:
+                        f.write(uploaded.getbuffer())
+
+                    result = ff_top40_clf.classify_single_document_top40(model, temp_path)
+
+                    if "error" in result:
+                        st.error(f"❌ {result['error']}")
+                    else:
+                        st.success(f"✅ **{result['prediction']}**")
+                        st.metric("Confidence", f"{result['confidence']:.2%}")
+
+                        st.subheader("Top 3 Similar")
+                        for i, (n, s) in enumerate(zip(result['neighbors'], result['similarities']), 1):
+                            st.markdown(f"{i}. `{n}` - **{s:.4f}**")
+
+                    if temp_path.exists():
+                        temp_path.unlink()
+            except Exception as e:
+                st.error(f"❌ {str(e)}")
+                st.exception(e)
+
+    st.markdown("---")
+
+    # Visualization
+    st.header("\U0001F4CA Visualization")
+    if st.button("\U0001F4C8 Generate Top 40% PCA", width='stretch'):
+        with st.spinner("Generating..."):
+            try:
+                ff_top40_clf.generate_ff_top40_pca_visualization()
+                st.success("✅ Generated!")
+
+                plot_2d = BASE_DIR / "results" / "ff_top40_pca_2d.html"
+                plot_3d = BASE_DIR / "results" / "ff_top40_pca_3d.html"
+
+                viz1, viz2 = st.tabs(["2D", "3D"])
+
+                with viz1:
+                    if plot_2d.exists():
+                        with open(plot_2d, 'r') as f:
+                            components.html(f.read(), height=600, scrolling=True)
+
+                with viz2:
+                    if plot_3d.exists():
+                        with open(plot_3d, 'r') as f:
+                            components.html(f.read(), height=700, scrolling=True, width=1100)
+            except Exception as e:
+                st.error(f"❌ {str(e)}")
+                st.exception(e)

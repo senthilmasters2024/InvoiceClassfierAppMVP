@@ -1,0 +1,62 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Kontaktdaten:**
+- PD Dr. med. Michael Zimny
+- Dr. med. Lutz-Hendrik Holle
+- PD Dr. med. Thomas Rink
+- Dr. med. Peter Acker
+- Sabine Braun
+- Peer A. Ott
+- Dr. med. Alexander Barac
+- Prof. Dr. med. Rigobert Klett
+- Dr. med. Sabrina Schwenzer
+
+**Adressen:**
+- Nußallee 7 - Haus F - 63450 Hanau
+  - Tel 06181-922 11-0 Fax 06181-922 11-10
+- Herrnstraße 51 - 63065 Offenbach
+  - Tel 069 -98 55 85 -95 Fax 069 - 98 55 85-96
+- Paul-Zipp-Straße 171 - 35398 Gießen
+  - Tel 0641-80899-450 Fax 0641-80899-499
+- Goetheplatz 1 - 60313 Frankfurt
+  - Tel 069 - 2199-7755 Fax 069 - 2199-7909
+
+**Patientendaten:**
+- Name: Frau Maria Mustermann
+- Adresse: Musterallee 1, 54321 Musterdorf
+
+**Rechnungsdaten:**
+- Rechnungsdatum: 03.06.2022
+- Rechnungsnummer: 166352
+- Gesamtbetrag: € 55,00
+
+**Bankverbindung:**
+- NUKLEARMEDIZIN HANAU
+- IBAN DE15 5065 0023 0000 3049 49
+- BIC HELADEF1HAN
+
+**Steuernummer:**
+- Steuer-Nr. 22/367/60220
+
+**Rechnungseinzelpositionen:**
+1. Beratung (auch per Telefongespräch)
+   - GO-Nummer: 1
+   - Auslagen: -
+   - Gebühr: 4,66
+   - Faktor: 2,30
+   - Summe: 10,72
+2. Osteodensitometrie
+   - GO-Nummer: 5475
+   - Auslagen: 2,08
+   - Gebühr: 17,49
+   - Faktor: 1,80
+   - Summe: 33,56
+3. Symptombezogene Untersuchung
+   - GO-Nummer: 5
+   - Auslagen: -
+   - Gebühr: 4,66
+   - Faktor: 2,30
+   - Summe: 10,72
+
+**Seitenzahlangabe:**
+- 03.06.22 SEITE 1

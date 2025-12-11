@@ -1,0 +1,88 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+1. **Zeitrahmen und Datum:**
+   - Einkäufe insgesamt vom 01.01.2022 bis 31.12.2022
+   - Datum: 19.03.2024
+
+2. **Tabelle mit Rezeptdetails:**
+   - Spaltenüberschriften:
+     1. VArt
+     2. Datum
+     3. PZN
+     4. Artikelbezeichnung
+     5. DAR
+     6. Einheit
+     7. Mg
+     8. VK
+     9. Zuz.
+     10. Mehrk.
+     11. Gesamt
+
+   - Rezeptdetails:
+     1. Rezept
+        - Datum: 24.02.2022
+        - PZN: 12672124
+        - Artikelbezeichnung: FOSFOMYCIN AL 3 G
+        - DAR: GRA
+        - Einheit: 1 St
+        - Mg: 1
+        - VK: 16,79 €
+        - Zuz.: 5,00 €
+        - Mehrk.: 0,00 €
+        - Gesamt: 5,00 €
+     2. Rezept
+        - Datum: 16.02.2022
+        - PZN: 13705133
+        - Artikelbezeichnung: ROSUVASTATIN AXIOMED 2... FTA
+        - DAR: 98 St
+        - Einheit: 1
+        - Mg: 22,74 €
+        - VK: 5,00 €
+        - Zuz.: 0,00 €
+        - Mehrk.: 5,00 €
+     3. Rezept
+        - Datum: 16.02.2022
+        - PZN: 09392208
+        - Artikelbezeichnung: CANDESARTANZENTIVA 4MG TAB
+        - DAR: 98 St
+        - Einheit: 1
+        - Mg: 17,56 €
+        - VK: 0,00 €
+        - Zuz.: 0,00 €
+        - Mehrk.: 0,00 €
+     4. Rezept
+        - Datum: 16.02.2022
+        - PZN: 05391732
+        - Artikelbezeichnung: BISOPROLOL 1A PHARMA 2.5... FTA
+        - DAR: 100 St
+        - Einheit: 1
+        - Mg: 13,07 €
+        - VK: 5,00 €
+        - Zuz.: 0,00 €
+        - Mehrk.: 5,00 €
+
+3. **Gesamtkosten:**
+   - Gesamt: 114,35 €
+
+4. **Zusammenfassung der Rezeptarten und Kosten:**
+   - GKV-Rezept: 75,00 €
+   - Privatrezept: 0,00 €
+   - Zuzahlungen: 75,00 €
+   - Grünes Rezept: 0,00 €
+   - Mehrkosten: 0,00 €
+   - Normalverkauf: 39,35 €
+
+5. **Hinweis:**
+   - Für Kassenrezepte gilt: Leistungsempfänger ist die Krankenkasse. Diese Aufstellung berechtigt nicht zum Vorsteuerabzug.
+
+6. **Schlussbemerkung:**
+   - Dieses Schreiben wurde elektronisch erstellt und ist ohne Unterschrift gültig.
+
+7. **Registrierungs- und Steuerinformationen:**
+   - Registernummer: HRA5397
+   - Steuernummer: 03583361687
+   - Handelsregister: Amtsgericht Offenbach
+   - USt-IdNr.: DE312185190
+
+8. **Seitenzahlangabe:**
+   - Seite: 2/2

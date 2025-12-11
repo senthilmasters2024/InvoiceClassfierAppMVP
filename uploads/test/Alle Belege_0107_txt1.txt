@@ -1,0 +1,64 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Kontaktdaten des Arztes:**
+- Name: Dr. med. Alexander Klarner
+- Facharzt für Orthopädie und Unfallchirurgie
+- Sportmedizin
+- BG-Unfallheilbehandlung
+- Adresse: Bahnhofstraße 10, 63165 Mühlheim am Main
+- Telefon: 06108/74999
+- Fax: 06108/81565
+- E-Mail: info@dr-klarner.de
+- Website: www.dr-klarner.de
+- Steuernummer: 035 835 35431
+
+**Patientin:**
+- Name: Maria Mustermann
+- Adresse: Musterallee 1, 54321 Musterdorf
+
+**Rechnungsdaten:**
+- Datum: 21.03.23
+- Re.-Nr.: 50760
+- Rechnungsbetrag: EUR 153,00
+- Zahlungsziel: 21.04.23
+- Bankverbindung:
+  - Sparkasse Langen-Seligenstadt
+  - IBAN: DE43 5065 2124 0008 1285 30
+  - BIC: HELADEF1SLS
+
+**Diagnosen:**
+- Plantarfasziitis (M72.2RG)
+
+**Leistungen:**
+
+1. **Datum:** 07.03.23
+   - **GO-Nr.:** 302A
+   - **Leistungsbezeichnung:** Radiale Stoßwellentherapie
+     - Besondere Schwierigkeit der technischen Leistung mit erheblichem zusätzlichen Zeitaufwand
+   - **Gebühr:** 14,57
+   - **Faktor:** 3,500
+   - **Betrag:** 51,00
+
+2. **Datum:** 14.03.23
+   - **GO-Nr.:** 302A
+   - **Leistungsbezeichnung:** Radiale Stoßwellentherapie
+     - Besondere Schwierigkeit der technischen Leistung mit erheblichem zusätzlichen Zeitaufwand
+   - **Gebühr:** 14,57
+   - **Faktor:** 3,500
+   - **Betrag:** 51,00
+
+3. **Datum:** 21.03.23
+   - **GO-Nr.:** 302A
+   - **Leistungsbezeichnung:** Radiale Stoßwellentherapie
+     - Besondere Schwierigkeit der technischen Leistung mit erheblichem zusätzlichen Zeitaufwand
+   - **Gebühr:** 14,57
+   - **Faktor:** 3,500
+   - **Betrag:** 51,00
+
+**Gesamtbetrag:** EUR 153,00
+
+**Hinweis:**
+- Bitte Rechnungsnummer und Patientennamen angeben
+
+**Seitenzahlangabe:**
+- Nicht vorhanden

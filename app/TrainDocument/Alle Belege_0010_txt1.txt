@@ -1,0 +1,57 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+1. **Referenznummer:** 5043 915 566
+2. **Datum:** 31.12.2023
+3. **Seite:** 2
+
+**Textlicher Inhalt:**
+- Die ausgewiesenen Gewinne sind nach § 56 Abs. 6 Satz 1 Nr. 2 InvStG steuerfrei, soweit die insgesamt ab dem 1. Januar 2018 eingetretenen und durch Veräußerung realisierten Wertveränderungen den persönlichen Freibetrag von 100.000 EUR nicht übersteigen. Die Steuerfreiheit kann nur im Rahmen der Einkommensteuerveranlagung geltend gemacht werden.
+
+**Tabellarischer Inhalt:**
+1. **Ersatzbemessungsgrundlage im Sinne des § 43a Abs. 2 Satz 7, 10, 13 und 14 EStG nach Teilfreistellung und im Sinne des § 56 Abs. 3 Satz 4 InvStG**
+   - Enthalten in den bescheinigten Kapitalerträgen
+   - Zeile 11 Anlage KAP
+   - EUR: 0,00
+
+2. **Höhe des Verlustes im Sinne des § 20 Abs. 6 Satz 5 EStG**
+   - Zeile 14 Anlage KAP
+   - EUR: 0,00
+
+3. **Höhe des Verlustes im Sinne des § 20 Abs. 6 Satz 6 EStG**
+   - Zeile 15 Anlage KAP
+   - EUR: 0,00
+
+4. **Höhe des in Anspruch genommenen Sparer-Pauschbetrages**
+   - Zeile 16 oder 17 Anlage KAP
+   - EUR: 0,00
+
+5. **Kapitalertragsteuer**
+   - Zeile 37 Anlage KAP
+   - EUR: 19,24
+
+6. **Solidaritätszuschlag**
+   - Zeile 38 Anlage KAP
+   - EUR: 1,05
+
+7. **Kirchensteuer zur Kapitalertragsteuer**
+   - Zeile 39 Anlage KAP
+   - EUR: 0,00
+
+8. **Summe der angerechneten ausländischen Steuer**
+   - Zeile 40 Anlage KAP
+   - EUR: 0,00
+
+9. **Summe der anrechenbaren noch nicht angerechneten ausländischen Steuer**
+   - Zeile 41 Anlage KAP
+   - EUR: 0,00
+
+**Zusätzliche Informationen:**
+- Wir weisen Sie darauf hin, dass Sie bei negativem Ausweis verpflichtet sind, die hieraus resultierenden Erträge in Ihrer Einkommensteuererklärung - Zeile 19 der Anlage KAP - gemäß § 32d Absatz 3 EStG anzugeben.
+- Diese Bescheinigung ist maschinell erstellt und wird nicht unterschrieben.
+
+**Unternehmensinformationen:**
+- ING-DiBa AG - Theodor-Heuss-Allee 2 - 60486 Frankfurt am Main
+- Vorsitzende des Aufsichtsrates: Susanne Klöß-Braekler
+- Vorstand: Nick Jue (Vorsitzender), Michael Clijstersdale, Eddy Hennig, Sigrid Kazmiersky, Daniel Liano Manibardo, Dr. Ralph Müller
+- Sitz: Frankfurt am Main - AG Frankfurt am Main - HRB 7727
+- Steuernummer: 047 220 28004 - USt-IdNr.: DE 114 103 475 - Internet: www.ing.de - E-Mail: info@ing.de - BIC: INGDDEFFXXX - Mitglied im Einlagensicherungsfonds

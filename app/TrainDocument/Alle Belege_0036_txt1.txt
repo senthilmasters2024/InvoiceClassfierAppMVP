@@ -1,0 +1,113 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Absender:**
+- Union Krankenversicherung AG
+- 66099 Saarbrücken
+- PREMIUMADRESS
+- 01 2FF1 AFE2 34 2000 2202
+- DV 07.23
+- 0,85 Deutsche Post
+
+**Empfänger:**
+- Herr Max Mustermann
+- Musterstraße 1
+- 12345 Musterstadt
+
+**Service-Team:**
+- Telefon: 0681/844-7700
+- E-Mail: service-leistung@ukv.de
+- Mo - Fr von 8 - 18 Uhr
+
+**Datum:**
+- 25.07.2023
+
+**Betreff:**
+- Leistungsabrechnung (kann für steuerliche Zwecke verwendet werden)
+
+**Text:**
+- Ihre Unterlagen haben wir bearbeitet. Einzelheiten dazu finden Sie in der folgenden Aufstellung. Bitte beachten Sie, dass auch Rückseiten bedruckt sein können.
+
+**Tabelle:**
+
+1. **Rechnung/Beleg**
+   - Heilpraktikerrechnung
+     - Beleg vom 17.07.2023
+     - ambulante Behandlung
+     - 17.05.2023 - 05.07.2023
+
+2. **Rechnungsbetrag in €**
+   - 225,21
+
+3. **Kürzungsbetrag in €**
+   - -49,07
+   - -49,07
+   - -49,07
+
+4. **Erstattungsfähig in €**
+   - 78,00
+
+5. **%-Satz**
+   - 80
+
+6. **Auszahlung in €**
+   - 62,40
+
+7. **Tarif**
+   - NaturPRIVAT 9987A
+   - NaturPRIVAT 9987B
+   - NaturPRIVAT 9987C
+
+8. **Hinweis**
+   - NaturPRIVAT
+
+**Gesamtsumme:**
+- 62,40 Euro
+
+**Banküberweisung:**
+- Den Betrag über 62,40 EUR haben wir auf folgendes Konto überwiesen (aus Datenschutzgründen werden nur einzelne Zeichen und Ziffern der Bankverbindung angedruckt):
+  - IBAN: DE98****************245
+  - BIC: **********OFF
+  - Kontoinhaber: Rasbernig Eveline
+
+**Unternehmensinformationen:**
+- Union Krankenversicherung
+- Aktiengesellschaft
+- 66099 Saarbrücken
+- Haus- und Paketanschrift: Peter-Zimmer-Straße 2 · 66123 Saarbrücken
+- Telefon +49 681 844-0
+- service@ukv.de
+- www.ukv.de
+
+**Vorstand:**
+- Isabella Martorell Naß (Vorsitzende)
+- Martin Fleischer
+- Katharina Jessel
+
+**Vorsitzender des Aufsichtsrats:**
+- Andreas Kolb
+
+**Handelsregister:**
+- AG Saarbrücken HRB 7184
+
+**Konto:**
+- SaarLB
+- IBAN DE21 5905 0000 0007 9000 04
+- BIC SALADES5XXX
+
+**Gläubiger-ID:**
+- DE69UKV00000157419
+
+**Sitz:**
+- Saarbrücken
+
+**Versicherungsteuer-Nr.:**
+- 814/9081409388
+
+**Umsatzsteuer-ID-Nr.:**
+- DE138118055
+
+**Datenschutzhinweis:**
+- Datenschutz ist uns wichtig. Nähere Informationen dazu finden Sie auf unserer Homepage unter der Rubrik Datenschutzhinweise/Merkblätter zur Datenverarbeitung. Versicherungsbeiträge sind umsatzsteuerfrei.
+
+**Seitenzahlangabe:**
+- Nicht vorhanden

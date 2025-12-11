@@ -1,0 +1,64 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Apothekeninformationen:**
+- Name: Neue Raths-Apotheke
+- Adresse: Bahnhofstr. 1, 63165 Mühlheim
+- Telefon: 06108/97880
+- Fax: 06108/978820
+- Datum: 19.03.2024
+
+**Kundeninformationen:**
+- Name: Frau Maria Mustermann
+- Adresse: Musterallee 1, 54321 Musterdorf
+
+**Tabelle: Sammelbeleg Einkäufe insgesamt**
+
+Die Tabelle hat die folgenden Spaltenüberschriften:
+
+1. VArt
+2. Datum
+3. PZN
+4. Artikelbezeichnung
+5. DAR
+6. Einheit
+7. Mg
+8. VK
+9. Zuz.
+10. Mehrk.
+11. Gesamt
+
+Die Daten der Tabelle sind:
+
+| VArt   | Datum     | PZN      | Artikelbezeichnung                          | DAR   | Einheit | Mg  | VK    | Zuz.  | Mehrk. | Gesamt |
+|--------|-----------|----------|---------------------------------------------|-------|---------|-----|-------|-------|--------|--------|
+| Rezept | 20.12.2022| 07362893 | PANTOPRAZOL TAD 20MG                        | TMR   | 60 St   | 1   | 16,09 €| 5,00 €| 0,00 € | 5,00 € |
+| Rezept | 23.11.2022| 13705133 | ROSUVASTATIN AXIOMED 2... FTA                |       | 98 St   | 1   | 22,74 €| 5,00 €| 0,00 € | 5,00 € |
+| Rezept | 23.11.2022| 09392208 | CANDESARTANZENTIVA 4MG TAB                   |       | 98 St   | 1   | 17,56 €| 0,00 €| 0,00 € | 0,00 € |
+| Rezept | 23.11.2022| 05391732 | BISOPROLOL 1A PHARMA 2.5... FTA              |       | 100 St  | 1   | 13,07 €| 5,00 €| 0,00 € | 5,00 € |
+| Normal | 01.11.2022| 06569161 | SILOMAT DMP INT GEGEN REIZ HKP               |       | 12 St   | 1   | 10,45 €| 0,00 €| 0,00 € | 10,45 €|
+| Normal | 29.10.2022| 09892879 | ASPECTON HUSTENTROPFEN TEI                    |       | 30 ml   | 1   | 9,95 € | 0,00 €| 0,00 € | 9,95 € |
+| Normal | 28.10.2022| 11663531 | SILOMAT GG REIZH EIBI/HON SIR                |       | 100 ml  | 1   | 10,20 €| 0,00 €| 0,00 € | 10,20 €|
+| Rezept | 28.09.2022| 10516644 | PANTOPRAZOL 20MG MIC LAB TMR                 |       | 56 St   | 1   | 14,65 €| 0,00 €| 0,00 € | 0,00 € |
+| Rezept | 28.09.2022| 09392208 | CANDESARTANZENTIVA 4MG TAB                   |       | 98 St   | 1   | 17,56 €| 0,00 €| 0,00 € | 0,00 € |
+| Rezept | 28.09.2022| 05391732 | BISOPROLOL 1A PHARMA 2.5... FTA              |       | 100 St  | 1   | 13,07 €| 5,00 €| 0,00 € | 5,00 € |
+| Rezept | 17.08.2022| 13785600 | ROSUVASTAT RATIOPHARM 20...FTA               |       | 100 St  | 1   | 22,71 €| 5,00 €| 0,00 € | 5,00 € |
+| Rezept | 17.08.2022| 09392208 | CANDESARTANZENTIVA 4MG TAB                   |       | 98 St   | 1   | 17,56 €| 0,00 €| 0,00 € | 0,00 € |
+| Rezept | 17.08.2022| 05391732 | BISOPROLOL 1A PHARMA 2.5... FTA              |       | 100 St  | 1   | 13,07 €| 5,00 €| 0,00 € | 5,00 € |
+| Rezept | 02.08.2022| 02517173 | GENT OPHTHAL ATR                             |       | 5 ml    | 1   | 13,40 €| 5,00 €| 0,00 € | 5,00 € |
+| Rezept | 05.07.2022| 09273113 | CANDESARTAN 1A PHARMA 4...TAB                |       | 98 St   | 1   | 16,05 €| 0,00 €| 0,00 € | 0,00 € |
+| Rezept | 05.07.2022| 05391732 | BISOPROLOL 1A PHARMA 2.5... FTA              |       | 100 St  | 1   | 13,07 €| 5,00 €| 0,00 € | 5,00 € |
+| Rezept | 05.07.2022| 10549313 | PANTOPRAZOL ARISTO 20MG TMR                 |       | 50 St   | 1   | 14,32 €| 0,00 €| 0,00 € | 0,00 € |
+| Rezept | 12.05.2022| 13705133 | ROSUVASTATIN AXIOMED 2... FTA                |       | 98 St   | 1   | 22,74 €| 5,00 €| 0,00 € | 5,00 € |
+| Rezept | 12.05.2022| 09392208 | CANDESARTANZENTIVA 4MG TAB                   |       | 98 St   | 1   | 17,56 €| 0,00 €| 0,00 € | 0,00 € |
+| Rezept | 12.05.2022| 05391732 | BISOPROLOL 1A PHARMA 2.5... FTA              |       | 100 St  | 1   | 13,07 €| 5,00 €| 0,00 € | 5,00 € |
+| Normal | 12.05.2022| 06569161 | SILOMAT DMP INT GEGEN REIZ HKP               |       | 12 St   | 1   | 10,45 €| 0,00 €| 0,00 € | 10,45 €|
+| Rezept | 12.05.2022| 10516644 | PANTOPRAZOL 20MG MIC LAB TMR                 |       | 56 St   | 1   | 14,65 €| 0,00 €| 0,00 € | 0,00 € |
+
+**Seitenzahlangabe:**
+- Seite: 1/2
+
+**Registerinformationen:**
+- Registernummer: HRA5397
+- Steuernummer: 03583361687
+- Handelsregister: Amtsgericht Offenbach
+- UST-IdNr.: DE312185190

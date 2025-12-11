@@ -1,0 +1,43 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Seitenzahlangabe:**
+- Seite 2 zum Schreiben vom 29.11.2023
+
+**Empfänger:**
+- Frau Maria Mustermann
+
+**Titel:**
+- Detaillierte Angaben zu Ihrer Zuzahlung
+
+**Tabelle:**
+
+1. **Spaltenüberschriften:**
+   1. Leistung und / oder Leistungserbringer
+   2. Zeitraum/ Datum
+   3. Anzahl
+   4. Rechnungsbetrag €
+   5. Zuzahlung prozentual €
+   6. Zuzahlung je Verordnung €
+   7. Zuzahlungsbetrag €
+
+2. **Tabelleninhalt:**
+   - Krankenhausbehandlung
+     - Zeitraum/Datum: 12.10.2023 - 16.10.2023
+     - Anzahl: 5
+     - Zuzahlungsbetrag €: 50,00
+     - Leistungserbringer: Artemed Gem. Gesellschaft/60487 Frankfurt
+
+**Gesamtsumme Zuzahlungen:**
+- 50,00 €
+
+**Hinweise:**
+1. Information ist nicht bei jeder Leistung relevant.
+4. Der oben genannte Gesamtzeitraum kann mehrere Krankenhausaufenthalte beinhalten. Die Berechnung des Zuzahlungsbetrages erfolgte anhand Ihrer tatsächlichen Krankenhausstage. Bereits geleistete Zuzahlungen zur Krankenhausbehandlung im genannten Zeitraum wurden berücksichtigt.
+
+**Unterschrift:**
+- Datum: 06.12.23
+- Unterschrift: libo, fraupe
+
+**Dokumenten-IDs:**
+- 30701 V31
+- 425e4ec-4e25-421e-bbba-82803c31c310

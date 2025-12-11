@@ -1,0 +1,74 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Firmeninformationen:**
+- Firma: Toom Baumarkt GmbH
+- Adresse: Hegelstraße 3, 63110 Rodgau
+- Telefon: 06106/283591-0
+
+**Artikel:**
+1. **4017787726494**
+   - Bezeichnung: Tragebox 30L
+   - Menge: 1.000 STK
+   - Preis: 14.99 EUR
+2. **4012411000070**
+   - Bezeichnung: BAUEIMER TÜV
+   - Menge: 1.000 STK
+   - Preis: 2.99 EUR
+3. **8013183145644**
+   - Bezeichnung: 3er Set C-Box XS
+   - Menge: 1.000 STK
+   - Preis: 7.99 EUR
+4. **4388860728101**
+   - Bezeichnung: KALANCHOE MINI Q
+   - Menge: 1.000 STK
+   - Preis: 1.99 EUR
+5. **4388860736526**
+   - Bezeichnung: KALANCHOE MINI Q
+   - Menge: 1.000 STK
+   - Preis: 1.99 EUR
+
+**Summe:**
+- Gesamtbetrag: 29.95 EUR
+
+**Zahlungsinformationen:**
+- Gegeben bar: 29.95 EUR
+
+**Steuerinformationen:**
+1. MWST-Code: 19.00 %
+   - NETTO-Entgelt: 21.82 EUR
+   - MWST-Betrag: 4.15 EUR
+2. MWST-Code: 7.00 %
+   - NETTO-Entgelt: 3.72 EUR
+   - MWST-Betrag: 0.26 EUR
+
+**Weitere Informationen:**
+- Steuer Nr.: 215/5940/2539
+- UID Nr.: DE812720447
+- TSE-Signatur: dSS207qR3/aQ7N1w0LAuvvGdAvXtHlPu0/ idnSN9+4ZleIr+5DMA0mw19n+9S+kpfft1 H6H150FnD11n5niNfwyzsjhSBc1efTfV0u 417NUC7Jdzeajp16oGPxACUHnp0C60
+- TSE-Signaturzähler: 1092759
+- TSE-Transaktion: 505346
+- TSE-Start: 2023-07-26T12:38:35.000
+- TSE-Stop: 2023-07-26T12:39:11.000
+- Seriennummer Kasse: REWE:18:c0:4d:b6:84:59:00
+
+**Datum und Zeit:**
+- Datum: 26.07.2023
+- Zeit: 12:38
+
+**Kasseninformationen:**
+- BonNr: 9464
+- BedNr: 4646
+- KasNr: 5
+- FilNr: 3065
+
+**Barcode:**
+- 2074001356306523072612389464050029950050
+
+**Öffnungszeiten:**
+- Montag-Samstag: 8.00-20.00 Uhr
+
+**Hinweis:**
+- Die Leistungserklärung für Bauprodukte erhalten Sie an der Information.
+
+**Seitenzahlangabe:**
+- Seite 1 von 1

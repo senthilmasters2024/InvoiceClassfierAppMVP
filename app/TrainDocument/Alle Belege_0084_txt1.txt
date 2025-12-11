@@ -1,0 +1,58 @@
+Hier sind die extrahierten Daten aus dem Dokument:
+
+**Allgemeine Informationen:**
+- Empfänger: Herr Max Mustermann, Musterstraße 1, 12345 Musterstadt
+- Datum: im Februar 2021
+- Kundennummer: (nicht angegeben)
+- Stichtag der Datenerhebung: 29.01.2021
+- Seite: 1 von 2
+
+**Steuerbescheinigung:**
+- Bescheinigung für alle Privatkonten und / oder -depots
+- Für: Herr Max Mustermann, Musterstraße 1, 12345 Musterstadt
+- Kalenderjahr: 2020
+
+**Tabelle: Höhe der Kapitalerträge und Entnahmen**
+
+1. **Höhe der Kapitalerträge**
+   - Zeile 7 Anlage KAP
+     - nach Berücksichtigung der teilw. Steuerfreistellung im Sinne des § 20 Abs. 1 Nr. 6 Satz 9 EStG
+     - ohne Kapitalerträge aus Lebensversicherungen im Sinne des § 20 Abs. 1 Nr. 6 Satz 2 EStG: 0,24
+   - Zeile 8 Anlage KAP
+     - davon: Gewinn aus Aktienveräußerungen im Sinne des § 20 Abs. 2 Satz 1 Nr. 1 EStG: 0,00
+   - Zeile 10 Anlage KAP
+     - davon: Gewinne aus der Veräußerung bestandgeschützter Alt-Anteile im Sinne des § 56 Abs. 6 Satz 1 Nr. 2 InvStG 2018 (nach Teilfreistellung): 0,00
+     - *Die ausgeweiseten Gewinne sind nach § 56 Abs. 6 Satz 1 Nr. 2 InvStG 2018 steuerfrei, soweit die insgesamt ab dem 1. Januar 2018 eingetretenen und durch Veräußerung realisierten Wertveränderungen den persönlichen Freibetrag von 100.000 EUR nicht übersteigen. Die Steuerfreiheit kann nur im Rahmen der Einkommensteuerveranlagung geprüft und gemacht werden.*
+
+2. **Ersatzbemessungsgrundlage im Sinne des § 43a Abs. 2 Satz 7, 10, 13 und 14 EStG**
+   - nach Teilfreistellung und im Sinne des § 56 Abs. 3 Satz 4 InvStG 2018
+   - Entnahmen in den bescheinigten Kapitalerträgen
+   - Zeile 11 Anlage KAP: 0,00
+
+3. **Höhe des nicht ausgeglichenen Verlustes ohne Verlust aus der Veräußerung von Aktien**
+   - Zeile 12 Anlage KAP: 0,00
+
+4. **Höhe des nicht ausgeglichenen Verlustes aus der Veräußerung von Aktien im Sinne des § 20 Abs. 2 Satz 1 Nr. 1 EStG**
+   - Zeile 13 Anlage KAP: 0,00
+
+5. **Höhe des Verlustes im Sinne des § 20 Abs. 6 Satz 8 EStG**
+   - Zeile 15 Anlage KAP: (nicht angegeben)
+
+6. **Höhe des in Anspruch genommenen Sparer-Pauschbetrages**
+   - Zeile 16 oder 17 Anlage KAP: 0,24
+
+7. **Kapitalertragsteuer**
+   - Zeile 37 Anlage KAP: 0,00
+
+8. **Solidaritätszuschlag**
+   - Zeile 38 Anlage KAP: 0,00
+
+9. **Kirchensteuer zur Kapitalertragsteuer**
+   - Zeile 39 Anlage KAP: 0,00
+
+**Unternehmensinformationen:**
+- Santander Consumer Bank Aktiengesellschaft - Santander-Platz 1 - 41061 Mönchengladbach - Sitz Mönchengladbach - HRB 1747 - AG Mönchengladbach - BLR 310 108 33 - BIC SCFBDE33
+- Aufsichtsrat: Mónica López-Monte Gallego (Vorsitzende) - Vorstand: Vito Volpe (Vorsitzender), Walter Donat, Thomas Hanswillemenka, Jochen Köpper, Fernando Silva
+
+**Hinweis:**
+- Dieses Dokument wurde maschinell erstellt und wird nicht unterschrieben.

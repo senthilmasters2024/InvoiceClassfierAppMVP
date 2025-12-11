@@ -1,0 +1,41 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Absender:**
+- Mercedes-Benz Bank
+- Kundenservice - Postfach 65 02 02 - 66141 Saarbrücken
+
+**Empfänger:**
+- Herr Max Mustermann
+- Musterstraße 1
+- 12345 Musterstadt
+
+**Kundenservice-Kontaktdaten:**
+- Telefon: 0681 96595020
+- Fax: 0681 96595025
+- E-Mail: geldanlagen@mercedes-benz-bank.com
+- Öffnungszeiten: montags-freitags 9:00-16:00 Uhr
+
+**Datum und Art des Dokuments:**
+- Saarbrücken, Februar 2024
+- Original
+
+**Art der Steuerbescheinigung:**
+- Bescheinigung für alle Privatkonten und/oder -depots
+
+**Bescheinigte Angaben für das Kalenderjahr 2023:**
+- Höhe der Kapitalerträge: 1.111,04 EUR
+- Zeile 7 Anlage KAP
+- nach Berücksichtigung der teilweise Steuerfreistellung im Sinne des § 20 Abs. 1 Nr. 6 Satz 9 EStG
+- (ohne Kapitalerträge aus Lebensversicherungen im Sinne des § 20 Abs. 1 Nr. 6 Satz 2 EStG)
+
+**Unternehmensinformationen:**
+- Mercedes-Benz Bank AG
+- Sitz und Registergericht: Stuttgart, HRB-Nr. 22 937, USt.-ID-Nr.: DE 811 120 989
+- Vorsitzender des Aufsichtsrates: Peter Zieringer
+- Vorstand: Benedikt Schell (Vorsitzender), Tobias Deegen, Gero Götzenberger
+
+**Seitenzahlangabe:**
+- Seite 1 von 2
+
+**Webseite:**
+- www.mercedes-benz-bank.de

@@ -1,0 +1,111 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Dokumentinformationen:**
+- Bank: Banque de Luxembourg
+- Ort und Datum: Luxemburg, 09.04.2021
+- Seite: 3 von 9
+- Depot: (nicht angegeben)
+- Berichtszeitraum: 01.01.2020 - 31.12.2020
+
+**Textinformationen:**
+- Erträgnisaufstellung gemäß § 20 EStG
+- Hinweis zur Verwendung der Daten für die Steuererklärung
+
+**Tabelleninformationen:**
+
+**Tabelle 1: Summenausweis - abgeltungsteuerpflichtige Kapitalerträge nach § 20 Abs. 1 EStG ohne Veräußerungs-/ Termingeschäfte**
+
+1. **Spaltenüberschriften:**
+   1. Einkünfte §20 Abs. 1 EStG
+   2. Einkünfte (EUR)
+      - EK2 / VT2
+   3. Anrechenbare Quellensteuer in EUR
+      - Anrechenbare tatsächlich einbehaltene Quellensteuer
+      - Anrechenbare fiktive Quellensteuer
+   4. An deutsche Steuerbehörden bereits bezahlte Steuerbeträge
+      - Deutsche Kapitalertragsteuer (EUR)
+      - Deutscher Solidaritätszuschlag (EUR)
+
+2. **Tabellendaten:**
+   - Zinsen aus Guthaben und Einlagen
+     - Einkünfte (EUR): 0,00
+     - Anrechenbare tatsächlich einbehaltene Quellensteuer: 0,00
+     - Anrechenbare fiktive Quellensteuer: 0,00
+     - Deutsche Kapitalertragsteuer (EUR): 0,00
+     - Deutscher Solidaritätszuschlag (EUR): 0,00
+   - Zinsen und sonstige Einkünfte aus Kapitalforderungen
+     - Anleihen
+       - Einkünfte (EUR): 0,00
+       - Anrechenbare tatsächlich einbehaltene Quellensteuer: 0,00
+       - Anrechenbare fiktive Quellensteuer: 0,00
+       - Deutsche Kapitalertragsteuer (EUR): 0,00
+       - Deutscher Solidaritätszuschlag (EUR): 0,00
+     - Davon der KESt unterliegen
+       - Einkünfte (EUR): 0,00
+       - Anrechenbare tatsächlich einbehaltene Quellensteuer: 0,00
+       - Anrechenbare fiktive Quellensteuer: 0,00
+       - Deutsche Kapitalertragsteuer (EUR): 0,00
+       - Deutscher Solidaritätszuschlag (EUR): 0,00
+     - Zertifikate / Vollliskopapiere
+       - Einkünfte (EUR): 0,00
+       - Anrechenbare tatsächlich einbehaltene Quellensteuer: 0,00
+       - Anrechenbare fiktive Quellensteuer: 0,00
+       - Deutsche Kapitalertragsteuer (EUR): 0,00
+       - Deutscher Solidaritätszuschlag (EUR): 0,00
+   - Dividenden aus
+     - Aktien und Anteile
+       - Einkünfte (EUR): 2.802,90
+       - Anrechenbare tatsächlich einbehaltene Quellensteuer: 0,00
+       - Anrechenbare fiktive Quellensteuer: 0,00
+       - Deutsche Kapitalertragsteuer (EUR): 700,73
+       - Deutscher Solidaritätszuschlag (EUR): 38,55
+     - Davon der KESt unterliegen
+       - Einkünfte (EUR): 2.802,90
+       - Anrechenbare tatsächlich einbehaltene Quellensteuer: 0,00
+       - Anrechenbare fiktive Quellensteuer: 0,00
+       - Deutsche Kapitalertragsteuer (EUR): 700,73
+       - Deutscher Solidaritätszuschlag (EUR): 38,55
+   - Erhaltene Stillhalterprämien aus Optionsgeschäften (abzgl. Glattstellungsaufwendungen)
+     - Einkünfte (EUR): 0,00
+     - Anrechenbare tatsächlich einbehaltene Quellensteuer: 0,00
+     - Anrechenbare fiktive Quellensteuer: 0,00
+     - Deutsche Kapitalertragsteuer (EUR): 0,00
+     - Deutscher Solidaritätszuschlag (EUR): 0,00
+   - Summe
+     - Einkünfte (EUR): 2.802,90
+     - Anrechenbare tatsächlich einbehaltene Quellensteuer: 0,00
+     - Anrechenbare fiktive Quellensteuer: 0,00
+     - Deutsche Kapitalertragsteuer (EUR): 700,73
+     - Deutscher Solidaritätszuschlag (EUR): 38,55
+
+**Tabelle 2: Summenausweis - abgeltungsteuerpflichtige Kapitalerträge nach § 20 Abs. 1 EStG ohne Veräußerungs-/ Termingeschäfte**
+
+1. **Spaltenüberschriften:**
+   1. Einkünfte §20 Abs. 1 EStG
+   2. Einkünfte (EUR)
+      - EK3
+   3. Anrechenbare Quellensteuer in EUR
+      - Anrechenbare tatsächlich einbehaltene Quellensteuer
+      - Anrechenbare fiktive Quellensteuer
+   4. An deutsche Steuerbehörden bereits bezahlte Steuerbeträge
+      - Deutsche Kapitalertragsteuer (EUR)
+      - Deutscher Solidaritätszuschlag (EUR)
+   5. Einkünfte §20 Abs. 1 EStG
+   6. Einkünfte (EUR)
+      - EK3
+
+2. **Tabellendaten:**
+   - Fondserträge (inkl. Zwischengewinne)
+     - Einkünfte (EUR): 0,00
+     - Anrechenbare tatsächlich einbehaltene Quellensteuer: 0,00
+     - Anrechenbare fiktive Quellensteuer: 0,00
+     - Deutsche Kapitalertragsteuer (EUR): 0,00
+     - Deutscher Solidaritätszuschlag (EUR): 0,00
+     - Davon der KESt unterliegen
+       - Einkünfte (EUR): 0,00
+       - Anrechenbare tatsächlich einbehaltene Quellensteuer: 0,00
+       - Anrechenbare fiktive Quellensteuer: 0,00
+       - Deutsche Kapitalertragsteuer (EUR): 0,00
+       - Deutscher Solidaritätszuschlag (EUR): 0,00
+
+**QR-Code:** Das Dokument enthält einen QR-Code, der nicht interpretiert werden kann.

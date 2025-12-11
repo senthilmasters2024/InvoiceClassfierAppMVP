@@ -1,0 +1,61 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Depot-Nr.:**
+Berichtszeitraum: 01.01.2020 - 31.12.2020
+Seite: 2/22
+
+**Zusammenfassung der Einkünfte aus Kapitalvermögen in EUR - KAP 2020**
+
+1. **Kapitalerträge, die dem inländischen Steuerabzug unterliegen haben**
+
+   - **Zeile wie in der KAP vorgegeben**
+     - 7
+       - Kapitalerträge
+         - Einnahmen: 0,00
+
+2. **Kapitalerträge, die nicht dem inländischen Steuerabzug unterliegen haben - ohne Investmenterträge lt. Anlage KAP-INV**
+
+   - **Zeile wie in der KAP vorgegeben**
+     - 18
+       - Inländische Kapitalerträge (ohne Betrag lt. Zeile 26)
+         - Einnahmen: 0,00
+     - 19
+       - Ausländische Kapitalerträge (ohne Betrag lt. Zeile 47)
+         - Einnahmen: 1,99
+     - 20
+       - In den Zeilen 18 und 19 enthaltene Gewinne aus Aktienveräußerungen
+         - Einnahmen: 0,00
+     - 22
+       - In den Zeilen 18 und 19 enthaltene Verluste ohne Verluste aus der Veräußerung von Aktien
+         - Einnahmen: 0,00
+     - 23
+       - In den Zeilen 18 und 19 enthaltene Verluste aus der Veräußerung von Aktien I. S. d. § 20 Abs. 2 Satz 1 Nr. 1 EStG
+         - Einnahmen: 0,00
+     - 25
+       - Verluste aus der ganzen oder teilweisen Uneinbringlichkeit einer Kapitalforderung, Ausbuchung, Übertragung wertlos gewordener Wirtschaftsgüter I. S. d. § 20 Abs. 1 EStG oder aus einem sonstigen Ausfall von Wirtschaftsgütern I. S. d. § 20 Abs. 1 EStG
+         - Einnahmen: 0,00
+
+3. **Steuerabzugsbeträge zu Erträgen in den Zeilen 7 bis 25 und zu Investmenterträgen lt. Anlage KAP-INV**
+
+   - **Zeile wie in der KAP vorgegeben**
+     - 37
+       - Kapitalertragsteuer
+         - Einnahmen: 0,00
+     - 38
+       - Solidaritätszuschlag
+         - Einnahmen: 0,00
+     - 39
+       - Kirchensteuer zur Kapitalertragsteuer
+         - Einnahmen: 0,00
+     - 40
+       - Angerechnete ausländische Steuern
+         - Einnahmen: 0,00
+     - 41
+       - Anrechenbare noch nicht angerechnete ausländische Steuern
+         - Einnahmen: 0,00
+     - 42
+       - Fiktive ausländische Quellensteuer (nicht in den Zeilen 40 und / oder 41 enthalten)
+         - Einnahmen: 0,00
+
+**Seitenzahlangabe:**
+Seite: 2/22

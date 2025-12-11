@@ -1,0 +1,117 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Rechnung - Nr.:** 2300765
+**Seite:** 2
+
+**Service-Rufnummer:** 09746 - 9200
+**E-Mail:** info@haustechnik-schuessler.de
+
+**Tabelle: Rechnungseinzelpositionen**
+
+1. **Position:** 012
+   - **Menge ME:** 2,00 Stk.
+   - **Bezeichnung:** Rotguss-T-Stueck Nr. 3130 mit drei Innengewinden, gleich weit, 1"
+   - **E-Preis:** 24,98
+   - **G-Preis:** 49,96
+
+2. **Position:** 013
+   - **Menge ME:** 1,00 Stk.
+   - **Bezeichnung:** Rotguss Absatznippel Nr. 3241 mit Innen-u. Aussengewinde, 1x3/4"
+   - **E-Preis:** 5,66
+   - **G-Preis:** 5,66
+
+3. **Position:** 014
+   - **Menge ME:** 1,00 Stk.
+   - **Bezeichnung:** Rotguss Absatznippel Nr. 3241 mit Innen-u. Aussengewinde, 3/4x3/8"
+   - **E-Preis:** 5,39
+   - **G-Preis:** 5,39
+
+4. **Position:** 015
+   - **Menge ME:** 1,00 Stück
+   - **Bezeichnung:** OPTIMA T Schnellentluefter 3/8" aus MS m.Absperrung,max.Betriebsdr.8 bar/ 115 C
+   - **E-Preis:** 10,80
+   - **G-Preis:** 10,80
+
+5. **Position:** 016
+   - **Menge ME:** 1,00 Stk.
+   - **Bezeichnung:** PROFIPRESS T-Stueck, 22mm, Kupfer Nr. 2418
+   - **E-Preis:** 8,90
+   - **G-Preis:** 8,90
+
+6. **Position:** 017
+   - **Menge ME:** 2,00 Stk.
+   - **Bezeichnung:** PROFIPRESS Bogen 90 Grad 22mm, Kupfer innen/innen, Nr. 2416
+   - **E-Preis:** 5,57
+   - **G-Preis:** 11,14
+
+7. **Position:** 018
+   - **Menge ME:** 2,00 Stk.
+   - **Bezeichnung:** PROFIPRESS Bogen 45 Grad 22mm, Kupfer innen/innen, Nr. 2426
+   - **E-Preis:** 5,64
+   - **G-Preis:** 11,28
+
+8. **Position:** 019
+   - **Menge ME:** 1,00 Stk.
+   - **Bezeichnung:** PROFIPRESS Reduzierstueck, 28x22mm, Kupfer
+   - **E-Preis:** 10,17
+   - **G-Preis:** 10,17
+
+9. **Position:** 020
+   - **Menge ME:** 1,00 Stk.
+   - **Bezeichnung:** PROFIPRESS T-Stueck, 28mm, Kupfer
+   - **E-Preis:** 16,59
+   - **G-Preis:** 16,59
+
+10. **Position:** 021
+    - **Menge ME:** 5,00 Stk.
+    - **Bezeichnung:** PROFIPRESS Bogen 90 Grad 28mm, Kupfer innen/aussen, Nr. 2416.1
+    - **E-Preis:** 13,43
+    - **G-Preis:** 67,15
+
+11. **Position:** 022
+    - **Menge ME:** 3,00 Stk.
+    - **Bezeichnung:** PROFIPRESS Bogen 90 Grad 28mm, Kupfer innen/innen, Nr. 2416
+    - **E-Preis:** 11,28
+    - **G-Preis:** 33,84
+
+12. **Position:** 023
+    - **Menge ME:** 1,00 Stk.
+    - **Bezeichnung:** PROFIPRESS Bogen 45 Grad 28mm, Kupfer innen/aussen, Nr. 2426.1
+    - **E-Preis:** 16,41
+    - **G-Preis:** 16,41
+
+13. **Position:** 024
+    - **Menge ME:** 1,50 m
+    - **Bezeichnung:** Kupferrohr blank, 28 x 1.0 mm, halbhart
+    - **E-Preis:** 15,96
+    - **G-Preis:** 23,94
+
+14. **Position:** 025
+    - **Menge ME:** 4,00 m
+    - **Bezeichnung:** Kupferrohr blank in Stangen, 22 x 1 mm, halbhart
+    - **E-Preis:** 11,91
+    - **G-Preis:** 47,64
+
+15. **Position:** 026
+    - **Menge ME:** 2,00 Stück
+    - **Bezeichnung:** ROCKWOOL Heizungsrohrschale 800, 28 mm, alukaschiert, Daemmd.30 mm,Laenge 1 mtr.
+    - **E-Preis:** 8,37
+    - **G-Preis:** 16,74
+
+**Übertrag:**
+- 1.264,98
+- 1.600,59
+
+**Firmeninformation:**
+- **Name:** Haustechnik Schüssler e.K.
+- **Inh. Holger Hereth**
+- **Adresse:** Hochstraße 1, 97799 Roßbach
+- **Gerichtsstand:** Bad Kissingen
+- **Steuernummer:** 205/227/91076
+- **UST-IdNr.:** DE338159967
+- **Website:** www.haustechnik-schuessler.de
+
+**Bankverbindung:**
+- **Bank:** VR-Bank Bad Brückenau
+- **IBAN:** DE30 7906 5028 0000 9058 77
+- **BIC:** GENODEF1BRK

@@ -1,0 +1,41 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Rechnungsnummer:** 10494202
+**Seite:** 2
+
+**Tabelle: Rechnungseinzelpositionen**
+1. **Übertrag**
+   - Einheit/EUR:
+   - Gesamt/EUR: 246,30
+
+**Rechnungsbetrag:** EUR 246,30
+
+**Fälligkeitsdatum:** 24.03.2022
+
+**Hinweise:**
+- Der Rechnungsbetrag wird mit Zugang dieser Rechnung fällig.
+- Bitte überweisen Sie den Betrag von 246,30 EUR bis zum 24.03.2022 unter Angabe der Rechnungsnummer an eine der unten angegebenen Konten des Krankenhauses.
+- Das Krankenhaus ist bei Zahlungsverzug berechtigt, sämtliche zur zweckmäßigen Rechnungsverfolgung notwendigen Kosten sowie Verzugszinsen in Höhe von fünf Prozentpunkten über dem Basiszinssatz pro Jahr gemäß § 288 Abs. 1 BGB (42) zu erheben. Zahlungsverzug tritt gemäß § 286 Abs. 3 BGB spätestens ein, wenn nicht innerhalb von 30 Tagen nach Fälligkeit und Zugang der Rechnung der Rechnungsbetrag auf einem der Konten des Krankenhauses gutgeschrieben worden ist.
+- Darüber hinaus können Mahngebühren berechnet werden (43), es sei denn, Sie weisen nach, dass kein oder ein wesentlich geringerer Schaden entstanden ist.
+- Die Nachberechnung von Leistungen, die in der Schlussrechnung nicht enthalten sind, und die Berichtigung von Fehlern bleiben vorbehalten. Eine Aufrechnung mit bestrittenen oder nicht rechtskräftig festgestellten Forderungen ist ausgeschlossen.
+
+**Hausanschrift / Träger:**
+- Frankfurter Rotkreuzkliniken e.V.
+- KöningswarteStrasse 16
+- 60316 Frankfurt am Main
+- Tel.: 069/4071-0
+- Fax: 069/4071-481
+- www.rotkreuzkliniken.de
+- info@rotkreuzkliniken.de
+- IK: 260610199
+
+**Registergericht:**
+- VR 10186 Amtsgericht
+- Frankfurt am Main
+- Steuer Nr. 45 25072 777
+- St.-IdNr. DE 812108614
+
+**Bankverbindung:**
+- Bank für Sozialwirtschaft
+- IBAN: DE08 5502 0500 0001155500
+- (BIC: BFSW DE33 MNZ)

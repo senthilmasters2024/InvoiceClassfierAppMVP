@@ -1,0 +1,55 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Unternehmensinformationen:**
+- Firma: Objekta Treuhandverwaltung für Haus-, Grund- und Wohnungseigentum GmbH
+- Adresse: Johanneskirchstr. 12 a, 65439 Flörsheim
+- Telefon: (06145) 5497130
+- Telefax: (06145) 5497132
+- E-Mail: r.werner@objektagmbh.de
+
+**Kundeninformationen:**
+- Anrede: Frau
+- Name: Maria Mustermann
+- Adresse: Musterallee 1, 54321 Musterdorf
+
+**Rechnungsinformationen:**
+- Rechnungsnummer: 242/2022
+- Datum: 29.08.2022
+
+**Tabelle: Rechnungseinzelpositionen**
+1. **Anzahl**
+   - 1,00
+   - 1,00
+2. **Bezeichnung**
+   - Schlüssel
+   - Bearbeitungsgebühr
+3. **Einzelpreis in €**
+   - 37,81
+   - 10,00
+4. **Gesamtpreis**
+   - 37,81
+   - 10,00
+
+**Zusätzliche Kosten:**
+- Zwischensumme: 47,81 €
+- zzgl. 19 % USt.: 9,08 €
+- Summe: 56,89 €
+
+**Zahlungsinformationen:**
+- Zahlbar sofort nach Rechnungserhalt ohne Abzug
+
+**Bankinformationen:**
+- Frankfurter Sparkasse
+  - IBAN: DE17500502010200391941
+  - BIC: HELADEF1822
+- VR Bank Main Kinzig-Büdingen eG
+  - IBAN: DE94506616390000904260
+  - BIC: GENODEF1LSR
+
+**Handelsregisterinformationen:**
+- Handelsregister Wiesbaden HRB 23830
+- Steuernummer 043 240 52001
+- Geschäftsführer: Dipl. Kfm. Ralf Werner
+
+**Seitenzahlangabe:**
+- Nicht vorhanden

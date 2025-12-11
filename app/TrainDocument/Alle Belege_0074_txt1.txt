@@ -1,0 +1,66 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Bankinformationen:**
+- Bank: BGL BNP PARIBAS
+- Kundennummer: 751173
+- Datum: 27/04/2021
+
+**Kundeninformationen:**
+- Name: Herr und Frau Max und Maria Mustermann
+- Adresse: Mustergasse 99, 99999 Musterhausen
+
+**CRS-Reporting - Kopie für Kunden:**
+
+**Im Stammverzeichnis enthaltene(r) und getrennt übertragene(r) Drittkontoinhaber:**
+- Keine spezifischen Daten extrahiert.
+
+**Übermittelte Informationen zu PORTELE GEB BINDERNAGEL URSULA ANNE MARIE:**
+
+**Salden:**
+1. Konto / Konten
+   - Währung: EUR
+     - Stand am: 31/12/2020
+     - Betrag: + 15.162,12
+   - Währung: USD
+     - Stand am: 31/12/2020
+     - Betrag: + 31.939,69
+   - Währung: EUR
+     - Stand am: 31/12/2020
+     - Betrag: + 67.323,95
+
+**Einkünfte vom 01/01/2020 bis zum 31/12/2020:**
+1. Konto / Konten
+   - Währung: EUR
+     - Zinsen: + 0,00
+     - Dividenden: + 0,00
+     - Sonstige Einkünfte: + 0,00
+   - Währung: USD
+     - Zinsen: + 0,00
+     - Dividenden: + 0,00
+     - Sonstige Einkünfte: + 0,00
+   - Währung: EUR
+     - Zinsen: + 13,51
+     - Dividenden: + 0,00
+     - Sonstige Einkünfte: + 0,00
+
+**Bruttoerträge vom 01/01/2020 bis zum 31/12/2020:**
+1. Konto / Konten
+   - Währung: EUR
+     - Verkaufserlöse: + 0,00
+   - Währung: USD
+     - Verkaufserlöse: + 0,00
+   - Währung: EUR
+     - Verkaufserlöse: + 0,00
+
+**Bankkontaktinformationen:**
+- Adresse: BGL BNP PARIBAS - 50, avenue J.F. Kennedy - L-2951 Luxembourg
+- Telefon: (+352) 42 42-1
+- Fax: (+352) 42-2001
+- E-Mail: info@bgl.lu
+- Website: www.bgl.lu
+
+**Seitenzahlangabe:**
+- Seite 1 / 1
+
+**Barcode:**
+- CJ47-1/1*0309810500*

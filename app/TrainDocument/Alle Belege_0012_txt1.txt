@@ -1,0 +1,43 @@
+Hier sind die extrahierten Daten aus dem Dokument:
+
+1. **Absender:**
+   - UBS Europe SE
+   - Frankfurt am Main, 11.03.2024
+
+2. **Empfänger:**
+   - Herr Max Mustermann
+   - Musterstraße 1
+   - 12345 Musterstadt
+
+3. **Bankbeziehungs-Nr.:** 0319 - 343509
+4. **Referenz-Nr.:** 3442748 / 722071
+
+5. **Steuerbescheinigung:**
+   - Bescheinigung für alle Privatkonten und / oder -depots
+   - Für Herr Max Mustermann
+
+6. **Angaben für das Kalenderjahr 2023:**
+   - Höhe der Kapitalerträge: EUR 12.909,38
+     - Zeile 7 Anlage KAP
+     - (ohne Kapitalerträge aus Lebensversicherungen im Sinne des § 20 Abs. 1 Nr. 6 Satz 2 EStG)
+     - davon: Gewinn aus Aktienveräußerungen: EUR 1.545,57
+       - § 20 Abs. 2 Satz 1 Nr. 1 EStG
+       - Zeile 8 Anlage KAP
+   - Kapitalertragsteuer: EUR 3.227,39
+     - Zeile 37 Anlage KAP
+   - Solidaritätszuschlag: EUR 177,44
+     - Zeile 38 Anlage KAP
+   - nur nachrichtlich:
+     - Gewinn aus Aktienveräußerungen im Sinne des § 20 Abs. 2 Satz 1 Nr. 1 EStG vor Verrechnung mit sonstigen Verlusten im Sinne des § 20 Abs. 2 EStG: EUR 1.545,57
+
+7. **Hinweis:**
+   - Dieses Dokument wurde maschinell erstellt und wird nicht unterschrieben.
+   - Finanzamt, an das die Kapitalertragsteuer, Solidaritätszuschlag (und ggf. Kirchensteuer) abgeführt werden sind: Frankfurt am Main IV, Steuernr.: 047 220 425 17
+
+8. **QR-Code:** (nicht lesbar)
+
+9. **Seitenzahlangabe:** Nicht vorhanden
+
+10. **Dokumentenende:**
+    - 839 7/19 X L
+    - P7 CD5D0920-8D69-4E09-8194-3D4ED82E72D0 EVHSB01 056220 VS X 20240321 0728

@@ -1,0 +1,58 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Rechnungsdaten:**
+- Rechnungsnummer: 62085-129053
+- Rechnungsdatum: 17.01.2022
+- Eingangsnummer: 84417771
+- Seite: 1 von 2
+
+**Kundendaten:**
+- Name: Herr Max Mustermann
+- Adresse: Musterstraße 1, 12345 Musterstadt
+
+**Rechnungssteller:**
+- Firma: opta data Finance GmbH
+- Adresse: Berthold-Beitz-Boulevard 461, 45141 Essen
+- Telefon: 0201/890611-953
+- Fax: 0201/3196-284
+- E-Mail: patientenService.transport@opta-data-gruppe.de
+- Servicezeiten: Mo. - Do. von 07:00 bis 17:00 Uhr und Fr. von 07:00 bis 15:00 Uhr
+- Geschäftsführer: Andreas Fischer, Mark Steinbach
+- USt-IdNr.: DE119652507
+
+**Auftraggeber:**
+- DRK RD Offenbach gGmbH Rettungsd. Offenbach-Land
+- Spessartring 24 63071 Offenbach
+
+**Einsatzleistungen:**
+1. Transport-Nr.: 00001971
+   - Einsatzdatum: 08.01.2022 20:20-22:11 KFZ-KZ: OF-RK 282
+   - von: Wohnung des Patienten
+   - nach: KH Sana Klinikum Offenbach / Starkenburgring 66 63069 Offenbach
+   - Notfallrettung (310105)
+     - Anzahl: 1,00
+     - Einzelpreis: 475,00 EUR
+     - Betrag MwSt: 475,00 EUR
+     - MwSt %: 0%
+   - Leitstellengebühr (307000)
+     - Anzahl: 1,00
+     - Einzelpreis: 62,23 EUR
+     - Betrag MwSt: 62,23 EUR
+     - MwSt %: 0%
+
+**Gesamtbetrag:** 537,23 EUR
+
+**Bankverbindung für Überweisung:**
+- UniCredit Bank - HypoVereinsbank
+- IBAN: DE35 3602 0186 0340 5681 76
+- Verwendungszweck: 62085-129053
+
+**Hinweis zur Zahlung:**
+- Der Rechnungsbetrag ist mit Zugang der Rechnung fällig.
+- Mahnverfahren bei Nichtzahlung innerhalb von 30 Tagen nach Fälligkeit und Zugang.
+
+**Transparenzpflichten:**
+- Angaben zur Erfüllung unserer Transparenzpflichten nach Art. 14 DSGVO finden Sie hier: https://www.opta-data.de/datenschutz
+
+**Mit freundlichen Grüßen:**
+opta data Finance GmbH

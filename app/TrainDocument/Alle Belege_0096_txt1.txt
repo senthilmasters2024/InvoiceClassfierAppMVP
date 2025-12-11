@@ -1,0 +1,17 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+1. **Dokumentinformationen:**
+   - Titel: JAHRESSTEUERBESCHEINIGUNG 2023
+   - Erstellungsdatum: 16.02.2024
+   - Seite: 2 von 3
+
+2. **Steuerinformationen:**
+   - Summe der angerechneten ausländischen Steuer (Zeile 40 Anlage KAP): EUR 392,90
+   - Summe der anrechenbaren noch nicht angerechneten ausländischen Steuer (Zeile 41 Anlage KAP): EUR 0,00
+   - Leistungen aus dem steuerlichen Einlagekonto (§ 27 Abs. 1-7 KStG): EUR 737,80
+
+3. **Hinweis:**
+   - Wir weisen Sie darauf hin, dass Sie bei negativem Ausweis verpflichtet sind, die hieraus resultierenden Erträge in Ihrer Einkommensteuererklärung - Zeile 19 der Anlage KAP - gemäß § 32d Absatz 3 EStG anzugeben.
+
+4. **Bankinformationen:**
+   - Durch die UniCredit Bank GmbH einbehaltene Kapitalertragsteuer, Solidaritätszuschlag und ggf. Kirchensteuer wurden an das Finanzamt München für Körperschaften unter der Steuernummer 143/107/71008 abgeführt.

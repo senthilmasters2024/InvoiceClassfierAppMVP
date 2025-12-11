@@ -1,0 +1,66 @@
+Hier sind die extrahierten Daten aus dem Dokument:
+
+---
+
+**Absender:**
+Kapilendo AG
+Joachimsthaler Straße 30
+10719 Berlin
+
+**Empfänger:**
+Herr Max Mustermann
+Musterstraße 1
+12345 Musterstadt
+
+**Kapilendo AG Kontaktdaten:**
+Adresse: Joachimsthaler Str. 30, D-10719 Berlin
+Telefon: +49 (0) 30 364 285 70
+Fax: +49 (0) 30 364 285 798
+E-Mail: info@kapilendo.de
+Web: www.kapilendo.de
+
+**Datum:** Berlin, den 01.03.2021
+
+**Betreff:** Ihre Verlustbescheinigung 2020
+
+**Text:**
+Sehr geehrte Herr Max Mustermann
+
+im Kalenderjahr 2020 haben Sie durch Geldanlagen auf unserer Plattform Verluste erzielt: 963,24 €
+
+**Tabelle:**
+
+1. **Projekt-Nummer**
+   - Projekt-Bezeichnung
+   - Ihre Investition
+   - Verlust
+     - (leer)
+       - 500,00 €
+       - 500,00 €
+     - (leer)
+       - 500,00 €
+       - 463,24 €
+
+**Grüße:**
+Mit freundlichen Grüßen
+Ihr Kapilendo-Team
+
+**Vorstand:**
+Christopher Grätz (Vorsitz)
+Jens Siebert
+
+**Aufsichtsrat:**
+Andreas Leckelt (Vorsitz)
+
+**Registergericht:**
+Berlin-Charlottenburg
+HRB 165539 B
+Steuer-Nr. 27/050/32357
+USt-Id-Nr. DE299637885
+
+**Bankverbindung:**
+Berliner Volksbank
+IBAN DE 21 1009 0000 2551 3020 00
+BIC BEVODEBBXXX
+
+**Seitenzahlangabe:** Nicht vorhanden

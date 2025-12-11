@@ -1,0 +1,90 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Unternehmensinformationen:**
+- Name: SCHNEIDER & PIECHA GmbH
+- Adresse: Sprendlinger Landstraße 9-11, 63069 Offenbach/Main
+- Telefon: 069 84 10 23
+- Homecare: 069 83 00 46 81
+- Telefax: 069 83 10 24
+- Website: www.schneider-piecha.de
+- E-Mail: info@schneider-piecha.de
+
+**Kundeninformationen:**
+- Name: Frau Maria Mustermann
+- Adresse: Musterallee 1, 54321 Musterdorf
+
+**Rechnungsinformationen:**
+- Rechnungsdatum: 6.1.2022
+- Bearbeiter: Schweikart, Alexandra
+- Mandats-Ref: (nicht angegeben)
+- Rechnungsnummer: 197168
+- Zahlungsziel: 20.1.2022
+- Endsumme: 135,07 €
+
+**Rechnungseinzelpositionen:**
+1. Bezeichnung: Bettbeutel 2L/120cm steril UB 2000-120
+   - Anzahl: 6,00
+   - Positionsnr./HMV-Nr.: 49851 / 15.25.07.0050
+   - MW WG: 2 / 515
+   - Einzelpreis: 12,49 €
+   - Rabatt: (nicht angegeben)
+   - Gesamtpreis: 74,94 €
+
+2. Bezeichnung: UROMED KATH VENT M ADA1501 Katheterventil
+   - Anzahl: 2,00
+   - Positionsnr./HMV-Nr.: 51343 / 15.25.16.0017
+   - MW WG: 2 / 515
+   - Einzelpreis: 26,84 €
+   - Rabatt: (nicht angegeben)
+   - Gesamtpreis: 53,68 €
+
+3. Bezeichnung: KerraSol Wundspray 75 ml
+   - Anzahl: 1,00
+   - Positionsnr./HMV-Nr.: 59884 / PZN11341106
+   - MW WG: 2 / 559
+   - Einzelpreis: 6,45 €
+   - Rabatt: (nicht angegeben)
+   - Gesamtpreis: 6,45 €
+
+**Zusammenfassung:**
+- Summe bei MW = 2 inkl. 19,0 % MWSt. in: 135,07 € (netto: 113,50 €)
+- MWSt.: 21,57 €
+- Endsumme: 135,07 €
+
+**Zahlungsbedingungen:**
+- Zahlbar bis zum 20.1.2022
+- Betrag: 135,07 €
+- Entspricht: ohne Abzug
+
+**Bankinformationen:**
+- Commerzbank (BLZ 505 400 28)
+  - Kto.-Nr.: 4249389
+  - IBAN: DE09 5054 0028 0424 9389 00
+  - BIC: COBADEFFXXX
+
+- Sparkasse Offenbach (BLZ 505 500 20)
+  - Kto.-Nr.: 390 0428
+  - IBAN: DE16 5055 0020 0003 9004 28
+  - BIC: HELADEF1OFF
+
+- Postbank Frankfurt/Main (BLZ 500 100 60)
+  - Kto.-Nr.: 306 99 606
+  - IBAN: DE22 5001 0060 0030 6996 06
+  - BIC: PBNKDEFF
+
+**Handelsregister:**
+- HRB 3917
+- IK-KR.-Nr.: 3306 1026 8
+- IKR.-Nr. DIABET: 340641777
+- DE-Ö4424415058
+- Geschäftsleitung: Christina, Franz und Christopher Mayer
+- Gültig ab: 2019-08-03
+- Register-Nr.: 1318500003
+
+**Zertifizierung:**
+- DIN EN ISO 13485
+- Gültig ab: 2016-08-04
+- Register-Nr.: 1318500003
+
+**Seitenzahlangabe:**
+- Seite: 1 / 1

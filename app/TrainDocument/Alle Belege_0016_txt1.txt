@@ -1,0 +1,33 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Allgemeine Informationen:**
+- Bank: Frankfurter Volksbank RHEIN/MAIN
+- Seite: 1 von 1
+- Erstellt am: 23.02.2024
+- Kundennummer: 2358326000
+- Adresse der Bank: Frankfurter Volksbank Rhein/Main eG, Börsenstraße 7-11, 60313 Frankfurt am Main, +49 (0)69 2172-0
+- Empfänger: Herr Max Mustermann, Musterstraße 1, 12345 Musterstadt
+
+**Steuerbescheinigung:**
+- Bescheinigung für alle Privatkonten und / oder -depots
+- Für: Herr Max Mustermann (Gläubiger)
+
+**Tabelle:**
+1. Höhe der Kapitalerträge
+   - Beschreibung: nach Berücksichtigung der teilweisen Steuerfreistellung im Sinne des § 20 Abs. 1 Nr. 6 Satz 9 EStG (ohne Kapitalerträge aus Lebensversicherungen im Sinne des § 20 Abs. 1 Nr. 6 Satz 2 EStG)
+   - Betrag: 7.617,09 EUR
+   - Zeile: 7 Anlage KAP
+2. Kapitalertragsteuer
+   - Betrag: 1.862,37 EUR
+   - Zeile: 37 Anlage KAP
+3. Solidaritätszuschlag
+   - Betrag: 102,43 EUR
+   - Zeile: 38 Anlage KAP
+4. Kirchensteuer zur Kapitalertragsteuer (Evangelische Kirche in Hessen und Nassau)
+   - Betrag: 167,61 EUR
+   - Zeile: 39 Anlage KAP
+
+**Weitere Informationen:**
+- DV 02.24 0,85 Deutsche Post
+- 15 39CD B460 39 500A 03DB
+- *917*0041021*K4000*

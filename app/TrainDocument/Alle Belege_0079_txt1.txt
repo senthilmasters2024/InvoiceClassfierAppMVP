@@ -1,0 +1,39 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+1. Referenznummer: 31.12.2020
+2. Seite: 2
+
+Ersatzbemessungsgrundlage im Sinne des § 43a Abs. 2 Satz 7, 10, 13 und 14 EStG nach Teilfreistellung und im Sinne des § 56 Abs. 3 Satz 4 InvStG 2018
+- Enthalten in den bescheinigten Kapitalerträgen
+  - Zeile 11 Anlage KAP
+  - EUR: 0,00
+
+Höhe des in Anspruch genommenen Sparer-Pauschbetrages
+- Zeile 16 oder 17 Anlage KAP
+  - EUR: 1.589,00
+
+Kapitalertragsteuer
+- Zeile 37 Anlage KAP
+  - EUR: 493,16
+
+Solidaritätszuschlag
+- Zeile 38 Anlage KAP
+  - EUR: 27,07
+
+Kirchensteuer zur Kapitalertragsteuer
+- Zeile 39 Anlage KAP
+  - EUR: 0,00
+
+Summe der angerechneten ausländischen Steuer
+- Zeile 40 Anlage KAP
+  - EUR: 0,00
+
+Summe der anrechenbaren noch nicht angerechneten ausländischen Steuer
+- Zeile 41 Anlage KAP
+  - EUR: 0,00
+
+Wir weisen Sie darauf hin, dass Sie bei negativem Ausweis verpflichtet sind, die hieraus resultierenden Erträge in Ihrer Einkommensteuererklärung - Zeile 19 der Anlage KAP - gemäß § 32d Absatz 3 EStG anzugeben.
+
+Leistungen aus dem Einlagekonto (§ 27 Abs. 1 - 7 KStG)
+
+Diese Bescheinigung ist maschinell erstellt und wird nicht unterschrieben.

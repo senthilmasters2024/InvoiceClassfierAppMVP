@@ -1,0 +1,78 @@
+Hier sind die extrahierten Daten aus dem Dokument:
+
+**Kontaktinformationen:**
+- Minijob-Zentrale
+  - Telefon: 0201 384-73524
+  - Fax: 0201 384-97979
+  - E-Mail: minijob@minijob-zentrale.de
+  - Online-Kontaktformular: minijob-zentrale.de/kontaktformular
+  - Servicezeit: Montag - Freitag 07:00 - 17:00 Uhr
+
+**Empfänger:**
+- Name: Herr Max Mustermann
+- Adresse: Musterstraße 1, 12345 Musterstadt
+
+**Dokumentdetails:**
+- Datum: 9. Februar 2024
+- Betriebsnummer: (nicht angegeben)
+- Zeichen/Nachricht vom: (nicht angegeben)
+
+**Haushaltsscheck-Verfahren für Beschäftigungen in Privathaushalten Bescheinigung nach § 28h Absatz 4 Sozialgesetzbuch - Viertes Buch - für das Finanzamt**
+
+**Abgabenberechnung/-übersicht:**
+
+1. **Zeitraums**
+   - 17.07.23-31.07.23
+   - 01.08.23-31.12.23
+
+2. **Arbeitsentgelt**
+   - 90,00
+   - 450,00
+
+3. **KV (Krankenversicherung)**
+   - 4,50
+   - 22,50
+
+4. **RV (Rentenversicherung)**
+   - 4,50
+   - 22,50
+
+5. **UV (Unfallversicherung)**
+   - 1,44
+   - 7,20
+
+6. **U1 (Erkrankung)**
+   - 0,99
+   - 4,95
+
+7. **U2 (Mutterschaft)**
+   - 0,22
+   - 1,08
+
+8. **Einheitliche Pauschsteuer**
+   - 1,80
+   - 9,00
+
+9. **Summe der Abgaben**
+   - 13,45
+   - 67,23
+
+10. **Summe**
+    - 540,00
+    - 27,00
+    - 27,00
+    - 8,64
+    - 5,94
+    - 1,30
+    - 10,80
+    - 80,68
+
+11. **Aufwendungen für geringfügige Beschäftigungen im Privathaushalt**
+    - 620,68
+
+**Freundliche Grüße**
+Ihre Minijob-Zentrale
+
+**Hinweis:** Dieses Schreiben ist auch ohne Unterschrift gültig.
+
+**Seitenzahlangabe:** (nicht angegeben)

@@ -1,0 +1,45 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Kontaktdaten:**
+- Name: Claudius Deichmann
+- Beruf: Techniker im Garten- und Landschaftsbau
+- Adresse: Langener Straße 90, D-63073 Offenbach-Bieber
+- Telefon: 069 66166111
+- Mobil: 0163 8910721
+- E-Mail: info@claudius-deichmann.de
+- Website: www.claudius-deichmann.de
+- Steuer-Nr.: 035 811 34583
+
+**Rechnungsdaten:**
+- Datum: 21. November 2023
+- Rechnungs-Nr.: 23268
+- Zahlungsziel: 14 Tage ab Rechnungsdatum, bis 05.12.2023 ohne Abzug
+
+**Tabelle: Rechnungseinzelpositionen**
+1. Arbeiten im November 2023
+   1. Für diverse Schnitt- und Pflegearbeiten an o.g. Liegenschaft, einschl. Abfuhr des Grünschnitts, erlaube ich mir, wie folgt die Rechnung zu stellen:
+      1.1 Facharbeiter-Stundenlohn, einschl. Werkzeuge und Geräte
+         - EP: 10,50 Std.
+         - GP: 54,00 €
+         - Betrag: 567,00 €
+      1.2 Entsorgungsgebühr Grünschnitt, Anhängerladung bis 3,00 m³
+         - EP: 1,00 psch
+         - GP: 50,00 €
+         - Betrag: 50,00 €
+      1.3 PKW mit Anhänger für An- und Abfahrt, Abfuhr Grünschnitt
+         - EP: 1,00 psch
+         - GP: 35,00 €
+         - Betrag: 35,00 €
+- Rechnungssumme netto: 652,00 €
+- zuzügl. 19 % MwSt.: 123,88 €
+- Rechnungssumme brutto: 775,88 €
+
+**Bankverbindung:**
+- Bank: Volksbank Mittelhessen
+- BLZ: 513 900 00
+- Kontonummer: 20 11 96 08
+- BIC: VBMHDE5F
+- IBAN: DE 6051 3900 0000 2011 9608
+
+**Seitenzahlangabe:**
+- Seite 1 von 1

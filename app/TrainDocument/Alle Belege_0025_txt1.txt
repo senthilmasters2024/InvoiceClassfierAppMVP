@@ -1,0 +1,73 @@
+Hier sind die extrahierten Daten aus dem Dokument:
+
+**Absender:**
+- Kitzinger Schädlingsbekämpfung
+- Am Rückersgraben 15, 63110 Rodgau
+
+**Empfänger:**
+- Herr Max Mustermann
+- Musterstraße 1
+- 12345 Musterstadt
+
+**Rechnungsdetails:**
+- Kunden Nr.: 13009
+- USt-IdNr.: DE304895365
+- Lieferdatum: 21.07.2023
+- Datum: 09.08.2023
+- Rechnung Nr.: 20231775
+
+**Leistungen:**
+1. Taubenabwehr mittels Spanndrahtsystem durchgeführt.
+
+**Tabelle: Rechnungseinzelpositionen**
+1. **Spaltenüberschriften:**
+   1. Pos
+   2. Menge
+   3. Text
+   4. Einzelpreis EUR
+   5. Gesamtpreis EUR
+
+2. **Inhalt:**
+   1. Pos 1
+      - Menge: 4,00
+      - Text: Arbeitsstunde 2 Servicetechniker à 2 Arbeitsstunden.
+      - Einzelpreis EUR: 60,00
+      - Gesamtpreis EUR: 240,00
+   2. Pos 2
+      - Menge: 1,00
+      - Text: Material
+      - Einzelpreis EUR: 279,10
+      - Gesamtpreis EUR: 279,10
+
+**Zusammenfassung:**
+- Gesamt Netto: 519,10 EUR
+- zzgl. 19,00 % USt. auf: 519,10 EUR
+- Gesamtbetrag: 617,73 EUR
+
+**Zahlungsbedingungen:**
+- Der Rechnungsbetrag ist innerhalb von 7 Tagen und ohne Abzug fällig.
+- Verwendungszweck: Ihre Kunden- und Rechnungsnummer
+
+**Kontakt:**
+- Sollten Sie Fragen oder Anregungen haben, können Sie uns jederzeit kontaktieren.
+- Freundliche Grüße
+- i.A. Christina Michel
+
+**Bankverbindung:**
+- Kitzinger Schädlingsbekämpfung
+- IBAN: DE72 5054 0028 0444 1168 00
+- BIC: COBADEFFXXX
+- Commerzbank
+
+**Telefonnummern:**
+- Tel. Rodgau: 06106 277-3052
+- Tel. Offenbach: 069 823-68019
+- Tel. Neu-Isenburg: 06102 816-9563
+- Mobil: 0176 620-73037
+
+**E-Mail und Web:**
+- E-Mail: Info@sbk-kitzinger.de
+- Web: www.sbk-kitzinger.de
+
+**Seitenzahlangabe:**
+- Nicht vorhanden

@@ -1,0 +1,74 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+### Adressinformationen
+- **Absender:**
+  - Name: Dr. Tim Seeger
+  - Beruf: Zahnarzt
+  - Adresse: Friedensstraße 20, 63165 Mühlheim am Main
+
+- **Empfänger:**
+  - Name: Frau Maria Mustermann
+  - Adresse: Musterallee 1, 54321 Musterdorf
+
+### Kontaktdaten
+- **BFS health finance GmbH:**
+  - Adresse: Hülshof 24, 44369 Dortmund
+  - Telefon: 0231 945362 - 600
+  - Fax: 0231 945362 - 688
+  - E-Mail: servicecenter@meinebfs.de
+  - Internet: www.meine-zahnarztrechnung.de
+
+### Rechnungsdaten
+- **Rechnungsnummer:** 6848
+- **Rechnungsdatum:** 12.04.2023
+- **Steuernummer:** 044 869 04855
+- **Behandelte Person:** Maria Mustermann
+- **Beleg-Nummern:**
+  - 007000000004173
+  - 007000000001056
+
+### Leistungsbeschreibungen und Auslagen
+1. **Eingliederungsdatum:** 17.03.2023
+   - **Provisorische Krone oder provisorisches Brückenglied**
+     - **Bgr.:** 2,300
+     - **Faktor:** 1
+     - **Anz.:** 2
+     - **EUR:** 32,34
+   - **Abformungen mit individuellem Löffel für andere als die in der Leistungsbeschreibung genannten Indikationen gemäß § 6 Abs. 1 GOZ entsprechend GOZ-Nr. 5170 Anatomische Abformung des Kiefers mit individuellem Löffel bei ungünstigen Zahnbogen- und Kieferformen und/oder tief ansetzenden Bändern oder spezielle Abformung zur Remontage, je Kiefer**
+     - **Bgr.:** 3,500
+     - **Faktor:** 2
+     - **Anz.:** 1
+     - **EUR:** 660,62
+   - **Versorgung eines Zahnes durch eine Vollkrone (Hohikehl- oder Stufenpräparation)**
+     - **Bgr.:** 3,500
+     - **Faktor:** 2
+     - **Anz.:** 1
+     - **EUR:** 660,62
+   - **Überdurchschnittlicher Schwierigkeitsgrad und Zeitaufwand wegen erhöhtem Präparationsaufwand aufgrund zahnsubstanzschonender Präparation.**
+   - **Adhäsive Befestigung (plastischer Aufbau, Stift, Inlay, Krone, Teilkrone, Veneer, etc.)**
+     - **Bgr.:** 3,500
+     - **Faktor:** 2
+     - **Anz.:** 1
+     - **EUR:** 51,18
+   - **Überdurchschnittlicher Schwierigkeitsgrad und Zeitaufwand wegen aufwendiger Überschussentfernung und erschwerter Trockenlegung aufgrund starker Papillenblutungen.**
+
+### Honorare und Kosten
+- **ZA-Honorar BEMA (38 Punkte x 1.0043):** 38,16 EUR
+- **ZA-Honorar GOZ:** 711,80 EUR
+- **ZA-Honorar GOZ Begleit-List:** 32,34 EUR
+- **Mat+Lab-Kosten Gewerbl.:** 637,88 EUR
+- **Mat+Lab-Kosten Praxis:** 197,54 EUR
+- **Gesamtkosten:** 1.617,72 EUR
+- **abzgl. Festzuschuss:** -509,50 EUR
+
+### Rechnungsbetrag
+- **Rechnungsbetrag:** 1.108,22 EUR
+
+### Bankinformationen
+- **Kontoinhaber:** BFS health finance GmbH
+- **Bank:** Commerzbank AG Hagen
+- **BIC:** COBADEFFXXX
+- **IBAN:** DE25 4504 0042 0355 7600 01
+
+### Seitenzahlangabe
+- **Seite 1 von 2**

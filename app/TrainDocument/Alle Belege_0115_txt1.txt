@@ -1,0 +1,24 @@
+Hier sind die extrahierten Daten aus dem Dokument-Bild:
+
+1. **Quittung Nr.:** Q22-2425
+2. **Name:** Max Mustermann
+3. **Leistung:** Eigenanteil an einer Heilmittelbehandlung aufgrund der Verordnung vom 22.09.2022
+4. **Verordnungen von:** Tim Seeger
+5. **Betrag:** 24,46 €
+6. **Datum des Erhalts:** 17.11.2022
+7. **Steuerfreie Leistungen nach:** §4 Nr.14 UStG
+
+**Kontaktdaten:**
+- **Telefon:** 06181 6683633
+- **Fax:** 06181 6683634
+- **E-Mail:** info@physioaktiv-hehner.de
+- **Website:** www.physioaktiv-hehner.de
+
+**Unternehmen:**
+- **Name:** Bastian Hehner PHYSIOAKTIV
+
+**Adresse:**
+- **Straße:** Taunusstraße 33
+- **Postleitzahl/Ort:** 65326 Rosbach v.d.H.
+
+Es gibt keine Tabellen oder Seitenzahlangaben im Dokument.

@@ -1,0 +1,62 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Firmeninformationen:**
+- Name: Baumrucker Haustechnik GmbH
+- Adresse: Hanauer Str. 18, 63185 Mühlheim
+- Telefon: 06108/76608
+- Fax: 06108/1256
+- E-Mail: Baumrucker@mail.de
+- Dienstleistungen: Sanitär - Heiztechnik - Klima, Solaranlagen - Wärmepumpen, Regenwassernutzung - Spenglerrei, Gas- und Wasserinstallation
+
+**Rechnungsinformationen:**
+- Rechnungsnummer: 1014695
+- Datum: 13.01.2023
+- Seite: 1 von 1
+
+**Kundeninformationen:**
+- Name: Max und Maria Mustermann
+- Adresse: Mustergasse 99, 99999 Musterhausen
+
+**Rechnungseinzelpositionen:**
+1. **Arbeitsauftrag, Ausführung v. 11.01.23**
+   - Hgz. VIESSMANN Atola HstNr.: 751828204621
+   - Wartung 2023
+     - Pos. 1: 1 Stück Gaskessel-Wartung atmosphärisch mit Immissionsmessung, Pauschale.
+       - E. Preis: 89,00 EUR
+       - Gesamt SC: 89,00 EUR
+
+**Hinweis:**
+- Aufgrund des Alters und Abgasverlustes der Heizung sowie der wirtschaftlichen und energetischen Situation empfehlen wir die Erneuerung der Heizanlage.
+
+**Zahlungsinformationen:**
+- Nettbetrag: 89,00 EUR
+- 19,00 % Mehrwertsteuer (SC 19) auf 89,00 EUR: 16,91 EUR
+- Gesamtbetrag: 105,91 EUR
+- Bei Zahlung bitte Rechnungsnummer angeben!
+
+**Bankinformationen:**
+- Bank: Frankfurter Volksbank
+- BLZ: 50190000
+- Kto.: 50010060
+- Kto.: 94868600
+- BIC: FFVBDEFF
+- BIC: PBNKDEFF
+- IBAN: DE27501900004103203240
+- IBAN: DE65500100600094868600
+
+**Weitere Informationen:**
+- Gerichtsstand: Offenbach a. Main
+- Handelsregister: HRB 43045 Offenbach a. Main
+- Finanzamt: Offenbach am Main 1 Nr.: 035 22911073
+- USt.-IdNr.: DE256383654
+- Geschäftsführer: Ralf Baumrucker
+
+**Hinweise:**
+- Ab 01.01.2002 gilt das Gesetz zur Eindämmung illegaler Beschäftigung im Baugewerbe.
+- Es gelten unsere AGB's.
+- Wenn nicht anders vermerkt ist Rechnungsdatum gleich Lieferdatum.
+- Der Lohnanteil für die ausgeführten Arbeiten beträgt:
+  - Netto 63,14 € zuzügl. MwSt. 19 % = 12,00 € ergibt Gesamt-Lohnbrutto incl. MwSt. 75,14 €
+- Bitte beachten Sie, dass nach § 286 III BGB ein Verzug auch ohne Mahnung eintritt, wenn die Zahlung nicht innerhalb von 14 Tagen seit Zugang dieser Rechnung erfolgt.
+- Zahlbar nach Erhalt der Rechnung.
+- Die Kalkulation unserer Preise erlauben keinen Skontoabzug!

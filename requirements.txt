@@ -5,6 +5,10 @@ azure-core>=1.29.5
 # OpenAI or Azure OpenAI
 openai>=1.3.7  # works for both OpenAI & Azure OpenAI
 
+# Google EmbeddingGemma dependencies (local, free embeddings)
+torch>=2.0.0
+transformers>=4.30.0
+
 # Other dependencies from your project (adjust as needed)
 streamlit
 pandas

@@ -1,0 +1,89 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Kopfzeile:**
+- Firma: Haustechnik Schüssler e.K., Inh. H. Hereth
+- Adresse: Hochstraße 1, 97799 Roßbach
+- Service-Rufnummer: 09746 - 9200
+- E-Mail: info@haustechnik-schuessler.de
+
+**Empfänger:**
+- Name: Herr Max Mustermann
+- Adresse: Musterstraße 1, 12345 Musterstadt
+
+**Rechnungsdetails:**
+- Seite: 1
+- Datum: 17.11.2023
+- Rechnungs-Nr.: 2300765
+- Kunden-Nr.: (nicht angegeben)
+- Bearbeiter: Christina Schüssler
+
+**Tabelle: Einbau Systemtrennung**
+
+1. **Position 001**
+   - Menge: 1,00 Stück
+   - Bezeichnung: Plattenwärmetauscher BU110H-1-36 incl. Konsole
+   - E-Preis: 797,30
+   - G-Preis: 797,30
+
+2. **Position 004**
+   - Menge: 1,00 Stück
+   - Bezeichnung: Fühlerset hydr. Weiche für EMSplus
+   - E-Preis: 72,24
+   - G-Preis: 72,24
+
+3. **Position 005**
+   - Menge: 1,00 Stück
+   - Bezeichnung: OPTIMA T Kesselsicherheitsgruppe mit Manometer, MSV 3bar, SNE u. Isol. ISO 2
+   - E-Preis: 38,60
+   - G-Preis: 38,60
+
+4. **Position 006**
+   - Menge: 4,00 Stk.
+   - Bezeichnung: SANPRESS/PROFIPRESS Verschraub., flachd. mit Muffe, Nr. 2263, 28 x 11/4"
+   - E-Preis: 16,64
+   - G-Preis: 66,56
+
+5. **Position 007**
+   - Menge: 6,00 Stk.
+   - Bezeichnung: SANPRESS/PROFIPRESS Ubergangsstueck, mit Aussengewinde, aus Rotguss, 28x1, Nr. 2211
+   - E-Preis: 12,48
+   - G-Preis: 74,88
+
+6. **Position 008**
+   - Menge: 2,00 Stk.
+   - Bezeichnung: SANPRESS/PROFIPRESS Ubergangsnippel, mit Aussengew. aus Rotguss, 22x1/2, Nr. 2211
+   - E-Preis: 8,58
+   - G-Preis: 17,16
+
+7. **Position 009**
+   - Menge: 3,00 Stk.
+   - Bezeichnung: SANPRESS/PROFIPRESS Ubergangsstueck, mit Aussengew., aus Rotguss, 28x3/4", Nr. 2211
+   - E-Preis: 23,01
+   - G-Preis: 69,03
+
+8. **Position 010**
+   - Menge: 1,00 Stk.
+   - Bezeichnung: SANPRESS/PROFIPRESS Ubergangsstueck, mit Aussengew., aus Rotguss, 35x11/2", Nr. 2211
+   - E-Preis: 33,63
+   - G-Preis: 33,63
+
+9. **Position 011**
+   - Menge: 3,00 Stk.
+   - Bezeichnung: SANPRESS/PROFIPRESS T-Stueck mit IG Nr. 2217.2, 28x1/2x28 mm, Rotguss
+   - E-Preis: 31,86
+   - G-Preis: 95,58
+
+**Summe:**
+- Übertrag: 1.264,98
+
+**Fußzeile:**
+- Firma: Haustechnik Schüssler e.K., Inh. Holger Hereth
+- Adresse: Hochstraße 1, 97799 Roßbach
+- Gerichtsstand: Bad Kissingen
+- Steuernummer: 205/227/91075
+- USt.-IdNr.: DE338159967
+- Website: www.haustechnik-schuessler.de
+- Bankverbindung:
+  - Bank: VR-Bank Bad Brückenau
+  - IBAN: DE30 7906 5028 0000 958 77
+  - BIC: GENODEF1BRK
