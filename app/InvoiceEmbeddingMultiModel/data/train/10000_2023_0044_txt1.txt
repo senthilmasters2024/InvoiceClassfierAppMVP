@@ -1,0 +1,64 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+### Adressinformationen
+- **Absender:**
+  - Fielmann AG & Co. City Galerie OHG
+  - Goldbacher Straße 2 "City Galerie"
+  - 63739 Aschaffenburg
+  - Telefon 06021 448720
+  - Telefax 06021 4487229
+
+- **Empfänger:**
+  - Herrn und Frau Max und Maria Mustermann
+  - Mustergasse 99
+  - 99999 Musterhausen
+
+### Rechnungsdaten
+- **Leistungsdatum:** 08.07.22
+- **Rechnungsdatum:** 08.07.22
+- **Ihr Auftrag:** 2044 2905302 vom 29.06.22
+
+### Rechnungseinzelpositionen
+1. **Fassung:**
+   - Fielmann 2189 FLEX FA 1836 53/16
+   - EUR Betrag: 64,50
+
+2. **Glas:**
+   - Durchmesser 65, Asph. Hochbr. Kunststoff (1.67), Gleitsichtspitzengläser, Phototrop, Grau, Superentspiegelung Hart Clean
+   - **Rechts:**
+     - Sph: +0,50
+     - Cyl: -1,00
+     - Achse: 100
+     - Prisma: 2,25
+     - Add: A
+     - EUR Betrag: 392,00
+   - **Links:**
+     - Sph: +1,75
+     - Cyl: -1,50
+     - Achse: 92
+     - Prisma: 2,25
+     - Add: A
+     - EUR Betrag: 392,00
+
+- **Gesamtbetrag (Brutto):** 848,50
+
+### Versicherungsleistung
+- Die Versicherungsleistung der HanseMerkur in Höhe von 70,00 EUR (Glas rechts: 32,50 EUR, Glas links: 32,50 EUR, Fassung: 5,00 EUR) wurde bereits in Abzug gebracht.
+
+### Steuerinformationen
+- A: 19 % MwSt. in 848,50 EUR entsprechen 135,47 EUR. Netto Betrag: 713,03 EUR.
+
+### Gesellschaftsinformationen
+- **Sitz der Gesellschaft:** Aschaffenburg
+- **Amtsgericht Aschaffenburg - HRA 4764 - persönlich haftende Gesellschafter: Fielmann AG - HRB 56098 - Amtsgericht Hamburg**
+- **Aufsichtsratsvorsitzender:** Prof. Dr. Mark K. Binz
+- **Vorstand:** Marc Fielmann (Vorsitzender), Katja Groß, Dr. Bastian Körber, G. Alexander Zeiss
+- **Fielmann Finanzservice GmbH - Amtsgericht Hamburg - Geschäftsführer: Marc Fielmann, G. Alexander Zeiss - Bankverbindung:**
+  - Commerzbank AG Hamburg
+  - IBAN DE11 2004 0000 0621 3680 00
+  - BIC COBADEFFXXX
+  - Steuer-Nr. 2227/660/06445
+  - Ust-IdNr. DE 261 903 130
+
+### Seitenzahlangabe
+- Seite 1 von 1

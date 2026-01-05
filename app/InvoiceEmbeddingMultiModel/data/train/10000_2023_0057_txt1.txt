@@ -1,0 +1,69 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Allgemeine Informationen:**
+- Absender: M.J.S. Air Klima GmbH & Co. KG / Industriestr. 6 / D-63165 Mühltal/M.
+- Empfänger: Herr Max Mustermann, Musterstraße 1, 12345 Musterstadt
+- Rechnungsnummer: 20230891
+- Datum: 05.05.2023
+- Seite: 1
+
+**Tabelle: Rechnungseinzelpositionen**
+1. **Position 01**
+   - Menge: 0,75 Ltr.
+   - Bezeichnung: RTU Verdampfer-Reiniger/Desinfektion
+   - E-Preis: 16,86
+   - G-Preis: 12,65
+2. **Position 02**
+   - Menge: 0,50 psch.
+   - Bezeichnung: div. Reinigungsmaterial
+   - E-Preis: 18,00
+   - G-Preis: 9,00
+3. **Position 03**
+   - Menge: 1,00 Ltr.
+   - Bezeichnung: Industrieclean
+   - E-Preis: 21,95
+   - G-Preis: 21,95
+4. **Position 04**
+   - Menge: 1,25 Std.
+   - Bezeichnung: Arbeitsstunden vom 25.04.2023 durch Hr. CIMEN Y.
+   - E-Preis: 69,50
+   - G-Preis: 86,88
+
+**Zusammenfassung:**
+- Netto-Summe: EUR 130,48
+- 19,00 % USt.: EUR 24,79
+- Gesamt-Betrag: EUR 155,27
+
+**Zahlungsbedingungen:**
+- Zahlbar sofort rein netto ohne Abzug
+- Die Ware bleibt bis zur vollständigen Bezahlung unser Eigentum.
+- Alle unsere Lieferungen und Leistungen erfolgen zu unseren umseitigen Geschäftsbedingungen.
+
+**Leistungszeitraum:**
+- April 2023
+
+**Anhang:**
+- Kopie des Arbeitsberichtes
+
+**Hinweis für Nichtunternehmer:**
+- Verpflichtung, die Rechnung zwei Jahre zusammen mit dem Zahlungsbeleg aufzubewahren.
+
+**Datenschutzerklärung:**
+- Speicherung personenbezogener Daten gemäß DSGVO und BDSG.
+- Weitere Informationen unter: https://www.airklima.de/index.php/agb/ oder in unserer Datenschutzerklärung unter: https://www.airklima.de/index.php/datenschutz
+
+**Kontaktinformationen:**
+- Telefon: +49 (0)6108 60 09-0
+- Fax: +49 (0)6108 60 09-50
+- E-Mail: info@airklima.de
+- Website: www.airklima.de
+
+**Bankverbindung:**
+- Raiffeisenbank Rodenbach
+- BIC: GENODEF1RDB
+- IBAN: DE83 5066 3699 0000 6028 25
+
+**Geschäftsführer:**
+- Jens Schießer, Mike Schießer, Gerhard Schießer
+- Registergericht Offenbach/Main: HRA 9510, HRB 10909
+- Ust-IdNr.: DE812661824

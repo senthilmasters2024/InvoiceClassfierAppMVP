@@ -1,0 +1,19 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+1. **Quittungsinformationen:**
+   - Quittungsnummer: Q22-2425
+   - Empfänger: Max Mustermann
+   - Grund: Eigenanteil an einer Heilmittelbehandlung aufgrund der Verordnung vom 22.09.2022 von Tim Seeger
+   - Betrag: 24,46 €
+   - Erhaltener Betrag: 17.11.2022
+
+2. **Kontaktinformationen:**
+   - Telefon: 06181 6683633
+   - Fax: 06181 6683634
+   - E-Mail: info@physioaktiv-hehner.de
+   - Website: www.physioaktiv-hehner.de
+
+3. **Zusätzliche Informationen:**
+   - Steuerfreie Leistungen nach §4 Nr.14 UStG
+
+Es gibt keine Tabellen im Dokumentbild.

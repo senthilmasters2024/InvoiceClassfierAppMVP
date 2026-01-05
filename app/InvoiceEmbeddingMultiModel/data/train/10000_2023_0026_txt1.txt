@@ -1,0 +1,57 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Firmeninformationen:**
+- Firma: Walter Bauer GmbH
+- Adresse: Schumannstr. 160, 63069 Offenbach am Main
+- Telefon: 0 69 / 24 74 238-0
+- Telefax: 0 69 / 24 74 238-99
+- E-Mail: info@walter-bauer-online.de
+- Website: www.walter-bauer-online.de
+- Amtsgericht: Offenbach am Main HRB 6950
+- Geschäftsführer: Kai Huse, Thorsten Herz
+- USt-ID: DE 1135 940 90
+- Bankverbindung:
+  - Institut: Frankfurter Volksbank eG
+  - IBAN: DE 50 5019 0000 4103 2051 88
+  - BIC: FFVBDEFFXXX
+
+**Rechnungsinformationen:**
+- Rechnungsnummer: 130/2023
+- Kundennummer: 126107
+- Datum: 07. Juli 2023
+- BV: Anstrich Holzflächen Giebelseite
+- Obje: Malerarbeiten
+- Gewerk: Malerarbeiten
+- Ausführung: 06-07/2023
+
+**Rechnungseinzelpositionen:**
+1. **Malerarbeiten**
+   1. **Baustelleneinrichtung**
+      - Allgemeine Baustelleneinrichtung
+      - Menge: 1,00 psch
+      - EP [EUR]: 100,00
+      - GP [EUR]: 100,00
+   2. **Arbeitsgerüst Malerarbeiten Giebel**
+      - Fassadengerüst für die Malerarbeiten an den Holzflächen der Giebelseite anliefern, aufbauen und nach Beendigung der Arbeiten wieder abrüsten. Grundstandzeit 4 Wochen.
+      - Menge: 1,00 psch
+      - EP [EUR]: 1.530,00
+      - GP [EUR]: 1.530,00
+   3. **Ausbesserungsarbeiten**
+      - Facharbeiterstunde
+        - Menge: 1,00 Std.
+        - EP [EUR]: 52,20
+      - Materialkosten anteilig
+        - 20,00 %
+        - EP [EUR]: 10,44
+   4. **Böden und Bauteile schützen**
+      - Angrenzende Böden und Bauteile zum Schutz vor Verschmutzungen mit Milchlutenpapier oder Folie abdecken. Nach Fertigstellung der Arbeiten Material wieder aufnehmen und fachgerecht entsorgen.
+      - Menge: 1,00 psch
+      - EP [EUR]: 2.200,00
+      - GP [EUR]: 2.200,00
+
+**Empfängerinformationen:**
+- Name: Herr und Frau Max und Maria Mustermann
+- Adresse: Mustergasse 99, 99999 Musterhausen
+
+**Seitenzahlangabe:**
+- Seite 1

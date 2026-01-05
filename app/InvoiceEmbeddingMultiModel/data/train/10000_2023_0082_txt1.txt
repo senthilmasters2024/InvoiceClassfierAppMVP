@@ -1,0 +1,55 @@
+Hier sind die extrahierten Daten aus dem Dokument:
+
+**Kontaktdaten:**
+- Exporo Investment GmbH
+- Am Sandtorkai 70
+- 20457 Hamburg
+- Telefon: +49 (0) 40 / 210 91 73 00
+- E-Mail: INVESTMENT@EXPORO.COM
+
+**Datum:**
+- 22.03.2021
+
+**Seitenzahlangabe:**
+- Seite 1/1
+
+**Steuerbescheinigung für:**
+- Frau Maria Mustermann
+
+**Für das Kalenderjahr:**
+- 2020
+
+**Bescheinigte Angaben:**
+1. Höhe der Kapitalerträge
+   - EUR 512,40
+   - Zeile 7 Anlage KAP
+   - (ohne Kapitalerträge aus Lebensversicherungen im Sinne des § 20 Abs. 1 Nr. 6 Satz 2 EStG)
+
+2. Kapitalertragsteuer
+   - EUR 128,11
+   - Zeile 37 Anlage KAP
+
+3. Solidaritätszuschlag
+   - EUR 6,99
+   - Zeile 38 Anlage KAP
+
+**Hinweis:**
+- Dieses Dokument wurde maschinell erstellt und wird nicht unterschrieben.
+
+**Geschäftsführer:**
+- Dr. Knut Riese
+- HRB 146341 Amtsgericht Hamburg
+- USt-IDNr: DE311848109
+
+**Baader Bank Aktiengesellschaft:**
+- Weihenstephaner Straße 4
+- 85716 Unterschleißheim Deutschland
+- Telefon: T 00800 00 222 337* F +49 89 5150 2442
+- E-Mail: service@baaderbank.de
+- * Kostenfreie Telefonnummer aus dem (inter-)nationalen Festnetz. Für Anrufe aus anderen Netzen können Gebühren anfallen.
+
+**Herausgeber und verantwortlich für den Inhalt:**
+- Baader Bank Aktiengesellschaft
+
+**Dokumenten-ID:**
+- JSB2071-003 021

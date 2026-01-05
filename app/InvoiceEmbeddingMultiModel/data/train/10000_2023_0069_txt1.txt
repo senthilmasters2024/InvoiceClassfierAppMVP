@@ -1,0 +1,72 @@
+Hier sind die extrahierten Daten aus dem Dokument:
+
+---
+
+**Absender:**
+- Union Investment Service Bank AG
+- 60621 Frankfurt am Main
+
+**Empfänger:**
+- Frau Maria Mustermann
+- Musterallee 1
+- 54321 Musterdorf
+
+**Gemeint ist Sie:**
+- Frankfurter Volksbank Rhein-Main eG
+
+**Kundenservice:**
+- Union Investment - Kundenservice
+- Telefon: 069 58998-6000
+- E-Mail: service@union-Investment.de
+
+**Datum:**
+- 31. Dezember 2022
+
+**Steuerbescheinigung:**
+- Bescheinigung für alle Privatkonten und/oder -depots
+
+**Für den oben genannten Depotinhaber werden für das Kalenderjahr 2022 folgende Angaben bescheinigt:**
+
+1. **Höhe der Kapitalerträge**
+   - Zeile 7 Anlage KAP nach Berücksichtigung der teilweisen Steuerfreistellung im Sinne des § 20 Abs. 1 Nr. 6 Satz 9 EStG
+   - (ohne Kapitalerträge aus Lebensversicherungen im Sinne des § 20 Abs. 1 Nr. 6 Satz 2 EStG)
+   - 338,57 EUR
+
+2. **Höhe des in Anspruch genommenen Sperr-Pauschbetrages**
+   - Zeile 16 Anlage KAP
+   - 0,00 EUR
+
+3. **Kapitalertragsteuer**
+   - Zeile 37 Anlage KAP
+   - 82,30 EUR
+
+4. **Solidaritätszuschlag**
+   - Zeile 38 Anlage KAP
+   - 4,52 EUR
+
+5. **Kirchensteuer zur Kapitalertragsteuer**
+   - Zeile 39 Anlage KAP
+   - Bistum Limburg
+   - 7,40 EUR
+
+**Freiwillige Zusatzinformationen:**
+- Die Union Investment Service Bank AG führt Kapitalertragsteuer (Abgeltungsteuer) an das Finanzamt Frankfurt am Main V unter der Steuernummer 047 221 47945 ab.
+- Weitere Informationen rund um die Abgeltungsteuer finden Sie im Internet unter www.union-investment.de.
+
+**Kontaktinformationen:**
+- Union Investment Service Bank AG
+- Telefon: 069 79779-0
+- E-Mail: service@union-investment.de
+- Internet: www.union-investment.de
+- Registergericht: Amtsgericht Frankfurt am Main HRB 54079
+- Vorstand: Christoph Pöhler, Barbara Rasch, Bettina Tese
+- Aufsichtsratsvorsitzender: Boris Albrecht
+- Glückgeber-ID: DE819500000002100
+- Einlagensicherung: DZ BANK AG Deutsche Zentral-Genossenschaftsbank, Frankfurt am Main, IBAN: DE34 5006 0400 0000 0000 86 (BIC: GENODEFFXXX)
+
+**Seitenzahlangabe:**
+- Seite 1 von 1
+
+---
+
+Das Dokument enthält keine weiteren Tabellen oder Seitenzahlangaben.

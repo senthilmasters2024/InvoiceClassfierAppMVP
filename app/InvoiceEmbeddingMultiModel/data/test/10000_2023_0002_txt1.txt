@@ -1,0 +1,30 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+1. Höhe des in Anspruch genommenen Sparer-Pauschbetrages
+   - Zeile 16 oder 17 Anlage KAP: 0,00 EUR
+
+2. Kapitalertragsteuer
+   - Zeile 37 Anlage KAP: 277,76 EUR
+
+3. Solidaritätszuschlag
+   - Zeile 38 Anlage KAP: 15,27 EUR
+
+4. Kirchensteuer zur Kapitalertragsteuer
+   - Zeile 39 Anlage KAP
+   - kirchensteuererhebende Religionsgemeinschaft: Nicht steuerpfl.
+   - Betrag: 0,00 EUR
+
+Zeitraum der Bescheinigung: 01.01.2023 bis 31.12.2023
+
+Seitenzahlangabe: Seite 2 von 2
+
+Mercedes-Benz Bank AG
+- Sitz und Registergericht: Stuttgart, HRB-Nr. 22 937, USt.-ID-Nr.: DE 811 120 989
+- Vorsitzender des Aufsichtsrates: Peter Zieringer
+- Vorstand: Benedikt Schell (Vorsitzender), Tobias Deegen, Gero Götzenberger
+
+Mercedes-Benz Bank AG
+- Kundenservice
+- Postfach 65 02 02
+- 66141 Saarbrücken
+- www.mercedes-benz-bank.de

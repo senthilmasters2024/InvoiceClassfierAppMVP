@@ -1,0 +1,38 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Absender:**
+- VZ VermögensZentrum Bank AG
+- Maximiliansplatz 12
+- 80333 München
+
+**Empfänger:**
+- Herr Max Mustermann
+- Musterstraße 1
+- 12345 Musterstadt
+
+**Kontodaten:**
+- Kontonummer:
+- IBAN:
+- BIC:
+- Kontobezeichnung:
+
+**Steuerbescheinigung:**
+- Datum: München, 14.04.2023
+- Bescheinigung für alle Privatkonten und / oder -depots
+- Für: Herr Max Mustermann
+- Kalenderjahr: 2022
+
+**Angaben zu den Kapitalerträgen:**
+1. Höhe der Kapitalerträge
+   - Zeile 7 Anlage KAP
+   - nach Berücksichtigung der teilweisen Steuerfreistellung im Sinne des § 20 Abs. 1 Nr. 6 Satz 9 EStG (ohne Kapitalerträge aus Lebensversicherungen im Sinne des § 20 Abs. 1 Nr. 6 Satz 2 EStG): 911,63
+   - davon: Gewinn aus Aktienveräußerungen im Sinne des § 20 Abs. 2 Satz 1 Nr. 1 EStG
+     - Zeile 8 Anlage KAP: 0,00
+   - davon: Einkünfte aus Stillhalterprämien im Sinne des § 20 Abs. 1 Nr. 11 EStG und Gewinne aus Termingeschäften im Sinne des § 20 Abs. 2 Satz 1 Nr. 3 EStG
+     - Zeile 9 Anlage KAP
+
+**Unternehmensdaten:**
+- Ein Unternehmen der VZ Holding AG Schweiz, Sitz der Gesellschaft: München (Amtsgericht München, HRB 226641); USt-Ident-Nr.: DE 307623476; Leitung: Tom Friess (Vorsitzender des Vorstands), Michael Huber (Vorstand), Christian Lange (Generalbevollmächtigter), Toni Zimmermann (Vorstand); Vorsitzender des Aufsichtsrats: Marc Weber
+
+**Seitenzahlangabe:**
+- Seite 1 von 4

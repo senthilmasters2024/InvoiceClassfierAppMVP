@@ -1,0 +1,68 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Seitenzahlangabe:**
+- Seite 1
+
+**Dokumenttyp:**
+- Steuerbescheinigung
+
+**Empfänger:**
+- Frau Maria Mustermann
+
+**Kalenderjahr:**
+- 2023
+
+**Tabelle:**
+
+1. **Höhe der Kapitalerträge**
+   - Gewinne aus der Veräußerung bestandsgeschützter Alt-Anteile im Sinne des § 56 Abs. 6 Satz 1 Nr. 2 InvStG (nach Teilfreistellung)
+     - Betrag in EUR: 0,00
+     - Anlage KAP zur Einkommensteuererklärung: Zeile 10
+   - 1 Die ausgewiesenen Gewinne sind nach § 56 Abs. 6 Satz 1 Nr. 2 InvStG steuerfrei, soweit die insgesamt ab dem 1. Januar 2018 eingetretenen und durch Veräußerung realisierten Wertveränderungen den persönlichen Freibetrag von 100.000 € nicht übersteigen. Die Steuerfreiheit kann nur im Rahmen der Einkommensteuerveranlagung geltend gemacht werden.
+   - Ersatzbemessungsgrundlage im Sinne des § 43a Abs. 2 Satz 7, 10, 13 und 14 EStG nach Teilfreistellung und im Sinne des § 56 Abs. 3 Satz 4 InvStG
+     - Betrag in EUR: 0,00
+     - Anlage KAP zur Einkommensteuererklärung: Zeile 11
+   - Höhe des nicht ausgeglichenen Verlustes ohne Verlust aus der Veräußerung von Aktien
+     - Betrag in EUR: 0,00
+     - Anlage KAP zur Einkommensteuererklärung: Zeile 12
+   - Höhe des nicht ausgeglichenen Verlustes aus der Veräußerung von Aktien im Sinne des § 20 Abs. 2 Satz 1 Nr. 1 EStG
+     - Betrag in EUR: 0,00
+     - Anlage KAP zur Einkommensteuererklärung: Zeile 13
+   - Höhe des in Anspruch genommenen Sparer-Pauschbetrages
+     - Betrag in EUR: 0,00
+     - Anlage KAP zur Einkommensteuererklärung: Zeile 16 oder 17
+   - Kapitalertragsteuer
+     - Betrag in EUR: 1.444,17
+     - Anlage KAP zur Einkommensteuererklärung: Zeile 37
+   - Solidaritätszuschlag
+     - Betrag in EUR: 79,37
+     - Anlage KAP zur Einkommensteuererklärung: Zeile 38
+   - Kirchensteuer zur Kapitalertragsteuer
+     - Evangelische Kirche in Hessen und Nassau
+       - Betrag in EUR: 129,88
+       - Anlage KAP zur Einkommensteuererklärung: Zeile 39
+   - Summe der angerechneten ausländischen Steuer
+     - Betrag in EUR: 0,00
+     - Anlage KAP zur Einkommensteuererklärung: Zeile 40
+   - Summe der anrechenbaren noch nicht angerechneten ausländischen Steuer
+     - Betrag in EUR: 0,00
+     - Anlage KAP zur Einkommensteuererklärung: Zeile 41
+   - nur nachrichtlich:
+     - Bei Veräußerung/Rückgabe von vor dem 1. Januar 2018 erworbenen Anteilen an ausländischen Investmentfonds (Alt-Anteile im Sinne des § 56 Abs. 2 Satz 1 InvStG):
+     - Summe der als zugeflossen geltenden, noch nicht dem Steuerabzug unterworfenen Erträge aus Anteilen an ausländischen Investmentfonds im Sinne des § 7 Abs. 1 Satz 1 Nr. 3 InvStG 2004 in Verbindung mit § 56 Abs. 3 Satz 6 InvStG.
+     - (Diese Summe ist in der bescheinigten Höhe der Kapitalerträge enthalten und in der Anlage KAP von der Höhe der Kapitalerträge abzuziehen.)
+       - Betrag in EUR: 0,00
+
+**Kontaktdaten:**
+- DekaBank
+  - Depotservice
+  - Telefon: (0 69) 71 47 - 6 52
+  - Telefax: (0 69) 25 46 - 24 83
+  - www.deka.de
+- Deutsche Girozentrale
+  - DekaBank Depot
+  - 60625 Frankfurt
+- Finanzgruppe
+  - Handelsregister: Amtsgericht Frankfurt am Main
+  - HRA 16068
+  - USt-Id-Nr.: DE 114103563

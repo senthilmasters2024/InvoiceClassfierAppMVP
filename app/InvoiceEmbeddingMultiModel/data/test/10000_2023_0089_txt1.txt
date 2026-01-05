@@ -1,0 +1,39 @@
+Hier sind die extrahierten Daten aus dem Dokument:
+
+**Allgemeine Informationen:**
+- Datum: 05.03.2024
+- Empfänger: Herr und Frau Max und Maria Mustermann
+- Art der Bescheinigung: Bescheinigung für alle Privatkonten und / oder -depots
+- Zeitraum: für das Kalenderjahr 2023
+
+**Tabelle: Höhe der Kapitalerträge und Verluste**
+1. Höhe der Kapitalerträge
+   - Zeile 7 Anlage KAP nach Berücksichtigung der teilweisen Steuerfreistellung im Sinne des § 20 Abs. 1 Nr. 6 Satz 9 EStG (ohne Kapitalerträge aus Lebensversicherungen im Sinne des § 20 Abs. 1 Nr. 6 Satz 2 EStG): 4.107,68 EUR
+     - davon: Gewinn aus Aktienveräußerungen im Sinne des § 20 Abs. 2 Satz 1 Nr. 1 EStG Zeile 8 Anlage KAP: 0,00 EUR
+     - davon: Einkünfte aus Stillhalterprämien im Sinne des § 20 Abs. 1 Nr. 11 EStG und Gewinne aus Termingeschäften im Sinne des § 20 Abs. 2 Satz 1 Nr. 3 EStG Zeile 9 Anlage KAP: 0,00 EUR
+     - davon: Gewinne aus der Veräußerung bestandgeschützter Alt-Anteile im Sinne des § 56 Abs. 6 Satz 1 Nr. 2 InvStG (nach Teilfreistellung) Zeile 10 Anlage KAP: 0,00 EUR
+     - Ersetzungsbesitzgrundlage im Sinne des § 43a Abs. 2 Satz 7, 10, 13 und 14 EStG nach Teilfreistellung und im Sinne des § 56 Abs. 3 Satz 4 InvStG
+       - Enthalten in den bescheinigten Kapitalerträgen Zeile 11 Anlage KAP: 0,00 EUR
+   - Höhe des nicht ausgeglichenen Verlustes ohne Verlust aus der Veräußerung von Aktien Zeile 12 Anlage KAP: 0,00 EUR
+   - Höhe des nicht ausgeglichenen Verlustes aus der Veräußerung von Aktien im Sinne des § 20 Abs. 2 Satz 1 Nr. 1 EStG Zeile 13 Anlage KAP: 0,00 EUR
+   - Höhe des Verlustes im Sinne des § 20 Abs. 6 Satz 5 EStG Zeile 14 Anlage KAP: 0,00 EUR
+   - Höhe des Verlustes im Sinne des § 20 Abs. 6 Satz 6 EStG Zeile 15 Anlage KAP: 0,00 EUR
+   - Höhe des in Anspruch genommenen Sparer-Pauschbetrages Zeile 16 oder 17 Anlage KAP: 2.000,00 EUR
+
+2. Kapitalertragsteuer Zeile 37 Anlage KAP: 526,93 EUR
+3. Solidaritätszuschlag Zeile 38 Anlage KAP: 28,95 EUR
+4. Kirchensteuer zur Kapitalertragsteuer Zeile 39 Anlage KAP
+   - Kirchensteuerpflichtige Religionsgemeinschaft: 0,00 EUR
+   - Kirchensteuerpflichtige Religionsgemeinschaft: 0,00 EUR
+5. Summe der angerechneten ausländischen Steuer Zeile 40 Anlage KAP: 0,00 EUR
+6. Summe der anrechenbaren noch nicht angerechneten ausländischen Steuer Zeile 41 Anlage KAP: 0,00 EUR
+
+**Weitere Informationen:**
+- Bei Veräußerung / Rückgabe von vor dem 1. Januar 2018 erworbenen Anteilen an ausländischen Investmentfonds (Alt-Anteile im Sinne des § 56 Abs. 2 Satz 1 InvStG):
+  - Summe der als zugeflossen geltenden, noch nicht dem Steuerabzug unterworfenen Erträge aus Anteilen an ausländischen Investmentfonds im Sinne des § 7 Abs. 1 Satz 1 Nr. 3 InvStG 2004 in Verbindung mit § 56 Abs. 3 Satz 6 InvStG: 0,00 EUR
+
+**Hinweis:**
+- Die bescheinigten Gewinne sind nach § 56 Abs. 6 Satz 1 Nr. 2 InvStG steuerfrei, soweit sie insgesamt ab dem 1. Januar 2018 eingetretenen und durch Veräußerung realisierten Wertveränderungen des persönlichen Freibetrags von 100.000 € nicht übersteigen. Die Steuerfreiheit kann nur im Rahmen der Einkommensteuerveranlagung geltend gemacht werden.
+
+**Seitenzahlangabe:**
+- Seite 1 von 1

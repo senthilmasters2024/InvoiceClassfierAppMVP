@@ -1,0 +1,62 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Dokumentinformationen:**
+- Ort und Datum: Zürich, 05.04.2024
+- Kundennummer: 0157965
+- Name: Frau Maria Mustermann
+- Bank: DZ PRIVATBANK
+- Dokumenttyp: ANLAGE KAP-INV 2023
+- Seitenzahl: Seite 2/11
+
+**Tabellen:**
+
+1. **Laufende Erträge aus Investmentanteilen, die nicht dem inländischen Steuerabzug unterlegen haben (z.B. bei im Ausland verwahrten Investmentanteilen):**
+
+Spaltenüberschriften:
+1. Zeile wie in der KAP-INV vorgegeben
+2. Ausschüttungen nach § 2 Abs. 11 InvStG (einschließlich der ausländischen Steuerabzugs auf den Kapitalertrag) aus
+3. Betrag in EUR
+
+Inhalt:
+- Zeile 4: Aktienfonds i. S. d. § 2 Abs. 6 InvStG (vor Teilfreistellung), Betrag: 0,00 EUR
+- Zeile 5: Mischfonds i. S. d. § 2 Abs. 7 InvStG (vor Teilfreistellung), Betrag: 0,00 EUR
+- Zeile 6: Immobilienfonds i. S. d. § 2 Abs. 9 Satz 1 InvStG (vor Teilfreistellung und ohne Beträge lt. Zeile 7), Betrag: 0,00 EUR
+- Zeile 7: Auslands-Immobilienfonds i. S. d. § 2 Abs. 9 Satz 2 InvStG (vor Teilfreistellung), Betrag: 0,00 EUR
+- Zeile 8: sonstigen Investmentfonds, Betrag: 0,00 EUR
+
+2. **Gewinne und Verluste aus der Veräußerung von Investmentanteilen, die nicht dem inländischen Steuerabzug unterlegen haben (z. B. bei im Ausland verwahrten Investmentanteilen):**
+
+Spaltenüberschriften:
+1. Zeile wie in der KAP-INV vorgegeben
+2. ggf. Übertragung aus Zeile 54, 55 und / oder 56 oder lt. Aufstellung des ausländischen Kreditinstituts
+3. Betrag in EUR
+
+Inhalt:
+- Zeile 14: Aktienfonds i. S. d. § 2 Abs. 6 InvStG (vor Teilfreistellung), Betrag: 0,00 EUR
+- Zeile 15: In Zeile 14 enthaltene Gewinne aus der Veräußerung bestandsgeschützter Alt-Anteile i. S. d. § 56 Abs. 6 Satz 1 Nr. 2 InvStG (vor Teilfreistellung), Betrag: 0,00 EUR
+- Zeile 16: Gewinne und Verluste aus der fiktiven Veräußerung von nicht bestandsgeschützten Alt-Anteilen i. S. d. § 56 Abs. 2 i. V. m. Abs. 3 Satz 1 InvStG (nicht in Zeile 14 enthalten), Betrag: 0,00 EUR
+- Zeile 17: Mischfonds i. S. d. § 2 Abs. 7 InvStG (vor Teilfreistellung), Betrag: 0,00 EUR
+- Zeile 18: In Zeile 17 enthaltene Gewinne aus der Veräußerung bestandsgeschützter Alt-Anteile i. S. d. § 56 Abs. 6 Satz 1 Nr. 2 InvStG (vor Teilfreistellung), Betrag: 0,00 EUR
+- Zeile 19: Gewinne und Verluste aus der fiktiven Veräußerung von nicht bestandsgeschützten Alt-Anteilen i. S. d. § 56 Abs. 2 i. V. m. Abs. 3 Satz 1 InvStG (nicht in Zeile 17 enthalten), Betrag: 0,00 EUR
+- Zeile 20: Immobilienfonds i. S. d. § 2 Abs. 9 Satz 1 InvStG (vor Teilfreistellung und ohne Beträge lt. Zeile 23), Betrag: 0,00 EUR
+- Zeile 21: In Zeile 20 enthaltene Gewinne aus der Veräußerung bestandsgeschützter Alt-Anteile i. S. d. § 56 Abs. 6 Satz 1 Nr. 2 InvStG (vor Teilfreistellung), Betrag: 0,00 EUR
+- Zeile 22: Gewinne und Verluste aus der fiktiven Veräußerung von nicht bestandsgeschützten Alt-Anteilen i. S. d. § 56 Abs. 2 i. V. m. Abs. 3 Satz 1 InvStG (nicht in Zeile 20 enthalten), Betrag: 0,00 EUR
+- Zeile 23: Auslands-Immobilienfonds i. S. d. § 2 Abs. 9 Satz 2 InvStG (vor Teilfreistellung), Betrag: 0,00 EUR
+- Zeile 24: In Zeile 23 enthaltene Gewinne aus der Veräußerung bestandsgeschützter Alt-Anteile i. S. d. § 56 Abs. 6 Satz 1 Nr. 2 InvStG (vor Teilfreistellung), Betrag: 0,00 EUR
+- Zeile 25: Gewinne und Verluste aus der fiktiven Veräußerung von nicht bestandsgeschützten Alt-Anteilen i. S. d. § 56 Abs. 2 i. V. m. Abs. 3 Satz 1 InvStG (nicht in Zeile 23 enthalten), Betrag: 0,00 EUR
+- Zeile 26: Sonstige Investmentfonds, Betrag: 0,00 EUR
+- Zeile 27: In Zeile 26 enthaltene Gewinne aus der Veräußerung bestandsgeschützter Alt-Anteile i. S. d. § 56 Abs. 6 Satz 1 Nr. 2 InvStG, Betrag: 0,00 EUR
+- Zeile 28: Gewinne und Verluste aus der fiktiven Veräußerung von nicht bestandsgeschützten Alt-Anteilen i. S. d. § 56 Abs. 2 i. V. m. Abs. 3 Satz 1 InvStG (nicht in Zeile 26 enthalten), Betrag: 0,00 EUR
+
+3. **Zwischengewinne nach dem Investmentsteuergesetz 2004:**
+
+Spaltenüberschriften:
+1. Zeile wie in der KAP-INV vorgegeben
+2. Betrag in EUR
+
+Inhalt:
+- Zeile 29: Zwischengewinne aus fiktiven Veräußerungen zum 31.12.2017 nach § 56 Abs. 2 i. V. m. Abs. 3 InvStG, Betrag: 0,00 EUR
+
+**Weitere Informationen:**
+- PCHDZP00000000109A521128B2FFD/05.04.2024/16:18:20
+- Genossenschaftliche FinanzGruppe Volksbanken Raiffeisenbanken

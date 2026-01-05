@@ -1,0 +1,55 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Apothekeninformationen:**
+- Name: Mickefett Apotheke
+- Inhaber: Andreas Bornhardt e.K.
+- Adresse: Zuckerweg 1, 31241 Ilsede-Gross Bülten
+- Telefon: 05172/13055
+- Fax: 05172/5085
+- E-Mail: mickefett-apo@bornhardt.de
+- Website: www.mickefett-apotheke-ilsede.de
+- USt-IdNr.: DE248407010
+
+**Kassenboninformationen:**
+- Kassenbon Nr.: 1302679000
+- Datum und Uhrzeit: 01.08.2022 10:01
+- Kasse: KAS001
+- Beraterin: Frau Kühn
+
+**Transaktionsdetails:**
+- Transaktion: 205048
+- Start: 2022-08-01T08:00:50.000Z
+- Ende: 2022-08-01T08:01:43.000Z
+- Signaturnummer: 553463
+- Seriennummer: TSE:01705400E75C08753FFC67908057C73A1202FF4A984FAFFC1551372654116B80
+- Seriennummer Kasse: IXOS-KAS001-BEBDD0CA-9826-43F1
+
+**Produktinformationen:**
+- Bezeichnung: ECHINACEA QUARZ COMP ATR ATR 5X0.5ml
+- Artikelnummer: 01448151
+- Menge: 1
+- Einzelpreis: 6,85 EUR
+- Gesamtpreis: 6,85 EUR
+
+**Zahlungsinformationen:**
+1. Typ: 19 %
+   - Netto: 5,76
+   - MwSt: 1,09
+   - Brutto: 6,85
+2. gegeben bar: EUR 10,00
+3. zurück: EUR 3,15
+
+**Summe:**
+- EUR 6,85
+
+**Weitere Informationen:**
+- Vielen Dank für Ihren Einkauf
+- Auf Wiedersehen
+- Ihr Apothekenteam
+- Testen Sie jetzt unsere neue App
+- Meine Apotheke App
+- QR-Code
+- Link: https://app.ptcloud.de/?apo=x5158761
+
+**Seitenzahlangabe:**
+- Nicht vorhanden

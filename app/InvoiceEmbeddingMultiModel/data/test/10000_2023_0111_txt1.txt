@@ -1,0 +1,70 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Apothekeninformationen:**
+- Name: Pharmacie Raphael
+- Adresse: Apotheke auf der Freßgasse, Gr. Bockenheimer Str. 29, 60313 Frankfurt
+
+**Datum und Uhrzeit:**
+- 16.11.22 10:43:38
+
+**Rechnungsnummer:**
+- 7253
+- 03/05
+
+**Rechnungseinzelpositionen:**
+1. KF1 INFECTOMOX 750 TROCKENSAFT
+   - Artikelnummer: 07574394
+   - Bezeichnung: PSE
+   - Menge: 40ML
+   - Preis pro Einheit: 14.35
+   - Anzahl: 1X
+   - Gesamtpreis: 0.00
+2. KF1 NASIVIN NAS SPR O K KLEINK
+   - Artikelnummer: 13246056
+   - Bezeichnung: NAS
+   - Menge: 10ML
+   - Preis pro Einheit: 6.47
+   - Anzahl: 1X
+   - Gesamtpreis: 0.00
+3. BAR NASIVIN NAS O K ERW/SCHULK
+   - Artikelnummer: 13246062
+   - Bezeichnung: NAS
+   - Menge: 10ML
+   - Preis pro Einheit: 6.47
+   - Anzahl: 1X
+   - Gesamtpreis: 6.47
+
+**Gesamtbetrag:**
+- Gesamt EUR: 6.47
+
+**Scheckkarte:**
+- Betrag: 6.47
+
+**Steuerbescheinigung:**
+- MwSt. (19%): 1.03
+- Netto: 5.44
+- Brutto: 6.47
+
+**Weitere Informationen:**
+- eOS-Serien-Nr.: 1068131028-DBK3
+- TSE-Start: 16.11.2022 10:40:11
+- TSE-Ende: 16.11.2022 10:43:44
+- TSE-Trans.-Nr.: 127416
+- TSE-Sig.-Zähler: 299900
+- TSE-Prüfwert: ShwsYbkC0+KmKm010e6kujYxHtRckDby399gg Nx0tze24hS9Uc0icuNR6lb6wSDGDKwHhbzza97ryo66ArupK2cz Mxd0nk1Hn/0tnr16ZKSL4hm4kzKndhp+8zm0ufk
+
+**Kontaktinformationen:**
+- Telefon: 069 920 20 7818
+- Fax: 069 920 20 7825
+
+**Website:**
+- www.pharmacie-raphael.de
+
+**Hinweis:**
+- Arzneimittel sind vom Umtausch ausgeschlossen!!!
+
+**USt-ID:**
+- DE113187113
+
+**Seitenzahlangabe:**
+- Seite 1 von 1

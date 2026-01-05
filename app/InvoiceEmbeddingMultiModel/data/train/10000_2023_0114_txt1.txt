@@ -1,0 +1,52 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+### Kundendaten
+- Name: fielmann
+- Adresse: Nürnberger Straße 23, 63450 Hanau
+- Telefon: 06181/246 17
+
+### Rechnungsdaten
+- NDL: 0266
+- Kasse: 02
+- Bediener: 14
+- Bon: 84785
+- Datum: 10.08.2022
+- Zeit: 11:27:48
+
+### Rechnungseinzelpositionen
+1. **Auftragsbeleges 2945226 4**
+   - Bezeichnung: Brille
+   - Preis: 16,00 EUR
+2. **Auftragsbeleges 2945225 3**
+   - Bezeichnung: Brille
+   - Preis: 16,00 EUR
+
+### Gesamtbetrag
+- Gesamt: 32,00 EUR
+
+### Zahlungsdaten
+- Zahlungsart: Girocard
+- Betrag: EUR 32,00
+- Datum: 10.08.22
+- Uhrzeit: 11:27
+- Terminal-Nr.: 69067896
+- Trace-Nr.: 001433
+- Beleg: 1235
+- Karten-Nr.: ********1764
+- Folge-Nr.: 0004
+- Weitere Daten: 27801C40/0000000000/440302/3900/B DE0747293143861/40/00C6/0002/0400000000/F850ACF8 00/FCB0AC00
+
+### Steuerbescheinigung
+- Enthaltene Mehrwertsteuer in EUR
+  - 19,00% MwSt. von 32,00 EUR: 5,11 EUR
+- Summe Netto ohne MwSt.: 26,89 EUR
+
+### Sonstiges
+- Zahlung erfolgt
+- Vielen Dank für Ihr Vertrauen. AUF WIEDERSEHEN
+
+### QR-Code
+- Enthält einen QR-Code (nicht lesbar)
+
+### Seitenzahlangabe
+- Keine Seitenzahlangabe vorhanden

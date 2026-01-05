@@ -1,0 +1,60 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Absender:**
+- Dr. med. Kay Hoppe
+- FA für Frauenheilkunde und Pränataldiagnostik
+- Große Friedberger Str. 44 - 46
+- 60313 Frankfurt am Main
+
+**Empfänger:**
+- Frau Maria Mustermann
+- Musterallee 1
+- 54321 Musterdorf
+
+**Rechnungsdetails:**
+1. Rechnungsbetrag: 67,00 EUR
+2. Datum: 01.02.2022
+3. Rechnungs-Nr.: 23545
+4. Seite: 1
+
+**Leistungen:**
+Für die in unserer Praxis durchgeführte Behandlung stellen wir Ihnen nach der Gebührenordnung für Ärzte folgende Leistungen in Rechnung:
+Ausschluss Gyn. Erkrankung
+
+**Tabelle der Leistungen:**
+
+1. **Datum:** 13.01.22
+   - **Leistung:** Untersuchung, Organsystem
+     - **Bezeichnung:** Haut/Brust/Bauch/Bewegungsorgane
+     - **Anzahl:** 1
+     - **Faktor:** 2,300
+     - **Betrag:** 9,33 EUR
+   - **Leistung:** Beratung auch telefonisch
+     - **Anzahl:** 1
+     - **Faktor:** 2,300
+     - **Betrag:** 8,39 EUR
+   - **Leistung:** Folgesonographie, Organ max. 3 Organe, je Organ
+     - **Bezeichnung:** Adnex rechts, Adnex links, Hamblase
+     - **Anzahl:** 3
+     - **Faktor:** 2,300
+     - **Betrag:** 21,87 EUR
+   - **Leistung:** Sonographie, Organ
+     - **Bezeichnung:** Uterus
+     - **Anzahl:** 1
+     - **Faktor:** 2,300
+     - **Betrag:** 18,65 EUR
+   - **Leistung:** Sonographie, Transkavitärzuschlag
+     - **Anzahl:** 1
+     - **Faktor:** 1,800
+     - **Betrag:** 8,76 EUR
+
+**Gesamtbetrag:** 67,00 EUR
+
+**Bankdetails:**
+- Kontoinhaber: BFS health finance GmbH
+- Commerzbank AG Hagen
+- BIC: COBADEFFXXX
+- IBAN: DE25 4504 0042 0355 7600 01
+
+**Seitenzahlangabe:**
+- Seite 1 von 1

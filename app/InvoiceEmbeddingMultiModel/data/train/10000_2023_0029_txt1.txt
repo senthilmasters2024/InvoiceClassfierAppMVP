@@ -1,0 +1,66 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+### Rechnungsdaten
+- **Nummer:** 23005375
+- **Kunden-Nr.:** 42024
+- **KD Telefon:** -
+- **KD Handy:** 0172 4563 774
+- **Datum:** 03.07.2023
+- **Sachbearbeiter:** Carsten Lensdorf
+- **Unser Angebot:** 23-AN-002799
+- **Unser Auftrag:** 23-AB-001677
+- **Kommission:** Rolladen/Motorisierung
+- **Lieferdatum:** -
+
+### Rechnungsadresse
+- **Name:** Frau Maria Mustermann
+- **Adresse:** Musterallee 1, 54321 Musterdorf
+
+### Rechnungseinzelpositionen
+1. **ALU-Rollladen TANGO**
+   - 001.1 Stück zu 90,5 cm × 230,0 cm WZ Bkt
+   - Preis: 260,19 EUR
+   - Gesamt: 260,19 EUR
+2. **Somfy Motor LT50 Start 6Nm**
+   - 002.1 Stück
+   - Preis: 190,00 EUR
+   - Gesamt: 190,00 EUR
+3. **Lager und Wellenbolzen für den Umbau**
+   - 003.1 Stück
+   - Preis: 30,00 EUR
+   - Gesamt: 30,00 EUR
+4. **Zeitschaltuhr Chronis Uno 50x50**
+   - 004.1 Stück
+   - Preis: 110,00 EUR
+   - Gesamt: 110,00 EUR
+5. **Rollladenkastendeckel weiß, 15,0 cm - Dämmstoff Neopor**
+   - 005.1 Stück zu 100,5 cm
+   - Preis: 50,25 EUR
+   - Gesamt: 50,25 EUR
+
+### Beschreibung der Arbeiten
+- Umbau der Rollladen auf Elektroantrieb: SOMFY Einsteckantrieb. Wenn erforderlich Einbau von 8-kant Stahlwellen mit dem erforderlichen Zubehör und Ausbau der Gurtbedienungen. Bedienung per Zeitschaltuhr.
+- Lieferung und Montage von Aluminiumrollladen Tango. Profilabmessung 13,5 x 52 mm, rollgeformtes doppelwandiges Hohlkammerprofil mit Polyurethan-Isolierausschäumung und seitlichen Arretierungen, mehrfach Dickschicht-Einbrennlackierung, Farbe grau, Winkelendleiste.
+
+### Firmeninformationen
+- **Firmenname:** Rolladen Nett GmbH & Co. KG
+- **Adresse:** Postfach 101655, 63016 Offenbach am Main
+- **Amtsgericht Offenbach HRB 12415**
+- **Geschäftsführer:** Markus Lensdorf
+- **Steuer-Nr.:** 044 361 60289
+- **Hausanschrift:** Waldstraße 77, 63071 Offenbach am Main
+- **Telefon:** (069) 98 40 48-0
+- **Telefax:** (069) 83 33 05
+- **E-Mail:** info@rolladen-nett.de
+- **Website:** www.rolladen-nett.de
+
+### Bankinformationen
+- **Postbank Frankfurt/Main**
+  - IBAN: DE77 5001 0060 0108 4996 00
+  - BIC: PBNKDEFF
+- **Städt. Sparkasse Offenbach am Main**
+  - IBAN: DE59 5055 0020 0003 9046 01
+  - BIC: HELADEF1OFF
+
+### Seitenzahlangabe
+- **Seite 1 von 2**

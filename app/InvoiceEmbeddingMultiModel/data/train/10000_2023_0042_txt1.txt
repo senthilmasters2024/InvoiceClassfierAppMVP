@@ -1,0 +1,73 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Apothekeninformationen:**
+- Name: Main Apotheke
+- Inhaberin: Frau Viola Mangelmann, e.K.
+- Adresse: Kahler Straße 25, 63538 Großkrotzenburg
+- Telefon: 06186-2240
+- Fax: 06186-201587
+- Amtsgericht Hanau, HRA 5375
+- USt-ID: DE200295101
+- Steuer-Nr.: 02284431238
+- Bank: Raiffeisenbank Rodenbach
+- IBAN: DE79 5066 3699 0000 2802 75
+- BIC: GENODEF1RDB
+
+**Kundeninformationen:**
+- Name: Herr Max Mustermann
+- Adresse: Musterstraße 1, 12345 Musterstadt
+
+**Rechnungsinformationen:**
+- Datum: 16.09.2024
+- VersichertenNr.: (nicht angegeben)
+- Krankenkasse: BARMER
+- IK: 105180009
+- Auswertungszeitraum: 01.01.2022 bis 31.12.2022
+
+**Tabelle: Rechnungseinzelpositionen**
+
+1. **Spaltenüberschriften:**
+   1. Pos
+   2. Datum
+   3. PZN Bezeichnung
+   4. PKG
+   5. MG
+   6. Zuzahl
+   7. Mehrkr.
+   8. EinzVK
+   9. VK
+   10. Preis VA
+
+2. **Einzelpositionen:**
+   1. 001, 20.12.2022, 2754861 EUTHYROX 100 MIKROGRAMM, 100 St, 1, 0,00, 0,64, 16,16, 16,16, 0,64 R0
+   2. 002, 14.12.2022, 16197878 IBU LYSIN RATIOPHARM 400MG, 20 St, 1, 0,00, 0,00, 10,48, 10,48, 10,48 HV*
+   3. 003, 14.12.2022, 5853351 DOC IBUPROFEN SCHMERZGEL, 50 g, 1, 0,00, 0,00, 8,98, 8,98, 8,98 HV*
+   4. 004, 14.12.2022, 458503 VOLTAREN SCHMERZGEL, 60 g, 1, 0,00, 0,00, 10,22, 10,22, 10,22 HV*
+   5. 005, 01.11.2022, 10627533 ADDITIVA HEISSER SALBEI, 120 g, 1, 0,00, 0,00, 3,95, 3,95, 3,95 HV
+   6. 006, 01.11.2022, 10627585 ADDITIVA HEISSER SANDDORN, 100 g, 1, 0,00, 0,00, 3,95, 3,95, 3,95 HV
+   7. 007, 01.11.2022, 17448986 PARA KITO MUECK ARM ERW DP, 1 P, 1, 0,00, 0,00, 24,95, 24,95, 24,95 HV
+   8. 008, 01.11.2022, 5954709 SILOMAT DMP GG REIZH HONIG, 20 St, 1, 0,00, 0,00, 10,95, 10,95, 10,95 HV*
+   9. 009, 01.11.2022, 4179059 SILOMAT GG REIZH PENTOXYVE, 100 ml, 1, 0,00, 0,00, 10,95, 10,95, 10,95 HV*
+   10. 010, 12.07.2022, 1918708 EUTHYROX 112MIKROGRAMM TAB, 100 St, 1, 0,00, 0,66, 16,48, 16,48, 0,66 R0
+   11. 011, 12.07.2022, 2754861 EUTHYROX 100 MIKROGRAMM, 100 St, 1, 0,00, 0,64, 16,16, 16,16, 0,64 R0
+   12. 012, 05.04.2022, 2754861 EUTHYROX 100 MIKROGRAMM, 100 St, 1, 0,00, 0,64, 16,16, 16,16, 0,64 R0
+   13. 013, 05.04.2022, 1918708 EUTHYROX 112MIKROGRAMM TAB, 100 St, 1, 0,00, 0,66, 16,48, 16,48, 0,66 R0
+
+- **Summe VK:** 165,87 EUR
+
+**Zusätzliche Kosten:**
+- Mehrkosten: 3,24 EUR
+- Handverkauf: 84,43 EUR
+- Artikel im Handverkauf: 51,58 EUR
+
+**Kundenpreis:** 87,67 EUR
+
+**Hinweise:**
+- R1 = Kasse gebührenpflichtig
+- R0 = Kasse gebührenfrei
+- HV = Handverkauf
+- HV* = Apothekenpflichtige Arzneimittel im Handverkauf
+- P = Privatrezept
+
+**Seitenzahlangabe:**
+- Nicht vorhanden

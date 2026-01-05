@@ -1,0 +1,52 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Firmeninformationen:**
+- Firmenname: Haustechnik Schüssler
+- Inhaber: Holger Hereth
+- Adresse: Hochstraße 1, 97799 Roßbach
+- Telefonnummer: 09746 - 9200
+- E-Mail: info@haustechnik-schuessler.de
+- Gerichtsstand: Bad Kissingen
+- Steuernummer: 205/227/91076
+- USL IdNr.: DE338159967
+- Website: www.haustechnik-schuessler.de
+- Bankverbindung:
+  - Bankname: VR-Bank Bad Brückenau
+  - IBAN: DE30 7906 5028 0000 0958 77
+  - BIC: GENODEF1BRK
+
+**Rechnungsinformationen:**
+- Rechnungsnummer: 2300765
+- Seite: 3
+- Service-Rufnummer: 09746 - 9200
+- E-Mail: info@haustechnik-schuessler.de
+
+**Rechnungseinzelpositionen:**
+1. **Position 027**
+   - Menge: 2,00 Stück
+   - Bezeichnung: BIFIX Rohrschelle G2, 25-28 mm, 3/4", BUP m.Schalldämmung, M 8, Nr. 31185028
+   - E-Preis: 2,06 €
+   - G-Preis: 4,12 €
+
+2. **Position 028**
+   - Menge: 7,50 Std.
+   - Bezeichnung: Arbeitszeit (Reuter)
+   - E-Preis: 62,50 €
+   - G-Preis: 468,75 €
+
+3. **Position 029**
+   - Menge: 7,50 Std.
+   - Bezeichnung: Arbeitszeit (Hunger)
+   - E-Preis: 56,50 €
+   - G-Preis: 423,75 €
+
+**Zusammenfassung:**
+- Übertrag: 1.600,59 €
+- Netto-Summe: 2.497,21 €
+- 19,00 % USt.: 474,47 €
+- Gesamt-Betrag: 2.971,68 €
+
+**Zahlungsinformationen:**
+- Zahlbar ohne Abzug innerhalb 10 Tagen bis zum 27.11.2023
+- Hinweis nach § 14 UStG: Diese Rechnung muss von Privatpersonen und von Unternehmen, die die Leistung für ihren Privatbereich beziehen, mindestens zwei volle Kalenderjahre aufbewahrt werden.
+- Das Leistungsdatum entspricht dem Rechnungsdatum.

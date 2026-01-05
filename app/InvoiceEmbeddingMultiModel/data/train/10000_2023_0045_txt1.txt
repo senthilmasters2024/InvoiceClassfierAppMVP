@@ -1,0 +1,62 @@
+Hier sind die extrahierten Daten aus dem Dokument:
+
+**Firmeninformationen:**
+- Name: Baumrucker Haustechnik GmbH
+- Adresse: Hanauer Str. 18, 63185 Mühlheim
+- Telefon: 06108/76608
+- Fax: 06108/1256
+- E-Mail: Baumrucker@mail.de
+- Dienstleistungen: Sanitär - Heiztechnik - Klima, Solaranlagen - Wärmepumpen, Regenwassernutzung - Spenglerlei, Gas- und Wasserinstallation
+
+**Rechnungsinformationen:**
+- Rechnungsnummer: 1014695
+- Datum: 13.01.2023
+- Kundennummer: (nicht angegeben)
+- Projektnummer: (nicht angegeben)
+- Seite: 1 von 1
+
+**Rechnungseinzelpositionen:**
+1. Arbeitsauftrag, Ausführung v. 11.01.23
+   - Hgz. VIESSMANN Atola HstNr.: 751828204621
+   - Wartung 2023
+     1. 1 Stück Gaskessel-Wartung atmosphärisch mit Immissionsmessung, Pauschale.
+        - E. Preis: 89,00 EUR
+        - Gesamt SC: 89,00 EUR
+
+**Zahlungsinformationen:**
+- Nettbetrag: 89,00 EUR
+- 19,00 % Mehrwertsteuer (SC 19) auf 89,00 EUR: 16,91 EUR
+- Gesamtbetrag: 105,91 EUR
+- Bei Zahlung bitte Rechnungsnummer angeben!
+
+**Hinweise:**
+- Aufgrund des Alters und Abgasverlustes der Heizung sowie der wirtschaftlichen und energetischen Situation empfehlen wir die Erneuerung der Heizanlage.
+- Ab 01.01.2002 gilt das Gesetz zur Eindämmung illegaler Beschäftigung im Baugewerbe. Sollten Sie zu den Personen gehören, welche unternehmerisch tätig sind und eine Freistellungsbescheinigung für Bauleistungen benötigen, fordern Sie diese bei uns an. Für Privatpersonen besteht eine Aufbewahrungspflicht dieser Rechnung von 2 Jahren.
+- Wir erheben Ihre Daten zum Zweck der Vertragsdurchführung, zur Erfüllung Ihrer vertraglichen und vorvertraglichen Pflichten sowie zur Direktwerbung. Die Datenerhebung und Datenverarbeitung ist für die Durchführung des Vertrags erforderlich und beruht auf Artikel 6 Abs. 1 b) DSGVO. Eine Weitergabe der Daten an Dritte findet gegebenenfalls statt.
+- Hinweis - Silikonfugen sind Wartungsfugen und sind regelmäßig zu kontrollieren!
+- Es gelten unsere AGB's.
+- Wenn nicht anders vermerkt ist Rechnungsdatum gleich Lieferdatum!
+- Der Lohnanteil für die aufgeführten Arbeiten beträgt:
+  - Netto 63,14 € zuzügl. MwSt. 19 % = 12,00 € ergibt Gesamt-Lohnbrutto incl. MwSt. 75,14 €
+- Bitte beachten Sie, dass nach § 286 III BGB ein Verzug auch ohne Mahnung eintritt, wenn die Zahlung nicht innerhalb von 14 Tagen seit Zugang dieser Rechnung erfolgt.
+- Zahlbar nach Erhalt der Rechnung.
+- Die Kalkulation unserer Preise erlauben keinen Skontoabzug! Es gelten unsere AGB's.
+
+**Bankinformationen:**
+- Frankfurter Volksbank
+  - BLZ: 50190000
+  - Kto: 4103203240
+  - BIC: FFVBDEFF
+  - IBAN: DE27501900004103203240
+- Postbank
+  - BLZ: 50010060
+  - Kto: 94868600
+  - BIC: PBNKDEFF
+  - IBAN: DE65500100600094868600
+
+**Gerichtsstand und Finanzamt:**
+- Gerichtsstand: Offenbach a. Main
+- Handelsregister: HRB 43045 Offenbach a. Main
+- Finanzamt: Offenbach am Main 1 Nr.: 035 22911073
+- USt.-IdNr.: DE256383654
+- Geschäftsführer: Ralf Baumrucker

@@ -1,0 +1,35 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Rechnungsinformationen:**
+- Rechnungsnummer: 130/2023
+- Kundennummer: 126107
+- Projektnummer: 230106
+- Projekt: (nicht spezifiziert)
+
+**Tabelle: Rechnungseinzelpositionen**
+1. **Titelzusammenstellung:**
+   1. Malerarbeiten
+      - Menge Einh.: (nicht spezifiziert)
+      - Leistung / Material: (nicht spezifiziert)
+      - EP [EUR]: (nicht spezifiziert)
+      - GP [EUR]: 3.830,00
+   2. Bedarfs- und Wahlpositionen
+      - Menge Einh.: (nicht spezifiziert)
+      - Leistung / Material: (nicht spezifiziert)
+      - EP [EUR]: (nicht spezifiziert)
+      - GP [EUR]: 0,00
+
+**Zusammenfassung:**
+- Nettosumme: EUR 3.830,00
+- 19,00% USt: EUR 727,70
+- Bruttosumme: EUR 4.557,70
+
+**Zusätzliche Informationen:**
+- Die Rechnung enthält 3.874,04 EUR Lohnanteil (inkl. Umsatzsteuer) als Grundlage für die Ermittlung des Dienstleistungsanteils gemäß §35a EStG.
+- Vorliegende Rechnung ist ohne Abzug zahlbar innerhalb von 14 Kalendertagen bis zum 21.07.2023.
+
+**Wichtiger Hinweis:**
+- Bitte beachten Sie die Rechnungsaufbewahrungspflicht für Privatpersonen gem. §14b UStG: 2 Jahre beginnend mit dem Schluss des Kalenderjahres, in dem die Rechnung ausgestellt worden ist.
+
+**Seitenzahlangabe:**
+- Seite 3

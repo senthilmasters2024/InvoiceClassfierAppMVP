@@ -1,0 +1,53 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+1. **Kontaktdaten:**
+   - Adresse: Offenbacher Straße 45, 63165 Mühlheim
+   - Telefon: 06108-71004
+
+2. **Datum und Uhrzeit:**
+   - 30.09.22 10:01:36 9136 05/04
+
+3. **Rechnungseinzelpositionen:**
+   - KR1 PAXLOVID 150/100MG BUND HP
+     - Artikelnummer: 18268938
+     - FTA
+     - 30ST
+     - 1X
+     - 41.65
+     - Zuz.(*)
+     - 5.00
+   - KR1 BOTENDIENST
+     - Artikelnummer: 06461110
+     - 1ST
+     - 1X
+     - 2.98
+     - Zuzahl.
+     - 0.00
+
+4. **Zahlungsinformationen:**
+   - Gesamt EUR: 5.00
+   - Gegeben Bar: 5.00
+   - Zuz.(*): 5.00
+   - (*) Zuzahlungen ohne MwSt-Ausweisung
+
+5. **Technische Informationen:**
+   - eAS-Serien-Nr.: 1004255724-DBK5
+   - TSE-Start: 30.09.2022 10:01:11
+   - TSE-Ende: 30.09.2022 10:01:38
+   - TSE-Trans.-Nr.: 90014
+   - TSE-Sig.-Zähler: 220455
+   - TSE-Prüfwert: aZzr98FaHd6afNobM1A7IK87 AGCcsIw47J4PSxmZzFrcP2Z/yeXJaeJwKvmp1t P7ePF2T8axYEJfa2eh6DSRSJGBT2vJ7ax7zDmi zTocgOehtjPd3snpOh57P+pc2Jcy
+
+6. **Zusätzliche Informationen:**
+   - Aufgelaufene Zuzahlungen: 486.49
+   - Es bediente Sie Fr. Ravaglia
+   - Wir danken für Ihren Besuch. Auf Wiedersehen.
+   - Öffnungszeiten:
+     - Mo-Fr 8:00 - 18:30 Uhr
+     - Sa 8:00 - 13:00 Uhr
+   - Website: www.ihr-aesculap.de
+   - Steuernummer: 035/837/34541
+   - Die Rückgabe von Arzneimitteln ist aus gesetzlichen Gründen nicht möglich.
+
+7. **Seitenzahlangabe:**
+   - Seite 1 von 1

@@ -1,0 +1,35 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Kopfzeile:**
+- Firma: Dr. Löffler & Co. KG
+- Bereich: Abrechnung im Gesundheitswesen
+- Adresse: Schildergasse 120, 50667 Köln
+- Telefon: 0221_257 64 29
+- Telefax: 0221_25 53 45
+- Bank: Commerzbank Köln
+- IBAN: DE63 3704 0044 0192 1212 00
+- BIC: COBADEFFXXX
+
+**Rechnungsdetails:**
+- Rechnungsnummer: 3810638
+- Datum: 14.01.2021/AM
+
+**Leistungserbringer:**
+- Name: 1mPulse.Health Care UG (haftungsbeschränkt) & Co. KG
+- Adresse: Postfach 1172, 63747 Alzenau
+
+**Leistungsempfänger:**
+- Name: Max Mustermann
+- Adresse: Musterstraße 1, 12345 Musterstadt
+
+**Rechnungseinzelpositionen:**
+1. Bezeichnung: 5971938 Siehe beigefügte Verordnung
+   - Leistungszeitraum: 19.11.2020
+   - Anzahl Belege: 1
+   - Betrag EUR: 15,13
+
+**Summe EUR:** 15,13
+
+**Fußzeile:**
+- Registergericht: Amtsgericht Köln | HRA 1579 | ST.-Nr.: 215/5703/0193
+- Geschäftsführer: Dr. Ulrich Löffler

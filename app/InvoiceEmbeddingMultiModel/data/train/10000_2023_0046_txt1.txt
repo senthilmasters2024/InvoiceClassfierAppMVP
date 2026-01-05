@@ -1,0 +1,75 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Kontaktinformationen:**
+- Firma: Sanitär Gruber GmbH
+- Adresse: Eschersheimer Landstr. 386 · 60433 Frankfurt/Main
+- Telefon: 069 / 920 202 9 - 0
+- Fax: 069 / 920 202 9 - 25
+- E-Mail: info@sanitaergruber.de
+
+**Rechnungsempfänger:**
+- Name: Herrn und Frau Max und Maria Mustermann
+- Adresse: Mustergasse 99 · 99999 Musterhausen
+
+**Rechnungsdetails:**
+1. Rechnungsnummer: R220758
+2. WA-NR.: WA220180
+3. Datum: 01.03.2022
+4. Kunde NR.: 114208799
+5. USt-IdNr.: DE 114208799
+6. PL / SB: SABM / AG
+7. Telefon-Nr.: 069 920 202 9 - 0
+8. Email: info@sanitaergruber.de
+
+**Leistungsdetails:**
+- Funktionsprüfung Heberschutzventil
+- Datum der Leistungserbringung: 16.02.2022
+- Heberschutzventil geprüft, Höhe ist bei ca. 1.20m als höchster Punkt, Ventil geprüft, schließt. Abgasmessung vollzogen. Ölleitung ist 8 cm CU-Rohr, nichts feststellbar.
+
+**Rechnungseinzelpositionen:**
+1. Hygiene-Pauschale
+   - Bezeichnung: Schutzmaske/ Desinfektionsmittel
+   - Menge: 1 PAU
+   - Preis: 1,99 €
+   - Gesamt: 1,99 €
+2. Kleinteilepauschale
+   - Menge: 1 PAU
+   - Preis: 7,90 €
+   - Gesamt: 7,90 €
+3. Zeitaufwand Servicetechniker SHK
+   - Name: Reimann, Ronny
+   - Menge: 2 Std
+   - Preis: 60,00 €
+   - Gesamt: 120,00 €
+4. Fahrzeugnebenkostenpauschale
+   - Bereich: für den Postleitzahlenbereich 63322
+   - Menge: 1 PAU
+   - Preis: 40,00 €
+   - Gesamt: 40,00 €
+
+**Zusammenfassung:**
+- Summe Netto: 169,89 €
+- Mehrwertsteuer 19 %: 32,28 €
+
+**Zahlungsinformationen:**
+- Handwerkerrechnungen sind ohne Abzug sofort zahlbar
+- Zahlbar ohne Abzug bis spätestens 15.03.2022
+
+**Hinweis:**
+- § 35a EStG: Diese Rechnung enthält Lohnkosten in Höhe von 120,00 € plus einer hierauf entfallenden Mehrwertsteuer (19 %) von 22,80 €, ergibt zusammen einen Gesamtanteil von 142,80 €.
+
+**Seitenzahlangabe:**
+- Seite 1 von 2
+
+**Bankverbindung:**
+- Bankverbindung: Frankfurter Sparkasse
+- IBAN: DE75 5005 0201 0000 6484 00
+- SWIFT-/BIC-Code: HELADEF1822
+
+**Amtsgericht:**
+- Amtsgericht Frankfurt/Main
+- HRB 18 963
+- Geschäftsführer: Andree Gruber
+
+**Website:**
+- www.sanitaergruber.de

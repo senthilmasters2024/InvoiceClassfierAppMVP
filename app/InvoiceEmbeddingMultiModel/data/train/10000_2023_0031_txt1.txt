@@ -1,0 +1,93 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+### Allgemeine Informationen:
+- **Kundenbeleg**
+- **HORNBACH Baumarkt AG**
+  - Filiale Ffm-Niederesch
+  - Vielen Dank!
+- **Datum:** 06.04.2023
+- **Uhrzeit:** 10:40:41 Uhr
+- **Belegs-Nr.:** 6581
+- **Trace-Nr.:** 087530
+- **Kartenzahlung**
+  - SEPA Lastschrift
+  - Online
+
+### Adresse:
+- **HORNBACH Baumarkt AG**
+  - Filiale 613
+  - Züricher Straße 11
+  - 60437 Frankfurt am Main
+  - Tel: 069 133848-0
+  - WEEE-Reg.-Nr. DE 39697378
+  - Steuernummer: 24/652/3000/5
+
+### Transaktionsdetails:
+- **Transaktion erfolgreich**
+- **Bitte Beleg aufbewahren**
+- **Die Belastung erfolgt zum**
+  - 6täglichen
+  - Bankarbeitstag.
+
+### Artikel:
+1. **ART/EAN 4001796508363**
+   - 1 Pack x
+   - JD plus Uni-Schr. I-
+   - 17,20 EUR
+2. **ART/EAN 4001796463440**
+   - 1 Pack x
+   - JD plus Uni-Schr. I-
+   - 12,95 EUR
+3. **ART/EAN 4001796459733**
+   - 1 Pack x
+   - JD plus Uni-Schr. I-
+   - 31,60 EUR
+4. **ART/EAN 4306517300333**
+   - 3 Stück x
+   - FS Select Pinienrind
+   - 6,99 EUR
+5. **ART/EAN 9003719072826**
+   - 1 Stück x
+   - RUNDSTAB FICHTE/KIEF
+   - 2,95 EUR
+6. **ART/EAN 9003719071690**
+   - 1 Stück x
+   - RUNDSTAB BUCHE
+   - 2,95 EUR
+7. **ART/EAN 4306517053413**
+   - 1 Stück x
+   - FuraSelf Geölies h
+   - 33,99 EUR
+
+### Summe:
+- **SUMME (9)** EUR 122,61
+
+### Zahlungsdetails:
+- **GEGEBEN ec-Karte** EUR 122,61
+
+### Steuerdetails:
+- **19 %**
+  - BRUTTO: 101,64 EUR
+  - MWST: 16,23 EUR
+  - NETTO: 85,41 EUR
+- **7 %**
+  - BRUTTO: 20,97 EUR
+  - MWST: 1,37 EUR
+  - NETTO: 19,60 EUR
+
+### Barcode:
+- **55506132304060269096**
+
+### Transaktionsnummer:
+- **TSE Transaktionsnummer:** 2021837
+- **Seriennr. Kasse:** HNBA-000-0613-026
+- **Prüfwert:** Y6sX8I5D8hn6mR8n226hRyzoti4caiZZ5PakNpKumAnPQ91AGmxbd6AZCm5IaddKL14WNN77KobEHPxwp213/FhvVbtM6sbOpXw4HthnKOI7uCfIbt3Vixk9UHVF
+- **Signaturzähler:** 4174146
+- **Datum = Liefer- und Rechnungsdatum:** 06.04.2023 10:40 0026 262626 0090^
+
+### Hinweise:
+- **E-Bon statt Zettelwirtschaft! Bon im Kundenkonto speichern & weitersparen.**
+- **Hinweise zum Umgang mit Ihren Daten und zu Ihren Rechten finden Sie unter www.hornbach.de - Datenschutz und Recht**
+
+### Seitenzahl:
+- **Seite 1 von 1**

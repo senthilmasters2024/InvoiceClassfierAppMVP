@@ -1,0 +1,57 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Seitenzahlangabe:**
+- Seite 2
+
+**Empfänger:**
+- Herr und Frau Max und Maria Mustermann
+
+**Text:**
+- nur nachrichtlich:
+  - Als bestandsgeschützte Alt-Anteile im Sinne des § 56 Abs. 6 InvStG behandelte Alt-Anteile wurden veräußert, bei denen Indizien vorliegen, dass es sich um Anteile an Investmentfonds im Sinne des § 21 Abs. 2a InvStG 2004 handeln könnte (Anschaffungsdatum zwischen dem 10. November 2007 und dem 31. Dezember 2008, Anschaffungskosten betragen mindestens 100.000 Euro):
+    - Bei Anteilen an Investmentfonds im Sinne des § 21 Abs. 2a InvStG 2004 sind auch die vor 2018 eingetretenen Wertveränderungen steuerpflichtig und der persönliche Freibetrag von 100.000 Euro ist nicht anwendbar (§ 56 Abs. 6 Satz 6 InvStG). Verluste aus der Veräußerung von bestandsgeschützten Alt-Anteilen sind im "davon-Ausweis" der Gewinne aus der Veräußerung bestandsgeschützter Alt-Anteile im Sinne des § 56 Abs. 6 Satz 1 Nr. 2 InvStG nicht enthalten. Zur Prüfung des § 56 Abs. 6 Satz 4 InvStG i. V. m. § 21 Abs. 2a InvStG 2004 sind diese Verluste dennoch in der nachfolgenden Tabelle ausgewiesen.
+    - Bei folgenden Anteilen ist im Rahmen der Veranlagung zu klären, ob es sich um Anteile an Investmentfonds im Sinne des § 21 Abs. 2a InvStG 2004 handelt:
+
+- Bei Verlusten wurde ein negatives Vorzeichen (Minuszeichen) verwendet.
+- nur nachrichtlich:
+  - Alt-Anteile im Sinne des § 56 Abs. 2 Satz 1 InvStG, die keine bestandsgeschützten Alt-Anteile im Sinne des § 56 Abs. 6 InvStG sind, wurden veräußert und für die Ermittlung des Gewinns nach § 56 Abs. 3 InvStG ist nach § 56 Abs. 3 Satz 4 InvStG folgende Ersatzbemessungsgrundlage anwendbar:
+
+- Eine Ersatzbemessungsgrundlage ist anwendbar, wenn der zum Steuerabzug verpflichteten Stelle relevante Informationen, insbesondere zu der Höhe der Anschaffungskosten, fehlen. Bei Ansatz einer Ersatzbemessungsgrundlage sind Sie verpflichtet, den tatsächlichen Veräußerungsgewinn gegenüber dem Finanzamt durch geeignete Unterlagen (z. B. Beleg über die Anschaffung der Investmentanteile) nachzuweisen. Wenn die Ersatzbemessungsgrundlage aufgrund fehlender Informationen über den Rücknahme-, Markt- oder Börsenpreis zum 31. Dezember 2017 nicht ermittelt werden konnte, ist in der Spalte "Ersatzbemessungsgrundlage" die Angabe "nicht ermittelt" auszuweisen.
+
+- Gegenüber dem Steuerpflichtigen wurden nach § 44 Abs. 1 EStG die auf Ausschüttungen eines Investmentfonds abgeführte Kapitalertragsteuer und die darauf entfallende Solidaritätszuschlag erstattet oder es wurde vom Steuerabzug Abstand genommen. Die Erstattung oder die Abstandnahme wurden für folgende Investmentanteile vorgenommen:
+
+**Tabellen:**
+
+1. **Tabelle:**
+   - Spaltenüberschriften:
+     1. Bezeichnung
+     2. ISIN
+     3. Anzahl der Anteile
+     4. Gewinn/Verlust im Sinne des § 56 Abs. 6 Satz 1 Nr. 2 InvStG (nach Teilfreistellung)
+     5. Gewinn/Verlust aus der fiktiven Veräußerung nach § 56 Abs. 3 Satz 1 InvStG
+
+2. **Tabelle:**
+   - Spaltenüberschriften:
+     1. Bezeichnung
+     2. ISIN
+     3. Anzahl der Anteile
+     4. Ersatzbemessungsgrundlage
+
+3. **Tabelle:**
+   - Spaltenüberschriften:
+     1. Bezeichnung
+     2. ISIN
+     3. Anzahl der Anteile
+     4. Höhe der steuerfreien Kapitalrückzahlungen im Sinne des § 17 Abs. 1 InvStG pro Anteil
+
+**Vermerke des bescheinigenden Institutes:**
+- Gegebenenfalls zu zahlende Steuern wurden an das Finanzamt Frankfurt am Main V - Höchst, 60305 Frankfurt am Main unter der Steuernummer 264722010584 abgeführt.
+
+**Kontaktdaten:**
+- DekaBank
+  - Depotservice: DekaBank Depot
+  - Telefon: (0 69) 71 47 - 6 52
+  - Telefax: (0 69) 25 46 - 24 83
+  - Website: www.deka.de
+  - Handelsregister: Amtsgericht Frankfurt am Main, HRA 16068
+  - USt-Id-Nr.: DE 114103563

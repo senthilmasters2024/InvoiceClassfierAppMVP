@@ -1,0 +1,74 @@
+Hier sind die extrahierten Daten aus dem Dokument:
+
+---
+
+**Absender:**
+Kapilendo AG
+Joachimsthaler Straße 30
+10719 Berlin
+
+**Empfänger:**
+Herr Max Mustermann
+Musterstraße 1
+12345 Musterstadt
+
+**Kontaktdaten von Kapilendo AG:**
+- Telefon: +49 (0) 30 364 285 70
+- Fax: +49 (0) 30 364 285 798
+- E-Mail: info@kapilendo.de
+- Web: www.kapilendo.de
+
+**Datum:**
+Berlin, den 01.03.2021
+
+**Betreff:**
+Ihre Zinseinkünfte 2020
+
+**Text:**
+Sehr geehrter Herr Max Mustermann
+
+im Kalenderjahr 2020 haben Sie durch Geldanlagen auf unserer Plattform steuerpflichtige Zinserträge erzielt: 228,96 €
+
+**Tabelle 1:**
+| Betrag | Beschreibung |
+|--------|--------------|
+| 86,63 € | Keine Steuer abgeführt |
+|        | Tragen Sie den o.g. Betrag in Zeile 18 „Inländische Kapitalerträge“ der Anlage KAP ein. |
+|        | Diese Zinserträge für diese Anlagen wurden von uns unversteuert und in voller Höhe an Sie ausgezahlt. |
+
+**Tabelle 2:**
+| Betrag | Beschreibung |
+|--------|--------------|
+| 142,33 € | Steuer abgeführt |
+|        | Tragen Sie den o.g. Betrag in Zeile 7 „Kapitalerträge“ der Anlage KAP ein. |
+| 35,60 € | Kapitalertragsteuer (in Zeile 37) |
+| 1,94 €  | Solidaritätszuschlag (in Zeile 38) |
+| 0,00 €  | Kirchensteuer (in Zeile 39) |
+
+**Hinweise zur Besteuerung:**
+Nach dem Einkommenssteuergesetz (§20 Absatz 9 EStG) sind bei der Ermittlung der Einkünfte aus Kapitalvermögen der Sparer-Pauschbetrag in Höhe von 801 € (bei Einzelveranlagung) bzw. 1.602 € (bei zusammenveranlagten Personen) abzuziehen. Sofern Ihre Einkünfte aus Kapitalvermögen über diesem Betrag liegen, sind die vorstehend aufgeführten Zinserträge im Rahmen Ihrer Einkommensteuererklärung 2020 zu erklären. Bitte leiten Sie dieses Schreiben ggf. an Ihren steuerlichen Berater weiter.
+
+**Hinweise zur Berechnung:**
+Der zu versteuernde Zinsertrag wird anteilig entsprechend Ihrer Investitionssumme an der Gesamtkreditsumme der jeweiligen Projekte errechnet. Eine detaillierte Aufstellung Ihrer Zinserträge in Tabellenform finden Sie beiliegend.
+
+**Mit freundlichen Grüßen**
+Ihr Kapilendo-Team
+
+**Vorstand:**
+- Christopher Grätz (Vorsitz)
+- Jens Siebert
+- Andreas Leckelt (Vorsitz)
+
+**Registergericht:**
+- Berlin-Charlottenburg
+- HRB 165539 B
+- Steuer-Nr. 27/050/32357
+- USt-Id-Nr. DE289637885
+
+**Bankverbindung:**
+- Berliner Volksbank
+- IBAN: DE21 1009 0000 2551 3020 00
+- BIC: BEVODEBBXXX
+
+**Seitenzahlangabe:**
+Nicht vorhanden

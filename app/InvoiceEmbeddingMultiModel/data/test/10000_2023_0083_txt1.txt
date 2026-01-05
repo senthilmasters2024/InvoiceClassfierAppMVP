@@ -1,0 +1,34 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Seitenzahlangabe:**
+- SEITE 3
+
+**Extrahierte Daten:**
+
+1. **Kapitalerträge mit inländischem Steuerabzug:**
+   - KAP Zeile 7: Kapitalerträge - 0 €
+   - KAP Zeile 16: Inanspruch genommener Sparerpauschbetrag - 0 €
+   - KAP Zeile 37: Kapitalertragssteuer - 0 €
+   - KAP Zeile 38: Solidaritätszuschlag - 0 €
+   - KAP Zeile 39: Kirchensteuer - 0 €
+
+2. **Kapitalerträge ohne inländischen Steuerabzug:**
+   - KAP Zeile 18: Inländische Kapitalerträge - 2.390,72 €
+   - KAP Zeile 19: Ausländische Kapitalerträge - 0 €
+
+3. **Informativ:**
+   - Zurückgezahlte Investmentbeträge (im Kalenderjahr 2020) - 31.000,00 €
+   - Sonstige Einkünfte - 0 €
+   - Gesamtauszahlung (im Kalenderjahr 2020) - 33.390,72 €
+
+**Fußnoten:**
+1. Neben Zinserträgen beinhaltet dieser Posten auch Kapitalerträge aus Bonusaktionen (z.B. Cashbacks, Coupons) welche im Jahr 2020 ausgezahlt wurden.
+2. Bitte beachten Sie, dass sowohl in den Investmentbeträgen als auch in den inländischen Kapitalerträgen die von uns oder dritter Seite gewährten Boni (Coupon) enthalten sein können.
+3. Startguthaben, Freunde-Werben
+
+**Unternehmensinformationen:**
+- Exporo Investment GmbH
+- Am Sandtorkai 70, Exporo Investment GmbH, D-20457 Hamburg
+- HRB 146341, Amtsgericht Hamburg
+- USt-IdNr. DE315009389
+- Geschäftsführung: Simon Brunke, Daniel Knothe, Florian Bogenschütz

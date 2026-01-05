@@ -1,0 +1,66 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+### Absender
+- Orthopädie Manufaktur Schad Lorenz Gbr
+- Kemptener Str. 61 • 87629 Füssen
+- Tel.: 08362 705 715
+- Fax: 08362 705 97 16
+- info@orthopaedie-manufaktur.de
+- IK-Nummer: 330974097
+
+### Empfänger
+- Herr Max Mustermann
+- Musterstraße 1
+- 12345 Musterstadt
+
+### Rechnung
+- Rechnungsnummer: 297988
+- Liefertermin: 05.10.2022
+- Sachbearbeiter: J. Uherek
+- Seite: 1 von 1
+- Datum: 05.10.2022
+
+### Rechnungseinzelpositionen
+1. **Menge**: 2 Stück
+   - **Art-Nummer**: 0000002038
+   - **Bezeichnung**: Kompressionsstrumpf CCL 2
+     - **AD Serie, Länge**:
+     - **Qualität**:
+     - **Farbe: /Gr.: /FSp.**:
+     - **HMV-Nr.**: 17.06.01.1
+     - **Abgabeart**: 00-Neulieferung
+   - **E-Preis/€**: 45,00
+   - **Rab.**: -
+   - **EA %**: -
+   - **EA/€**: -
+   - **Betrag/€**: 90,00
+   - **M**: 3
+
+### Zusammenfassung
+- **Nettbetrag/€**: 75,63
+- **Versandart**:
+  - **MwSt %**: (1/3) 19,0
+  - **MwSt/€**: 14,37
+  - **Endbetrag €**: 90,00
+  - **MwSt %**: (2/4) 7,0
+  - **MwSt/€**: 0,00
+  - **MwSt**: 1=19,0% excl.; 2= 7,0% excl.; 3=19,0% incl.; 4= 7,0% incl.
+
+### Zahlungsinformation
+- **Zahlbar, ohne Abzug bis zum**: 19.10.2022
+
+### Bankverbindung
+- **Bank**: VR Bank Augsburg-Ostallgäu eG
+- **IBAN**: DE91720900000001175238
+- **BIC**: GENODEF1AUB
+- **Steuernummer**: 12517153803
+- **BLZ**: 73460046
+- **KTO**: 1175238
+
+### Weitere Informationen
+- **LEONARDO AWARD 2016**
+- **leonardoaward.com**
+- **HURRA! Wir haben ihn gewonnen.**
+
+### Seitenzahlangabe
+- Seite 1 von 1

@@ -1,0 +1,72 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+### Absender
+- Name: Lutz Isdebski
+- Beruf: Schornsteinfegergemeister Schornsteinfegerfachbetrieb
+- Adresse: Arnoldstraße 7, 63075 Offenbach am Main
+- Telefon: 069 / 21002021
+- Mobil: 0176 20465243
+- Steuernummer: 035 830 63531
+- Bankverbindung:
+  - Commerzbank
+  - BLZ: 50540028
+  - Kto.Nr.: 281809400
+  - IBAN: DE19 5054 (BIC): 0281 8094 00
+  - SWIFT: DE19 5054 (BIC): COBADEFF
+
+### Empfänger
+- Name: Max Mustermann
+- Adresse: Musterstraße 1, 12345 Musterstadt
+
+### Rechnung
+- Rechnungsnummer: 646.000 - 1269
+- Rechnungsdatum: 08.05.2023
+- Jahresabrechnung 2023
+- Betrifft: Kurhessenstraße 55, 63075 Offenbach
+- Leistungsdatum: K-05.05.2023, Ü-05.05.2023
+
+### Rechnungseinzelpositionen
+1. Grundwert für jede Begehung und je Nutzungseinheit (anteilige Berechnung)
+   - Anzahl: 1
+   - Größe: 1,0
+   - AW: 27,100
+   - Betrag: 36,32
+2. Schornstein-Überprüfung/Reinigung (feste Brennstoffe)
+   - Anzahl: 1
+   - Größe: 10,0
+   - AW: 6,100
+   - Betrag: 8,17
+3. Abgasleitung-Überprüfung/Reinigung (Brennstoff Gas)
+   - Anzahl: 1
+   - Größe: 10,0
+   - AW: 4,100
+   - Betrag: 5,49
+4. Abgaswegeüberprüfung/raumluftabhängige - erste Prüfstelle in der Nutzungseinheit
+   - Anzahl: 1
+   - Größe: 1,0
+   - AW: 19,280
+   - Betrag: 25,84
+5. Offener Kamin - Überprüfung/Kehrung des Rauchfangs
+   - Anzahl: 1
+   - Größe: 1,0
+   - AW: 2,240
+   - Betrag: 3,00
+6. Effizienz Check
+   - Anzahl: 1
+   - Größe: 1,0
+   - AW: 37,810
+   - Betrag: 37,81
+
+### Zusammenfassung
+- Zwischensumme EUR: 116,63
+- Mehrwertsteuer 19 %: 22,16
+- Rechnungsendbetrag EUR: 138,79
+
+### Zahlungsbedingungen
+- Zahlbar nach Erhalt der Rechnung ohne Abzug
+
+### Hinweis
+- In den Kosten sind keine Materialkosten enthalten. Sie haben als Privatkunde Leistungen für ein Grundstück bezogen. Gemäß § 14 Abs.4 Satz 1 Nr.9 UstG sind wir verpflichtet, Sie darauf hinzuweisen, dass Sie diese Rechnung 2 Jahre lang aufbewahren müssen.
+
+### Seitenzahlangabe
+- Nicht vorhanden

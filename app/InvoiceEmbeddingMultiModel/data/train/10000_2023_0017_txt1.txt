@@ -1,0 +1,53 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Dokumentinformationen:**
+- Ort und Datum: Zürich, 05.04.2024
+- Kundennummer: 0157965
+- Name: Frau Maria Mustermann
+
+**Seitenzahlangabe:**
+- Seite 1/11
+
+**Tabellen:**
+
+1. **Zusammenfassung der Einkünfte aus Kapitalvermögen in EUR - KAP 2023**
+
+   **Spaltenüberschriften:**
+   1. Zeile wie in der KAP vorgegeben
+   2. Kapitalerträge, die dem inländischen Steuerabzug unterliegen haben
+   3. Einnahmen
+
+   **Inhalt:**
+   - Zeile 7: Kapitalerträge, 0,00 EUR
+
+2. **Kapitalerträge, die nicht dem inländischen Steuerabzug unterliegen haben - ohne Investmenterträge lt. Anlage KAP-INV**
+
+   **Spaltenüberschriften:**
+   1. Zeile wie in der KAP vorgegeben
+   2. Kapitalerträge, die nicht dem inländischen Steuerabzug unterliegen haben
+   3. Einnahmen
+
+   **Inhalt:**
+   - Zeile 18: Inländische Kapitalerträge (ohne Beträge laut Zeilen 24 bis 26), 0,00 EUR
+   - Zeile 19: Ausländische Kapitalerträge (ohne Beträge laut Zeilen 24, 25 und 50), 10.292,38 EUR
+   - Zeile 20: In den Zeilen 18 und 19 enthaltene Gewinne aus Aktienveräußerungen i. S. d. § 20 Abs. 2 Satz 1 Nr. 1 EStG, 0,00 EUR
+   - Zeile 21: In den Zeilen 18 und 19 enthaltene Einkünfte aus Stillhalterprämien und Gewinne aus Termingeschäften, 0,00 EUR
+   - Zeile 22: In den Zeilen 18 und 19 enthaltene Verluste ohne Verluste aus der Veräußerung von Aktien, 2.582,75 EUR
+   - Zeile 23: In den Zeilen 18 und 19 enthaltene Verluste aus der Veräußerung von Aktien i. S. d. § 20 Abs. 2 Satz 1 Nr. 1 EStG, 0,00 EUR
+   - Zeile 24: Verluste aus Termingeschäften, 0,00 EUR
+   - Zeile 25: Verluste aus der ganzen oder teilweisen Uneinbringlichkeit einer Kapitalforderung, Ausbuchung, Übertragung wertlos gewordener Wirtschaftsgüter i. S. d. § 20 Abs. 1 EStG oder aus einem sonstigen Ausfall von Wirtschaftsgütern i. S. d. § 20 Abs. 1 EStG, 0,00 EUR
+
+3. **Steuerabzugsbeträge zu Erträgen in den Zeilen 7 bis 25 und zu Investmenterträgen lt. Anlage KAP-INV**
+
+   **Spaltenüberschriften:**
+   1. Zeile wie in der KAP vorgegeben
+   2. Steuerabzugsbeträge zu Erträgen in den Zeilen 7 bis 25 und zu Investmenterträgen lt. Anlage KAP-INV
+   3. Einnahmen
+
+   **Inhalt:**
+   - Zeile 37: Kapitalertragsteuer, 0,00 EUR
+   - Zeile 38: Solidaritätszuschlag, 0,00 EUR
+   - Zeile 39: Kirchensteuer zur Kapitalertragsteuer, 0,00 EUR
+   - Zeile 40: Angerechnete ausländische Steuern, 0,00 EUR
+   - Zeile 41: Anrechenbare noch nicht angerechnete ausländische Steuern, 1.931,27 EUR
+   - Zeile 42: Fiktive ausländische Quellensteuer (nicht in den Zeilen 40 und / oder 41 enthalten), 0,00 EUR

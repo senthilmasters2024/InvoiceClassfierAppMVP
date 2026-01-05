@@ -1,0 +1,51 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Kopfzeileninformationen:**
+- Bank: Banque Internationale à Luxembourg
+- Adresse: 68, route d'Esch - L-2953 Luxembourg. Tel: (+352) 4590-1
+- RCS Luxemburg B 31024 - BIC Code BILULLUX - TVA: LU 11929210 - LEI Code: 984500967918528550
+- Depot-Nr.: (nicht angegeben)
+- Berichtszeitraum: 01.01.2020 - 31.12.2020
+- Seite: 2/22
+
+**Titel:** Zusammenfassung der Einkünfte aus Kapitalvermögen in EUR - KAP 2020
+
+**Tabellen:**
+
+1. **Kapitalerträge, die dem inländischen Steuerabzug unterliegen haben:**
+   - Zeile 7: Kapitalerträge
+     - Einnahmen: 0,00 EUR
+
+2. **Kapitalerträge, die nicht dem inländischen Steuerabzug unterliegen haben (ohne Investmenterträge II. Anlage KAP-INV):**
+   - Zeile 18: Inländische Kapitalerträge (ohne Betrag lt. Zeile 26)
+     - Einnahmen: 0,00 EUR
+   - Zeile 19: Ausländische Kapitalerträge (ohne Betrag lt. Zeile 47)
+     - Einnahmen: 1,99 EUR
+   - Zeile 20: In den Zeilen 18 und 19 enthaltene Gewinne aus Aktienveräußerungen
+     - Einnahmen: 0,00 EUR
+   - Zeile 22: In den Zeilen 18 und 19 enthaltene Verluste ohne Verluste aus der Veräußerung von Aktien
+     - Einnahmen: 0,00 EUR
+   - Zeile 23: In den Zeilen 18 und 19 enthaltene Verluste aus der Veräußerung von Aktien I. S. d. § 20 Abs. 2 Satz 1 Nr. 1 EStG
+     - Einnahmen: 0,00 EUR
+   - Zeile 25: Verluste aus der ganzen oder teilweisen Uneinbringlichkeit einer Kapitalforderung, Ausbuchung, Übertragung wertlos gewordener Wirtschaftsgüter I. S. d. § 20 Abs. 1 EStG oder aus einem sonstigen Ausfall von Wirtschaftsgütern I. S. d. § 20 Abs. 1 EStG
+     - Einnahmen: 0,00 EUR
+
+3. **Steuerabzugsbeträge zu Erträgen in den Zeilen 7 bis 25 und zu Investmenterträgen II. Anlage KAP-INV:**
+   - Zeile 37: Kapitalertragsteuer
+     - Einnahmen: 0,00 EUR
+   - Zeile 38: Solidaritätszuschlag
+     - Einnahmen: 0,00 EUR
+   - Zeile 39: Kirchensteuer zur Kapitalertragsteuer
+     - Einnahmen: 0,00 EUR
+   - Zeile 40: Angerechnete ausländische Steuern
+     - Einnahmen: 0,00 EUR
+   - Zeile 41: Anrechenbare noch nicht angerechnete ausländische Steuern
+     - Einnahmen: 0,00 EUR
+   - Zeile 42: Fiktive ausländische Quellensteuer (nicht in den Zeilen 40 und/oder 41 enthalten)
+     - Einnahmen: 0,00 EUR
+
+**Fußzeileninformationen:**
+- FSC Logo mit der Nummer FSC-C021955
+
+**Seitenzahlangabe:**
+- Seite 2/22

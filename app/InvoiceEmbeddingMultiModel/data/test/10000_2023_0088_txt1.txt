@@ -1,0 +1,32 @@
+Hier sind die extrahierten Daten aus dem Dokument:
+
+1. **Empfänger der Steuerbescheinigung:**
+   - Name: Herr und Frau Max und Maria Mustermann
+   - Adresse: Mustergasse 99, 99999 Musterhausen
+
+2. **Bescheinigte Angaben für das Kalenderjahr 2020:**
+   - Höhe der Kapitalerträge nach Berücksichtigung der teilweisen Steuerfreistellung im Sinne des § 20 Abs. 1 Nr. 6 Satz 9 EStG, Zeile 7 Anlage KAP: 627,00 EUR
+   - Kapitalertragsteuer, Zeile 37 Anlage KAP: 156,75 EUR
+   - Solidaritätszuschlag, Zeile 38 Anlage KAP: 8,62 EUR
+   - Kirchensteuer zur Kapitalertragsteuer, Zeile 39 Anlage KAP: 0,00 EUR
+   - Leistungen aus dem Einlagekonto (§27 Abs. 1-7 KStG):
+     - nur nachrichtlich:
+       - Gewinn aus Aktienveräußerungen im Sinne des § 20 Abs. 2 Satz 1 Nr. 1 EStG vor Verrechnung mit sonstigen Verlusten im Sinne des § 20 Abs. 2 EStG: 0,00 EUR
+
+3. **Ausstellungsort und -datum:**
+   - Ort: Hamburg
+   - Datum: im März 2021
+
+4. **Aussteller:**
+   - Postbank - eine Niederlassung der Deutsche Bank AG
+
+5. **Hinweis:**
+   - Dieses Schreiben ist ohne Unterschrift gültig.
+
+6. **Interne Bearbeitungsnummer:**
+   - (Nicht angegeben)
+
+7. **Seitenzahlangabe:**
+   - (Nicht angegeben)
+
+Die Tabellen im Dokument enthalten nur Bezeichnung und Wert, daher wurden sie entsprechend formatiert.

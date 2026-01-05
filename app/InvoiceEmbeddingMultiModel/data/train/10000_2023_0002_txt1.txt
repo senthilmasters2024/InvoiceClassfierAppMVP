@@ -1,0 +1,22 @@
+Hier sind die extrahierten Daten aus dem Dokument-Bild:
+
+1. **Zu überweisender Gesamtbetrag:**
+   - 2.481,15 €
+
+2. **Zahlung:**
+   - Innerhalb von 10 Tagen rein netto ohne Abzug
+
+3. **Aufbewahrungsfrist für Rechnungen:**
+   - Privatpersonen: dieses Jahr und weitere 2 Jahre
+   - Unternehmen: dieses Jahr und weitere 10 Jahre
+
+4. **Tabelle mit Rechnungspositionen:**
+   - Die Tabelle enthält die folgenden Spaltenüberschriften:
+     1. Pos.
+     2. Menge
+     3. Bezeichnung
+     4. EP
+     5. GP
+
+5. **Seitenzahlangabe:**
+   - 2

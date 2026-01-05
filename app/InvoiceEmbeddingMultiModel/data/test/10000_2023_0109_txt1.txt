@@ -1,0 +1,43 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+1. **Kopfzeile:**
+   - Gemeinschaftspraxis
+   - Dr. Roza Ranjbar Motlagh
+     - Fachärztin für Innere Medizin
+   - Dirk Jahr
+     - praktischer Arzt
+     - Hausärztliche Versorgung
+
+2. **Rechnungsdetails:**
+   - Ort und Datum: Mainaschaff, den 08.02.21
+   - Rechnungsnummer: 15,16
+   - Rechnungsdatum: 08.02.21
+   - Kundennummer: 01830790
+
+3. **Rechnungseinzelpositionen:**
+   - Zopiclon AL 7.5 Aliud Pharma 20ST FTA N2 0-0-1-0
+
+4. **Apothekeninformationen:**
+   - Stern-Apotheke
+     - Inh. Kerstin Mann / Dillinger
+     - 63814 Mainaschaff
+     - Tel.: 06021 73340
+
+5. **Zahlungsinformationen:**
+   - Betrag: 15,16
+   - Gesamtbetrag: +8807945+
+   - Steuerinformationen: 100221/473721/C7
+
+6. **Kontaktinformationen der Praxis:**
+   - Dr. Roza Ranjbar Motlagh
+     - Fachärztin für Innere Medizin
+   - Dirk Jahr
+     - praktischer Arzt
+   - Adresse: Im Weichental 17, 63814 Mainaschaff
+   - Telefon: 06021 75388
+   - BSNR: 678020400
+
+7. **Fußzeile:**
+   - 5901044-1 · W. Kohlhammer GmbH
+
+Das Dokument enthält keine Seitenzahlangabe.

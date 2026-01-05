@@ -1,0 +1,65 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Dokumenttyp:** Steuerbescheinigung
+**Bescheinigung für:** Maria Mustermann, 54321 Musterdorf, Musterallee 1
+**Kalenderjahr:** 2023
+**Seitenzahlangabe:** Seite 1
+
+**Tabelle:**
+
+1. **Höhe der Kapitalerträge**
+   - Betrag in EUR: 407,23
+   - Anlage KAP zur Einkommensteuererklärung: Zeile 7
+
+2. **davon: Gewinne aus der Veräußerung bestandsschutzter Alt-Anteile im Sinne des § 56 Abs. 6 Satz 1 Nr. 2 InvStG (nach Teilfreistellung)**
+   - Betrag in EUR: 0,00
+   - Anlage KAP zur Einkommensteuererklärung: Zeile 10
+
+3. **Ersatzbemessungsgrundlage im Sinne des § 43a Abs. 2 Satz 7, 10, 13 und 14 EStG nach Teilfreistellung und im Sinne des § 56 Abs. 3 Satz 3 InvStG Enthalten in den bescheinigten Kapitalerträgen**
+   - Betrag in EUR: 0,00
+   - Anlage KAP zur Einkommensteuererklärung: Zeile 11
+
+4. **Höhe des nicht ausgeglichenen Verlustes ohne Verlust aus der Veräußerung von Aktien**
+   - Betrag in EUR: 0,00
+   - Anlage KAP zur Einkommensteuererklärung: Zeile 12
+
+5. **Höhe des nicht ausgeglichenen Verlustes aus der Veräußerung von Aktien im Sinne des § 20 Abs. 2 Satz 1 Nr. 1 EStG**
+   - Betrag in EUR: 0,00
+   - Anlage KAP zur Einkommensteuererklärung: Zeile 13
+
+6. **Höhe des in Anspruch genommenen Sparer-Pauschbetrages**
+   - Betrag in EUR: 181,00
+   - Anlage KAP zur Einkommensteuererklärung: Zeile 16 oder 17
+
+7. **Kapitalertragsteuer**
+   - Betrag in EUR: 56,56
+   - Anlage KAP zur Einkommensteuererklärung: Zeile 37
+
+8. **Solidaritätszuschlag**
+   - Betrag in EUR: 3,11
+   - Anlage KAP zur Einkommensteuererklärung: Zeile 38
+
+9. **Kirchensteuer zur Kapitalertragsteuer**
+   - Betrag in EUR: 0,00
+   - Anlage KAP zur Einkommensteuererklärung: Zeile 39
+
+10. **Summe der angerechneten ausländischen Steuer**
+    - Betrag in EUR: 0,00
+    - Anlage KAP zur Einkommensteuererklärung: Zeile 40
+
+11. **Summe der anrechenbaren noch nicht angerechneten ausländischen Steuer**
+    - Betrag in EUR: 0,00
+    - Anlage KAP zur Einkommensteuererklärung: Zeile 41
+
+12. **nur nachrichtlich: Bei Veräußerung/Rückgabe von vor dem 1. Januar 2018 erworbenen Anteilen an ausländischen Investmentfonds (Alt-Anteile im Sinne des § 56 Abs. 2 Satz 1 InvStG): Summe der als zugeflossen geltenden, noch nicht dem Steuerabzug unterworfenen Erträge aus Anteilen an ausländischen Investmentfonds im Sinne des § 7 Abs. 1 Satz 1 Nr. 3 InvStG 2004 in Verbindung mit § 56 Abs. 3 Satz 6 InvStG (Diese Summe ist in der bescheinigten Höhe der Kapitalerträge enthalten und in der Anlage KAP von der Höhe der Kapitalerträge abzuziehen.)**
+    - Betrag in EUR: 0,00
+
+**Kontaktdaten:**
+- DekaBank
+- Deutsche Girozentrale
+- Depotservice DekaBank Depot
+- Telefon: (0 69) 71 47 - 6 52
+- Telefax: (0 69) 25 46 - 24 83
+- Handelsregister: Amtsgericht Frankfurt am Main, HRA 16068
+- USt-Id-Nr.: DE 114103563
+- Website: www.deka.de

@@ -1,0 +1,59 @@
+Hier sind die extrahierten Daten aus dem Dokument:
+
+**Absender:**
+- Otto Building Technologies GmbH, Edertalstraße 22, 57319 Bad Berleburg
+
+**Empfänger:**
+- Herrn und Frau Max und Maria Mustermann, Mustergasse 99, 99999 Musterhausen
+
+**Rechnung:**
+- Nummer: 2446092
+- Datum: 05.09.2024
+- Valuta: 05.09.2024
+- Eingang: 11. SEP. 2024
+- Sachbearbeiter: Sandra Lang
+- Telefon: 06150 13112
+- Email: sandra.lang@engie.com
+
+**Durchgeführte Arbeiten:**
+- RLT ausgefallen
+- Unser Auftrag: 24-16393
+- Erledigt am: 26.08.2024 durch Herrn Nisevic S.
+
+**Tabelle: Rechnungseinzelpositionen**
+1. Service- Kältetechniker
+   - Menge: 3,00 Std.
+   - Einzelpreis: 81,80 EUR
+   - Gesamtpreis: 245,40 EUR
+2. Auszubildender Service
+   - Menge: 3,00 Std.
+   - Einzelpreis: 39,40 EUR
+   - Gesamtpreis: 118,20 EUR
+3. Fahrkilometer
+   - Menge: 90,00 km
+   - Einzelpreis: 1,15 EUR
+   - Gesamtpreis: 103,50 EUR
+
+**Summe:**
+- Summe: 467,10 EUR
+- 19 % MwSt: 88,75 EUR
+- Gesamt: 555,85 EUR
+
+**Zahlungsinformation:**
+- Unsere aktuelle Freistellungsbescheinigung entnehmen Sie bitte unserer Homepage www.ottoindustries.com unter dem Punkt Mediathek/Downloads.
+- Zahlbar innerhalb von 14 Tagen nach Rechnungsdatum rein netto.
+
+**Service/Notdienst:**
+- Telefon: 02755 89-280
+
+**Bankinformation:**
+- Commerzbank Siegen IBAN: DE96 4604 0033 0813 5733 00 - BIC: COBADEFFXXX
+- Eigentumsvorbehalt gemäß § 455 BGB - Erfüllungsort und Gerichtsstand: Bad Berleburg
+- Telefon: 02755 / 89-0 - Telefax: 02755 / 89-169 - E-Mail: service.otto@engie.com - USt-Id-Nr.: DE295657138
+
+**Sitz der Gesellschaft:**
+- Bad Berleburg - Amtsgericht Siegen - HRB 12056
+- Geschäftsführer: Jörg Althaus, Dirk Jung
+
+**Seitenzahlangabe:**
+- Nicht vorhanden

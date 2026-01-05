@@ -1,0 +1,23 @@
+# Core Dependencies
+numpy>=1.24.0
+torch>=2.0.0
+transformers>=4.30.0
+psycopg2-binary>=2.9.0
+pymilvus>=2.3.0
+
+# Optional: PDF Support (choose one or install all)
+PyPDF2>=3.0.0
+pdfplumber>=0.10.0
+pymupdf>=1.23.0
+
+# Optional: Additional Embedding Models
+sentence-transformers>=2.2.0
+openai>=1.0.0
+
+# Optional: Machine Learning
+scikit-learn>=1.3.0
+plotly>=5.17.0
+pandas>=2.0.0
+
+# Optional: UI
+streamlit>=1.28.0

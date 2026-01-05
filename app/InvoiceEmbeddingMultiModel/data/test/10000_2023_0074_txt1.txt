@@ -1,0 +1,51 @@
+Hier sind die extrahierten Daten aus dem Dokument:
+
+**Kopfzeile:**
+- BGL BNP PARIBAS
+- Ihre Informationen
+  - MME BINDERNAGEL U. 751173
+  - Herrn und Frau
+  - Max und Maria Mustermann
+  - Mustergasse 99
+  - 99999 Musterhausen
+- CRS-Reporting - Kopie für Kunden
+  - Datum: 27/04/2021
+
+**Tabellen:**
+
+1. **Salden:**
+   - Spaltenüberschriften:
+     1. Konto / Konten
+     2. Währung
+     3. Stand am
+     4. Betrag
+   - Daten:
+     - EUR, 31/12/2020, 15.162,12
+     - USD, 31/12/2020, 31.939,69
+     - EUR, 31/12/2020, 67.323,95
+
+2. **Einkünfte vom 01/01/2020 bis zum 31/12/2020:**
+   - Spaltenüberschriften:
+     1. Konto / Konten
+     2. Währung
+     3. Zinsen
+     4. Dividenden
+     5. Sonstige Einkünfte
+   - Daten:
+     - EUR, 0,00, 0,00, 0,00
+     - USD, 0,00, 0,00, 0,00
+     - EUR, 13,51, 0,00, 0,00
+
+3. **Bruttoerträge vom 01/01/2020 bis zum 31/12/2020:**
+   - Spaltenüberschriften:
+     1. Konto / Konten
+     2. Währung
+     3. Verkaufserlöse
+   - Daten:
+     - EUR, 0,00
+     - USD, 0,00
+     - EUR, 0,00
+
+**Fußzeile:**
+- BGL BNP PARIBAS - 50, avenue J.F. Kennedy - L-2951 Luxembourg - Tél.: (+352) 42 42-1 - Fax: (+352) 42 2001 - info@bgl.lu - www.bgl.lu
+- Seite 1 / 1

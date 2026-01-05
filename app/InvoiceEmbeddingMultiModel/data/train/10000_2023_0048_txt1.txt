@@ -1,0 +1,59 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Absender:**
+- MP-Kreativer Innenausbau
+- Industriestraße 19
+- 63165 Mühlheim a
+
+**Empfänger:**
+- Herr Max Mustermann
+- Musterstraße 1
+- 12345 Musterstadt
+
+**Kontakt:**
+- MP-Kreativer Innenausbau
+- Industriestraße 19
+- 63165 Mühlheim am Main
+
+**Rechnungsdetails:**
+- Datum: 31.01.2022
+- Rechnungs-Nr.: 20220005
+- Kunden-Nr.: (nicht angegeben)
+- Sachbearbeiter/-in: (nicht angegeben)
+
+**Rechnungstext:**
+- Sehr geehrte Damen und Herren,
+- für die erbrachten Leistungen im Zeitraum vom 03.01.2022 bis 06.01.2022 erlauben wir uns wie folgt in Rechnung zu stellen:
+- Bauvorhaben:
+  - Wohnung wie besprochen streichen
+
+**Tabelle der Rechnungseinzelpositionen:**
+1. Pos. 1
+   - Anzahl: 1
+   - Einheit: Stk.
+   - Artikelnr.: (nicht angegeben)
+   - Bezeichnung: Wohnung streichen pauschal inkl Material
+   - Einzelpreis: € 1.500,00
+   - Gesamtpreis: € 1.500,00
+
+**Zusammenfassung:**
+- Summe: € 1.500,00
+- Mehrwertsteuer 19% auf € 1.500,00 netto: € 285,00
+- Gesamtbetrag: € 1.785,00
+
+**Bankverbindung:**
+- IBAN: DE20 5054 0028 0432 2558 00
+- BIC: COBADEFFXXX
+- Steuernummer: 4485703321
+- IdNr: 78295006439
+
+**Kontaktdaten:**
+- Tel.: 0172/ 7785661
+- E-Mail: mp-innenausbau@t-online.de
+- Website: (nicht angegeben)
+
+**Hinweis:**
+- Sofern nicht anders angegeben, entspricht das Liefer-/Leistungsdatum dem Rechnungsdatum.
+
+**Seitenzahlangabe:**
+- (nicht angegeben)

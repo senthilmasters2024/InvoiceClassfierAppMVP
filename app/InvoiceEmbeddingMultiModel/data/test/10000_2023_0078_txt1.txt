@@ -1,0 +1,51 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Absender:**
+- ING-DIBA AG
+- Theodor-Heuss-Allee 2
+- 60486 Frankfurt/Main
+
+**Datum:**
+- Frankfurt/Main, 31.12.2020
+
+**Empfänger:**
+- Herr Max Mustermann
+- Musterstraße 1
+- 12345 Musterstadt
+
+**Seitenzahlangabe:**
+- Seite 1
+
+**Steuerbescheinigung:**
+- Bescheinigung für alle Privatkonten und / oder -depots
+- Für: Herr Max Mustermann, Musterstraße 1, 12345 Musterstadt
+
+**Angaben für das Kalenderjahr 2020:**
+1. Höhe der Kapitalerträge
+   - Zeile 7 Anlage KAP
+   - EUR 3.561,62
+   - (ohne Kapitalerträge aus Lebensversicherungen im Sinne des § 20 Abs. 1 Nr. 6 Satz 2 EStG)
+
+2. Davon: Gewinn aus Aktienveräußerungen im Sinne des § 20 Abs. 2 Satz 1 Nr. 1 EStG
+   - Zeile 8 Anlage KAP
+   - EUR 0,00
+
+3. Davon: Gewinne aus der Veräußerung bestandsgeschützter Alt-Anteile im Sinne des § 56 Abs. 6 Satz 1 Nr. 2 InvStG 2018 (nach Teilfreistellung)
+   - Zeile 10 Anlage KAP
+   - EUR 0,00
+
+**Hinweis:**
+- Die ausgewiesenen Gewinne sind nach § 56 Abs. 6 Satz 1 Nr. 2 InvStG 2018 steuerfrei, soweit die insgesamt ab dem 1. Januar 2018 eingetretenen und durch Veräußerung realisierten Wertveränderungen den persönlichen Freibetrag von 100.000 EUR nicht übersteigen. Die Steuerfreiheit kann nur im Rahmen der Einkommensteuerveranlagung geltend gemacht werden.
+
+**Fortsetzung:**
+- Fortsetzung Seite 2
+
+**Bitte wenden**
+
+**Fußnote:**
+- ING-DIBA AG, Theodor-Heuss-Allee 2, 60486 Frankfurt am Main
+- Vorstand: Dr. Claus-Dieter Hoffmann (Vorsitzender), Dr. Joachim von Schorlemer (stellv. Vorsitzender), Zejko Kaurin, Sigrid Kozmiensky, Daniel Liano Manibardo, Norman Tambach
+- Sitz: Frankfurt am Main, AG Frankfurt am Main, HRB 7727
+- Steuernummer: 047 220 28004, USt-IdNr.: DE 114 103 475
+- Internet: www.ing.de, E-Mail: Info@ing.de, BIC: INGDDEFFXXX
+- Mitglied im Einlagensicherungsfonds

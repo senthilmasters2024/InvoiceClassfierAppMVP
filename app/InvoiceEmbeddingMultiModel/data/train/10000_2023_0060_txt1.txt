@@ -1,0 +1,64 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Absender:**
+- Name: Oliver Kahle
+- Beruf: Kachelofenbaumeister, Fliesenlegermeister
+- Adresse: Oberbornstraße 11, 61381 Friedrichsdorf
+- Telefon: 06172-138312
+- Fax: 06172-917994
+- Website: www.ofenbau-kahle.de
+- Steuernummer: 003 83301216
+
+**Empfänger:**
+- Name: Herr und Frau Max und Maria Mustermann
+- Adresse: Mustergasse 99, 99999 Musterhausen
+
+**Rechnung:**
+- Rechnungsnummer: 63-23
+- Rechnungsdatum: 28.11.2023
+
+**Leistungen:**
+1. B.V. Ofenreinigung am 19.10.2023, Heizeinsatzwechsel am 8.11.23
+
+**Rechnungseinzelpositionen:**
+1. Arbeitszeit am 19.10.23 (2 Monteure à 62,00 €/Std.) 8.30-10.30 Uhr
+   - Zeit: 8.30-10.30 Uhr
+   - Betrag: 248,00 €
+2. Kleinmaterial / Staubsaugertüten / Abdeckmaterial
+   - Betrag: 46,00 €
+3. Anfahrt / Fahrkosten pauschal
+   - Betrag: 75,00 €
+
+4. Arbeitszeit am 8.11.23 (2 Monteure à 62,00 €/Std.) 9.00-14.00 Uhr
+   - Zeit: 9.00-14.00 Uhr
+   - Betrag: 620,00 €
+5. Brunner WF 25 mit Fronplatte 480x830 geliefert
+   - Betrag: 2576,00 €
+6. Altgerät Entsorgung
+   - Betrag: 245,00 €
+7. CB Kaltluftgitter 45/23 weiß geliefert
+   - Betrag: 95,40 €
+8. Kleinmaterial / Staubsaugertüten / Abdeckmaterial
+   - Betrag: 46,00 €
+9. Anfahrt / Fahrkosten pauschal
+   - Betrag: 75,00 €
+
+**Summe:**
+- 4026,40 €
+
+**Steuer:**
+- 19% MwSt.
+- Betrag: 765,02 €
+
+**Gesamtsumme:**
+- 4791,42 €
+
+**Bankverbindung:**
+- IBAN: DE58 4401 0046 0112 8154 63
+- BIC: PBNKDEFF
+- Postbank Dortmund
+- BLZ: 440 100 46
+- Kto: 11 28 15 48 3
+
+**Seitenzahlangabe:**
+- Nicht vorhanden

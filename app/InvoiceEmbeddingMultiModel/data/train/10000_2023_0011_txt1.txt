@@ -1,0 +1,22 @@
+Hier sind die extrahierten Daten aus dem Dokument:
+
+**Name:** Herrn Max Mustermann
+**Kontonummer:** 2058909001
+
+**Steuerbescheinigung über Ihre treuhänderischen Einlagen**
+
+- Höhe der Kapitalerträge (Zeile 7 Anlage KAP): 322,00 €
+- Höhe des nicht ausgeglichenen Verlustes ohne Verlust aus der Veräußerung von Aktien (Zeile 12 Anlage KAP): 0,00 €
+- Höhe des in Anspruch genommenen Sparer-Pauschbetrages (Zeile 16 oder 17 KAP): 0,00 €
+- Kapitalertragsteuer (Zeile 37 Anlage KAP): 80,50 €
+- Solidaritätszuschlag (Zeile 38 Anlage KAP): 4,42 €
+- Kirchensteuer zur Kapitalertragsteuer (Zeile 39 Anlage KAP): 0,00 €
+- Kirchensteuererhebende Religionsgemeinschaft: Keine Daten zur Religionsgemeinschaft
+- Summe der angerechneten ausländischen Steuer (Zeile 40 Anlage KAP): 0,00 €
+- Summe der anrechenbaren noch nicht angerechneten ausländischen Steuer (Zeile 41 Anlage KAP): 6,50 €
+
+**Hinweis:** Wir weisen Sie darauf hin, dass Sie bei negativem Ausweis verpflichtet sind, die hieraus resultierenden Erträge in Ihrer Einkommensteuererklärung – Zeile 19 der Anlage KAP – gemäß §32d Absatz 3 EstG anzugeben.
+
+**Kundenservice WeltSparen:** kundenservice@weltsparen.de
+
+**Seitenzahl:** 20

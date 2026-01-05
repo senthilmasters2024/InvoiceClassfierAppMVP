@@ -1,0 +1,28 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Allgemeine Informationen:**
+- Bank: Frankfurter Volksbank RHEIN/MAIN
+- Seite: 1 von 1
+- Erstellt am: 23.02.2024
+- Kundennummer: 1310460000
+- Adresse der Bank: Frankfurter Volksbank Rhein/Main eG, Börsenstraße 7-11, 60313 Frankfurt am Main, +49 (0)69 2172-0
+- Empfänger: Frau Maria Mustermann, Musterallee 1, 54321 Musterdorf
+
+**Steuerbescheinigung:**
+- Bescheinigung für alle Privatkonten und / oder -depots
+- Für: Frau Maria Mustermann
+
+**Angaben für das Kalenderjahr 2023:**
+
+1. **Höhe der Kapitalerträge**
+   - Nach Berücksichtigung der teilweisen Steuerfreistellung im Sinne des § 20 Abs. 1 Nr. 6 Satz 9 EStG (ohne Kapitalerträge aus Lebensversicherungen im Sinne des § 20 Abs. 1 Nr. 6 Satz 2 EStG)
+   - Zeile 7 Anlage KAP: 12,00 EUR / CT
+
+2. **Kapitalertragsteuer**
+   - Zeile 37 Anlage KAP: 3,00 EUR / CT
+
+3. **Solidaritätszuschlag**
+   - Zeile 38 Anlage KAP: 0,16 EUR / CT
+
+4. **Kirchensteuer zur Kapitalertragsteuer**
+   - Zeile 39 Anlage KAP: 0,00 EUR / CT

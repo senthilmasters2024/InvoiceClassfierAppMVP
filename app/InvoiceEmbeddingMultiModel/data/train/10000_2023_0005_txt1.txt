@@ -1,0 +1,21 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+1. Tabellenüberschriften:
+   - Position
+   - Menge
+   - Betrag (€)
+   - Abzugsfähige Handwerkerleistung (inkl. MwSt.) (€)
+
+2. Tabelleninhalte:
+   - + 19% MwSt.
+     - Betrag (€): 22,16
+     - Abzugsfähige Handwerkerleistung (inkl. MwSt.) (€): -
+   - Rechnungsendbetrag brutto
+     - Betrag (€): 138,79
+     - Abzugsfähige Handwerkerleistung (inkl. MwSt.) (€): 138,79
+
+3. Zusätzliche Informationen:
+   - Summe abzugsfähige Handwerkerleistung (inkl. MwSt.): 138,79 €
+   - Da in der Rechnung angegeben ist, dass keine Materialkosten enthalten sind, handelt es sich vollständig um steuerlich abziehbare Handwerkerleistungen. Falls weitere Details benötigt werden, lass es mich wissen!
+
+Es gibt keine Seitenzahlangabe im Bild.

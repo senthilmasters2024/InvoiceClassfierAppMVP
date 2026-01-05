@@ -1,0 +1,60 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+### Rechnungseinzelpositionen
+1. **Roilladen Entsorgung**
+   - 006.1, 1,00 Stück
+     - 13,00 EUR
+     - 13,00 EUR
+2. **Montage incl. Elektroarbeiten**
+   - 007.1, 1,00 Pauschal
+     - 250,00 EUR
+     - 250,00 EUR
+
+### Zusammenfassung
+- Netto-Summe: 903,44 EUR
+- Mehrwertsteuer 19,00 %: 171,65 EUR
+- End-Betrag: 1.075,09 EUR
+
+### Zahlungsinformation
+- Zahlung von 1.075,09 € bis zum 17.07.2023 ohne Abzug - Vielen Dank für Ihr Vertrauen
+
+### Im Dokumentbetrag enthalten
+- Anteilig Lohnkosten: 297,50 EUR brutto
+- Anteilig Materialkosten: 777,59 EUR brutto
+
+### Firmeninformation
+- **Rolladen Nett GmbH & Co. KG**
+  - Amtsgericht Offenbach HRA 40182
+  - Rolladen Nett Verwaltungs GmbH
+  - Amtsgericht Offenbach HRB 12415
+  - Geschäftsführer: Markus Lensdorf
+  - Steuer-Nr.: 044 361 60289
+  - Postfach 101655 - 63016 Offenbach am Main
+  - Telefon (069) 98 40 48-0
+  - Telefax (069) 83 36 05
+  - E-Mail: info@rolladen-nett.de
+  - Website: www.rolladen-nett.de
+
+### Hausanschrift
+- Waldstraße 77
+- 63071 Offenbach am Main
+
+### Zweigniederlassung
+- Tannenwaldallee 2
+- 61348 Bad Homburg
+- Telefon (06172) 48 31-33
+- Telefax (06172) 48 31-05
+
+### Bankinformationen
+- Postbank Frankfurt/Main
+  - IBAN: DE77 5001 0060 0108 4996 00
+  - SWIFT/BIC: PBNKDEFF
+- Städt. Sparkasse Offenbach am Main
+  - IBAN: DE59 5055 0020 0003 9046 01
+  - SWIFT/BIC: HELADEF1OFF
+
+### Datenschutzhinweis
+- Die Datenerhebung und Datenverarbeitung ist für die Durchführung des Vertrages erforderlich und beruht auf Artikel 6 abs. 1 b) DSGVO.
+
+### Seitenzahlangabe
+- Rechnung vom 03.07.2023, Nr. 23005375, Seite 2 von 2

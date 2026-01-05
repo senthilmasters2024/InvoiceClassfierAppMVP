@@ -1,0 +1,26 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+1. **Tabelle:**
+   - Bezeichnung: Summe der ggf. anrechenbaren fiktiven ausländischen Quellensteuer (nicht in den Zeilen 40 und 41 der Anlage KAP enthalten, Anrechnung an bestimmte Voraussetzungen gebunden) Zeile 42 Anlage KAP
+     - Wert: 0,00 EUR
+   - Bezeichnung: Kapitalerträge, die nicht der Kapitalertragsteuer unterliegen, aber einkommensteuerpflichtig sind
+     - Wert: 0,00 EUR
+
+2. **Text:**
+   - Mit dieser Jahressteuerbescheinigung fassen wir mehrere Kundennummern derselben Steuerperson innerhalb der Commerzbank zusammen. Das heißt, für Kundennummern mit gleichlautenden natürlichen Kontoinhabern erhalten Sie eine zusammengefasste Jahressteuerbescheinigung.
+   - Sollten Sie mehrere Kundennummern innerhalb der Commerzbank AG inklusive der comdirect und onvista unterhalten und Sie ggf. mehrere Jahressteuerbescheinigungen erhalten haben, stellen Sie bitte sicher, dass für Steuererklärungszwecke die Werte der Jahressteuerbescheinigungen in einer Summe zusammengefasst werden.
+   - Die Jahressteuerbescheinigung beinhaltet die folgenden Kundennummern:
+     - Kundennummer: [Zensiert]
+     - Kundennummer: [Zensiert]
+
+3. **Barcode:**
+   - 0026497
+   - 0003
+   - 0003
+   - 0000
+
+4. **Hinweis:**
+   - Dieses Schreiben wurde maschinell erstellt und ist nicht unterschrieben.
+
+5. **Seitenzahlangabe:**
+   - Die Seitenzahlangabe ist nicht vorhanden.

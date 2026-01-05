@@ -1,0 +1,48 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Kopfzeile:**
+- Firma: SM-Service GmbH
+- Adresse: Moselstraße 68 • 63452 Hanau
+- Dienstleistungen: Straßenreinigung, Winterdienst, Grünpflege, Objektservice
+- Datum: 30.09.2021
+
+**Empfänger:**
+- Name: Frau Maria Mustermann
+- Adresse: Musterallee 1 • 54321 Musterdorf
+
+**Rechnungsdetails:**
+- Rechnungsnummer: 2021-02426
+- Rechnungsdatum: 30.09.2021
+- Reinigungszeitraum: 01.11.2021 - 30.04.2022
+
+**Tabelle: Rechnungseinzelpositionen**
+1. Position: Winterdienst-Saison (1. Nov. - 30. Apr.)
+   - Menge: 71,25 m²
+   - Einheit: m²
+   - Preis: 6,89 €
+   - Betrag: 490,91 €
+
+**Maschinenräumung:**
+- Öffentliche Gehwege
+  - Schlehestraße: 19,50 m x 1,50 m = 29,25 m²
+  - Müllerweg: 28,00 m x 1,50 m = 42,00 m²
+
+**Zusammenfassung:**
+- Netto: 490,91 €
+- 19,0 % MwSt: 93,27 €
+- 19,0 % MwSt: 0,00 €
+- Gesamt: 584,18 €
+
+**Fußzeile:**
+- Telefon: TEL 06181.18716 • FAX 06181.187199 • kontakt@straßeinigung24.de
+- Bankverbindung:
+  - Frankfurter Volksbank eG • IBAN DE49 5019 0000 6401 1987 07 • BIC FFVBDEFF
+  - Sparkasse Oberhessen • IBAN DE89 5185 0079 0027 1865 99 • BIC HELADEF1FRI • USt-IdNr. DE113588516
+- Sitz der Gesellschaft: Hanau/M. • Amtsgericht Hanau HRB 2221 • Geschäftsführer Joachim Walter • Uwe Schumacher • Sascha Matter
+
+**Hinweis:**
+- Handwerksrechnung zahlbar nach Erhalt ohne Abzug. Vielen Dank für Ihren Auftrag.
+- Der Winterdienst (Lohnkosten, Anfahrt und Aufwand für Fahrzeuge / Maschinen sowie die darauf entfallende Umsatzsteuer) ist als Handwerkerleistung nach § 35 EStG zu 100 % steuerlich absetzbar.
+
+**Seitenzahlangabe:**
+- Nicht vorhanden

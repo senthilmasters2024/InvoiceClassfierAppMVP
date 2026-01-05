@@ -1,0 +1,28 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+1. **Firmenname**: W&E SONNENSCHUTZ + TECHNIK
+
+2. **Rechnungsdetails**:
+   - Netto-Summe: 398,66 EUR
+   - Mehrwertsteuer 19,00 %: 75,75 EUR
+   - End-Betrag: 474,41 EUR
+
+3. **Zahlungsbedingungen**:
+   - Nach Rechnungsdatum. Bis zum 28.11.2024 ohne Abzug.
+   - Die gelieferte Ware bleibt bis zur vollständigen Bezahlung unser Eigentum. Es gelten unsere AGB's.
+   - Aufbewahrungspflicht der Rechnung für Nicht-Unternehmer ist 2 Jahre gemäß UStG § 14b Abs.1.
+
+4. **Zahlungsanweisung**:
+   - Bitte zahlen Sie ausschließlich auf eine in dieser Rechnung genannte Bankverbindung!
+
+5. **Rechnungsdatum und Nummer**:
+   - Rechnung vom 21.11.2024, Nr. 22545060, Seite 2 von 2
+
+6. **Produkticons**:
+   - Das Dokument enthält mehrere Produkticons, die jedoch nicht näher beschrieben sind.
+
+Die Tabellen im Dokument sind wie folgt dargestellt:
+
+- Netto-Summe: 398,66 EUR
+- Mehrwertsteuer 19,00 %: 75,75 EUR
+- End-Betrag: 474,41 EUR

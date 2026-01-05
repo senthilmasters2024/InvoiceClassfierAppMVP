@@ -1,0 +1,77 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Kopfzeile:**
+- Firma: Allmeritter Heizung Sanitär e.K.
+- Adresse: Hanauer Straße 15, 63505 Langenseelbold
+- Telefon: 06184 / 3135
+- Fax: 06184 / 62558
+
+**Empfänger:**
+- Name: Herr und Frau Max und Maria Mustermann
+- Adresse: Mustergasse 99, 99999 Musterhausen
+
+**Rechnungsdetails:**
+- Uns. Zeich.: MG/All
+- Seite: 1
+- Rechnungsnummer: 23-1037
+- Datum: 31.12.2023
+
+**Rechnungseinzelpositionen:**
+1. **Position 001**
+   - Menge: 1,00 Stück
+   - Bezeichnung: Danfoss Stopfbuchse
+   - E-Preis: 16,00 €
+   - G-Preis: 16,00 €
+2. **Position 002**
+   - Menge: 1,00 Stück
+   - Bezeichnung: Danfoss Service Fühler 2950 RA/VL
+   - E-Preis: 36,50 €
+   - G-Preis: 36,50 €
+3. **Position 003**
+   - Menge: 1,00 Std.
+   - Bezeichnung: Kundendienstmonteur
+   - E-Preis: 72,00 €
+   - G-Preis: 72,00 €
+4. **Position 004**
+   - Menge: 1,00
+   - Bezeichnung: Ingemeinkosten & Fahrzeugpauschale für Fracht und Transport, Entsorgung, Hilfs-, Dicht- und Betriebsstoffe.
+   - E-Preis: 9,50 €
+   - G-Preis: 9,50 €
+
+**Zusammenfassung:**
+- Netto-Summe: 134,00 €
+- 19,00 % MwSt.: 25,46 €
+- Gesamt-Betrag: 159,46 €
+
+**Zahlungsbedingungen:**
+- Zahlbar bis 13.01.2024 mit 2% Skonto (3,19 €) = 156,27 €
+- Oder bis 23.01.2024 ohne Abzug
+
+**Weitere Informationen:**
+- Der Lohnanteil dieser Handwerkerrechnung beträgt inkl. Umsatzsteuer 85,68 €
+- Gemäß § 14 Abs. 4 Satz 1 Nr. 9 UstG. weisen wir darauf hin, dass Nichtunternehmer Rechnungen 2 Jahre lang aufbewahren müssen.
+- Eigentumsvorbehalt der gelieferten Ware bis zur vollständigen Bezahlung
+
+**Unterschrift:**
+- Datum: 04.01.24
+
+**Anschrift:**
+- Allmeritter Heizung Sanitär e.K.
+- Hanauer Straße 15 - 63505 Langenseelbold
+- Amtsgericht Hanau - HRA-Nr.: 92928
+- Inh. Mario Grancic
+- Steuernummer: 022 822 32249
+
+**Kommunikation:**
+- Telefon: (06184) 3135
+- Telefax: (06184) 62558
+- eMail: Info@Allmeritter-HS.de
+- Internet: http://www.Allmeritter-HS.de
+
+**Bankverbindungen:**
+- VR Bank Main-Kinzig-Büdingen eG
+  - IBAN: DE38 5066 1639 0207 5207 00
+  - BIC: GENODEF1LSR
+- Sparkasse Hanau
+  - IBAN: DE86 5065 0023 0000 1054 03
+  - BIC: HELADEF1HAN

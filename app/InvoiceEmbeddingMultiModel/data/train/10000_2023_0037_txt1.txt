@@ -1,0 +1,44 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Absender:**
+- Name: Dr. Winfried Weiler
+- Beruf: Augenarzt
+- Adresse: Kaiserstraße 29, 63065 Offenbach
+- Telefon: 069 - 88 07 50
+- Telefax: 069 - 82 57 22
+- Arzt-Nr.: 4004 663 00
+- IK: 205 303 860
+
+**Empfänger:**
+- Name: Frau Maria Mustermann
+- Adresse: Musterallee 1, 54321 Musterdorf
+
+**Datum und Ort:**
+- Offenbach, den 17.01.2023
+
+**Rechnungsdetails:**
+- Rechnungsnummer: 7 - 41625
+- Seite: 1
+
+**Diagnose:**
+- Vorsorgeuntersuchung
+
+**Leistungen:**
+1. Datum: 17.01.23
+   - Ziffer: 1
+   - Text: Beratung; auch telefonisch
+   - Punkte: 80
+   - Steig.: 3.500
+   - Betrag (€): 16.32
+2. Datum: 17.01.23
+   - Ziffer: 1256
+   - Text: Applanationstonometrie
+   - Punkte: 100
+   - Steig.: 2.347
+   - Betrag (€): 13.68
+
+**Zusammenfassung:**
+- Nettobetrag €: 0.00
+- Steuer €: 0.00
+- Rechnungsbetrag €: 30.00
+- Betrag bezahlt Barzahlung €: -30.00

@@ -1,0 +1,54 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Kontaktdaten:**
+- Leipziger Apotheke
+- Leipziger Str. 46, 60487 Frankfurt/W
+- Tel: 069775586
+- Fax: 069/7075823
+
+**Datum und Uhrzeit:**
+- 03.11.22 17:29:30
+- 03/04
+
+**Rechnungsdetails:**
+1. KR1 L THYROXIN 75 HENNING
+   - 02532741 TAB 100ST
+   - 1X 15.40 Zuz.(*) 5.00
+   - Eigenant. 0.56
+
+**Gesamtbetrag:**
+- Gesamt EUR 5.56
+
+**Zahlungsdetails:**
+- Gegeben Bar 20.00
+- Zurück 14.44
+
+**Steuerdetails:**
+- 19.0%
+  - Netto 0.47
+  - MwSt 0.09
+  - Brutto 0.56
+- Zuz.(*) 5.00
+
+**Hinweis:**
+- (*) Zuzahlungen ohne MwSt-Ausweisung
+
+**Technische Details:**
+- eAS-Serien-Nr.: 1077138027-DBK3
+- TSE-Start: 03.11.2022 17:29:19
+- TSE-Ende: 03.11.2022 17:29:55
+- TSE-Trans.-Nr.: 113955
+- TSE-Sig.-Zähler: 270828
+- TSE-Prüfwert: VqEV4t7ckBR3IrbLEetXhMKz ppQaCaZ0wmNj93Znc+j3CZFUUccYwFePEu2/DX oxQLLcWiFyOn4BxiCF4FFLuCsPR/CFNUHaaqX56 /Ix6SkAPG7Zo1CF2qQYbu06fsFw
+
+**Betreuung:**
+- Es betreute Sie Fr. Liu
+
+**Öffnungszeiten:**
+- Montag bis Freitag 8:15-19:00 Uhr
+- Samstag 8:30-15:00 Uhr
+
+**Abschluss:**
+- Vielen Dank
+- Auf Wiedersehen
+- Alle Produkte sind von Untausch ausgeschlossen

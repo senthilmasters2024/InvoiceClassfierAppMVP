@@ -1,0 +1,72 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Apothekeninformationen:**
+- Name: Main Apotheke
+- Apotheker: Naser Nuha
+- Telefon: 06108-73914
+- Fax: 990/54
+- Adresse: Hanauer Str. 15, 63165 Mühlheim/Main
+- E-Mail: info@mainapo.de
+- Website: www.main-apo-muehlheim.de
+
+**Kassenboninformationen:**
+- Kassenbon für Botendienst
+- Herr Max Mustermann
+- Musterstraße 1
+- 12345 Musterstadt
+- Datum und Uhrzeit: 13.01.2022 10:56:25
+- Kassen-ID: 06083-006
+- Bonnummer: 26717
+- Transaktion: 29045
+
+**Artikelpreise:**
+1. Privatrezept (1)
+   - IBUPROFEN STADA 800
+     - FTA 50St 1x
+     - Artikelpreis: 14,86 EUR
+     - Ihr Preis: 14,86 EUR
+     - Artikelnummer: 03470870
+   - KERRASOL WUNDSPRAY
+     - SPR 75ml 1x
+     - Artikelpreis: 11,60 EUR
+     - Ihr Preis: 11,60 EUR
+     - Artikelnummer: 11341106
+   - LEUKOSILK 5MX2.5CM
+     - PFL 1St 1x
+     - Artikelpreis: 5,30 EUR
+     - Ihr Preis: 5,30 EUR
+     - Artikelnummer: 00628225
+   - JODID 200
+     - TAB 100St 1x
+     - Artikelpreis: 6,75 EUR
+     - Ihr Preis: 6,75 EUR
+     - Artikelnummer: 03799133
+
+2. Handverkauf
+   - (Keine spezifischen Artikel aufgeführt)
+
+**Zahlungsinformationen:**
+- Endsumme: 38,51 EUR
+- Zu zahlen: 38,51 EUR
+- Bar: 38,51 EUR
+- Rückgeld: 0,00 EUR
+
+**Steuerinformationen:**
+- MwSt.-Satz: V 19,00%
+  - MwSt.: 6,15 EUR
+  - Netto: 32,36 EUR
+  - Brutto: 38,51 EUR
+- MwSt.-Satz: R 7,00%
+  - MwSt.: 0,00 EUR
+  - Netto: 0,00 EUR
+  - Brutto: 0,00 EUR
+
+**Weitere Informationen:**
+- Als PAYBACK Kunde halten Sie 24 Punkte erhalten
+- Ihre Zuzahlung für das laufende Jahr beträgt 0,00 Euro!
+- Es bedient Sie Frau Arenas
+- Wir danken für Ihren Besuch
+- Auf Wiedersehen
+
+**Steuernummer:** 4484663249
+**Umsatzsteuer-ID:** DE343428095

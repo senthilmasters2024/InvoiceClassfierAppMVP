@@ -1,0 +1,49 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Rechnungsinformationen:**
+- Rechnungsnummer: 315/2023
+- Datum: 29.8.2023
+- Objekt: OG, Küche für Muster1 / Sunk
+- Seitenzahl: 2
+
+**Rechnungseinzelpositionen:**
+1. **Vorbaurollladen / Fa. HEYDEBRECK mit 2-flg. rollgeformter Alu-Blende, in Farbe braun. Aluminiumrollladen in Farbe hellbeige. Bedienung über Mini-Schwenkwickler in weiss**
+   - DG/ B0ro + Schlafgimmer
+     - Pos. 1: 2 Stk. Elementgröße: 1840 x 1310mm
+       - EP: 395,00 €
+       - GP: 790,00 €
+   - DG/ Küche
+     - Pos. 2: 1 Stk. Elementgröße: 1200 x 1100mm
+       - EP: 225,00 €
+       - GP: 225,00 €
+   - DG/ Wohnzimmer
+     - Pos. 3: 1 Stk. Elementgröße: 850 x 1310mm
+       - EP: 240,00 €
+       - GP: 240,00 €
+     - Pos. 4: 1 Stk. Elementgröße: 850 x 2130mm
+       - EP: 330,00 €
+       - GP: 330,00 €
+   - Summe: 1.585,00 €
+   - 19 % MwSt.: 301,15 €
+   - Bruttosumme Material: 1.886,15 €
+
+2. **Anlieferung und Montage der Vorbaurollos inkl. Anfahrt**
+   - Pos. 5: 5 Stk.
+     - EP: 100,00 €
+     - GP: 500,00 €
+   - Montagetermin: 28.08.2023
+   - Summe: 500,00 €
+   - 19 % MwSt.: 95,00 €
+   - Bruttosumme Dienstleistung: 595,00 €
+
+**Firmeninformationen:**
+- MARIC BAUELEMENTE GmbH
+- Sitz Mömbris am Main
+- Amtsgericht-Registergericht
+- Offenbach am Main Hrb 51004
+- Geschäftsführer: Mile Maric
+- Bankverbindung
+  - Frankfurter Volksbank eG
+  - IBAN: DE90 5019 0000 4103 2002 17
+  - BIC: FFVBDEFF
+  - Ust-IdNr.: DE320426045

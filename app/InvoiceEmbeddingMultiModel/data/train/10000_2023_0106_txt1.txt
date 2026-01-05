@@ -1,0 +1,68 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Allgemeine Informationen:**
+- Absender:
+  - Firma: opta data Finance GmbH
+  - Adresse: Berthold-Beitz-Boulevard 461, 45141 Essen
+  - Telefon: 0201/890611-953
+  - Fax: 0201/3196-284
+  - E-Mail: patientenService.transport@opta-data-gruppe.de
+  - Servicezeiten: Mo. - Do. von 07:00 bis 17:00 Uhr und Fr. von 07:00 bis 15:30 Uhr
+  - USt-IdNr.: DE119652507
+  - Geschäftsführer: Andreas Fischer, Mark Steinbach
+  - Amtsgericht Essen B 1995
+
+- Empfänger:
+  - Name: Herr Max Mustermann
+  - Adresse: Musterstraße 1, 12345 Musterstadt
+
+- Rechnungsinformationen:
+  - Rechnungsnummer: 62085-129053
+  - Rechnungsdatum: 17.01.2022
+  - Eingangsnummer: 84417771
+  - Seite: 1 von 2
+
+- Auftraggeber:
+  - Firma: DRK RD Offenbach gGmbH Rettungsd. Offenbach-Land
+  - Adresse: Spessartring 24, 63071 Offenbach
+
+**Tabelleninformationen:**
+
+1. **Einsatzleistungen:**
+   - Spaltenüberschriften:
+     1. Bezeichnung
+     2. Anzahl
+     3. Einzelpreis (EUR)
+     4. Betrag MwSt (EUR)
+
+   - Einsatzdetails:
+     - Transport-Nr.: 00001971
+     - Einsatzdatum: 08.01.2022, 20:20-22:11
+     - Von: Wohnung des Patienten
+     - Nach: KH Sana Klinikum Offenbach / Starkenburgring 66, 63069 Offenbach
+
+   - Rechnungseinzelpositionen:
+     1. Notfallrettung
+        - Anzahl: 1,00
+        - Einzelpreis: 475,00 EUR
+        - Betrag MwSt: 475,00 EUR, 0%
+     2. Leitstellengebühr
+        - Anzahl: 1,00
+        - Einzelpreis: 62,23 EUR
+        - Betrag MwSt: 62,23 EUR, 0%
+
+   - Gesamtbetrag: 537,23 EUR
+
+**Zahlungsinformationen:**
+- Konto: UniCredit Bank - HypoVereinsbank
+- IBAN: DE35 3602 0186 0340 5681 76
+- Verwendungszweck: 62085-129053
+- Zahlungsfrist: 30 Tage nach Fälligkeit und Zugang
+
+**Weitere Informationen:**
+- Die Rechnung ist mit Zugang der Rechnung fällig.
+- Mahnverfahren: Gemäß §286 III BGB können Sie in Verzug geraten, wenn Sie den Rechnungsbetrag nicht innerhalb von 30 Tagen nach Fälligkeit und Zugang zahlen.
+- Transparenzpflichten: Angaben zur Erfüllung unserer Transparenzpflichten nach Art. 14 DSGVO finden Sie hier: https://www.opta-data.de/datenschutz
+
+**Mit freundlichen Grüßen:**
+opta data Finance GmbH

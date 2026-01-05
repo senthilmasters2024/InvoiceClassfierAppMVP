@@ -1,0 +1,82 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+1. **Tabelle mit Rechnungseinzelpositionen:**
+   - Spaltenüberschriften:
+     1. Position
+     2. Menge
+     3. Betrag (€)
+   - Einzelpositionen:
+     1. Vorbaurollladen / Fa. HEYDEBRECK
+        - Menge: 2 Stk.
+        - Betrag: 790,00 €
+     2. Aluminiumrollladen
+        - Menge: 2 Stk.
+        - Betrag: 225,00 €
+     3. Elementgröße: 850 x 1310 mm
+        - Menge: 1 Stk.
+        - Betrag: 240,00 €
+     4. Elementgröße: 850 x 2130 mm
+        - Menge: 1 Stk.
+        - Betrag: 330,00 €
+     5. Zwischensumme Material
+        - Betrag: 1.585,00 €
+     6. + 19% MwSt. auf Material
+        - Betrag: 301,15 €
+     7. Bruttosumme Material
+        - Betrag: 1.886,15 €
+     8. Anlieferung und Montage der Vorbaurollos inkl. Anfahrt
+        - Betrag: 500,00 €
+     9. + 19% MwSt. auf Dienstleistung
+        - Betrag: 95,00 €
+     10. Bruttosumme Dienstleistung
+        - Betrag: 595,00 €
+     11. Gesamtbetrag
+        - Betrag: 2.481,15 €
+
+2. **Erweiterte Tabelle mit steuerlicher Abziehbarkeit von Handwerkerleistungen:**
+   - Spaltenüberschriften:
+     1. Position
+     2. Menge
+     3. Betrag (€)
+     4. Abzugsfähige Handwerkerleistung (inkl. MwSt.) (€)
+   - Einzelpositionen:
+     1. Vorbaurollladen / Fa. HEYDEBRECK
+        - Menge: 2 Stk.
+        - Betrag: 790,00 €
+        - Abzugsfähige Handwerkerleistung: 0,00 €
+     2. Aluminiumrollladen
+        - Menge: 2 Stk.
+        - Betrag: 225,00 €
+        - Abzugsfähige Handwerkerleistung: 0,00 €
+     3. Elementgröße: 850 x 1310 mm
+        - Menge: 1 Stk.
+        - Betrag: 240,00 €
+        - Abzugsfähige Handwerkerleistung: 0,00 €
+     4. Elementgröße: 850 x 2130 mm
+        - Menge: 1 Stk.
+        - Betrag: 330,00 €
+        - Abzugsfähige Handwerkerleistung: 0,00 €
+     5. Zwischensumme Material
+        - Betrag: 1.585,00 €
+        - Abzugsfähige Handwerkerleistung: 0,00 €
+     6. + 19% MwSt. auf Material
+        - Betrag: 301,15 €
+        - Abzugsfähige Handwerkerleistung: 0,00 €
+     7. Bruttosumme Material
+        - Betrag: 1.886,15 €
+        - Abzugsfähige Handwerkerleistung: 0,00 €
+     8. Anlieferung und Montage der Vorbaurollos inkl. Anfahrt
+        - Betrag: 500,00 €
+        - Abzugsfähige Handwerkerleistung: 595,00 €
+     9. + 19% MwSt. auf Dienstleistung
+        - Betrag: 95,00 €
+     10. Bruttosumme Dienstleistung
+        - Betrag: 595,00 €
+     11. Gesamtbetrag
+        - Betrag: 2.481,15 €
+        - Abzugsfähige Handwerkerleistung: 595,00 €
+
+3. **Summe abzugsfähige Handwerkerleistung (inkl. MwSt.):**
+   - Betrag: 595,00 €
+
+Es gibt keine Seitenzahlangabe im Bild.

@@ -1,0 +1,44 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Allgemeine Informationen:**
+- Bon-ID: 06004201601226628192
+- Datum: 25.07.2023
+- Uhrzeit: 10:07:07
+- Filiale: OBI Heimwerkermarkt GmbH & Co. KG, Filiale Frankfurt-Sachsenhausen
+- Adresse: Morfelder Landstr. 129-131, 60598 Frankfurt-Sachsenhausen
+- Telefon: +49-69-660568-3
+- Telefax: +49-69-624670
+- E-Mail: frankfurt@obi.de
+- Öffnungszeit: Mo-Sa 09:00 bis 21:00 Uhr
+
+**Rechnungseinzelpositionen:**
+1. Artikelnummer: 5099383006438
+   - Bezeichnung: h&EI Electronics Rau
+   - Menge: 1 ST
+   - Preis pro Einheit: 21,99 €
+   - Gesamtpreis: 21,99 €
+
+**Zusammenfassung:**
+- Endsumme in €: 21,99 €
+- Die Endsumme enthält an MwSt:
+  - 19,00 % MwSt: 18,48 €
+  - 3,51 €
+
+**Steuerinformationen:**
+- USt-IdNr.: DE123711988
+- TSE-Signatur: Vgnr0MdL88buahkg2W98F3v1n1yqvE W4YfsXI2L3uxagrR5V+zkUnp6sV165ZIBdeZX3wPHRDE JudJa80fGGeTg540knOajAxKR/1ZiTZhJZJBS6ExFT45 joMutb3238
+- TSE-Transaktion: 413466
+- TSE-Start: 2023-07-25 09:07:43
+- TSE-Stop: 2023-07-25 09:07:44
+- TSE-Seriennummer: b37902071a978013c2fef6a48 bc64a1f028263ca9d5db3653efb7166d5c5
+- TSE-Signaturzähler: 919945
+
+**Zusätzliche Informationen:**
+- Vielen Dank für Ihren Einkauf
+- Umtausch original verpackter Ware mit Kassenbon innerhalb von 3 Monaten. Kein Umtausch von Lebensmitteln.
+- Leistungsbeschreibungen für Bauprodukte erhalten Sie am Service Center
+- Jetzt die heyOBI App herunterladen und Vorteile sichern. Mehr Infos unter www.obi.de
+- Auf Wiedersehen in Ihrem OBI Markt!
+
+**Seitenzahlangabe:**
+- Seite 1 von 1

@@ -1,0 +1,91 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Seitenzahlangabe:**
+- Seite 1 von 2
+
+**Absender:**
+- Elektro Adam Mühlheim
+- Riedel & Müller GbR
+- Mühlstraße 34
+- 63165 Mühlheim
+- E-Mail: info@elektro-adam.de
+- Telefon: 06108/72689
+- Telefax: 06108/74326
+- Bankverbindung:
+  - Frankfurter Volksbank
+  - BIC: FFVBDEFF
+  - IBAN: DE57 5019 0000 4103 2003 72
+- ST. Nr. 35 315 00 449
+- USt.-IdNr. DE283914366
+
+**Empfänger:**
+- Frau Maria Mustermann
+- Musterallee 1
+- 54321 Musterdorf
+
+**Rechnungsdetails:**
+- Rechnung Nr.: 5638
+- Datum: 31.01.2023
+- Betr.: Elektroarbeiten vom 31.01.2023
+- Sprechanlage erneuert
+
+**Tabelle:**
+
+1. **Position:**
+   - 1
+     - Menge Einheit: 02:00 Std.
+     - Beschreibung: Zeilochn Fachmonteur
+     - Einzelpreis: 63,00 €
+     - Gesamtpreis: 128,00 €
+   - 2
+     - Menge Einheit: 1,00 psch
+     - Beschreibung: Fahrtkostenpauschale
+     - Einzelpreis: 5,00 €
+     - Gesamtpreis: 5,00 €
+   - 3
+     - Menge Einheit: 1,00 Stück
+     - Beschreibung: SIEDLE BNG 650-0 DE Bus-Netzgerät
+     - Einzelpreis: 291,00 €
+     - Gesamtpreis: 291,00 €
+   - 4
+     - Menge Einheit: 1,00 Stück
+     - Beschreibung: SIEDLE BTLM 650-04 DG BUS-Türlautsprecher-Modul
+     - Einzelpreis: 294,00 €
+     - Gesamtpreis: 294,00 €
+   - 5
+     - Menge Einheit: 1,00 Stück
+     - Beschreibung: SIEDLE BTM 650-01 DG BUS-Tasten-Modul
+     - Einzelpreis: 148,00 €
+     - Gesamtpreis: 148,00 €
+   - 6
+     - Menge Einheit: 1,00 Stück
+     - Beschreibung: SIEDLE AIB 150-01 Innenstation Siedle Basic
+     - Einzelpreis: 85,00 €
+     - Gesamtpreis: 85,00 €
+   - 7
+     - Menge Einheit: 1,00 Stück
+     - Beschreibung: SIEDLE VA/GU 512-0 VARIO-ADAPTER
+     - Einzelpreis: 81,00 €
+     - Gesamtpreis: 81,00 €
+   - 8
+     - Menge Einheit: 1,00 Stück
+     - Beschreibung: SIEDLE MR 611-2/1-0 MONTAGERAHMEN
+     - Einzelpreis: 78,00 €
+     - Gesamtpreis: 78,00 €
+   - 9
+     - Menge Einheit: 1,00 Stück
+     - Beschreibung: SIEDLE KR 611-2/1-0 DG Kombirahmen
+     - Einzelpreis: 100,00 €
+     - Gesamtpreis: 100,00 €
+   - 10
+     - Menge Einheit: 0,50 m
+     - Beschreibung: ELMAT YR 8X0,8 Klingelleitung ws R100m
+     - Einzelpreis: 1.441 €
+     - Gesamtpreis: 0,72 €
+   - 11
+     - Menge Einheit: 1,00 psch
+     - Beschreibung: Kleinmaterial
+     - Einzelpreis: 4,80 €
+     - Gesamtpreis: 4,80 €
+
+- Nettosumme: 1.213,52 €

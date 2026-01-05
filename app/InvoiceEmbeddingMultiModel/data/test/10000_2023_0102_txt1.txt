@@ -1,0 +1,45 @@
+Hier sind die extrahierten Daten aus dem Dokument:
+
+**Kontaktdaten:**
+- Frankfurter Rotkreuz-Kliniken
+- Scheffelstr. 2-14 · 60318 Frankfurt am Main
+- Tel: 069 4033-240 / -473 / -478
+- Fax: 069 4033-406
+- E-Mail: leistungsabrechnung@rotkreuzkliniken.de
+
+**Empfänger:**
+- Herr Max Mustermann
+- Musterstraße 1
+- 12345 Musterstadt
+
+**Rechnungsdaten:**
+- Rechnungsnummer: 10494202
+- R-Datum: 22.02.2022
+- Rechnungsdatum: 22.02.2022
+- Aufnahmezahl: 12201844
+- IK-Nummer Krankenhaus: 260610199
+
+**Aufenthalt:**
+- Aufnahmedatum: 02.02.2022
+- Entlassdatum: 07.02.2022
+- Verweildauer: 6 Tage
+
+**Diagnosen und Prozeduren:**
+- Hauptdiagnose: N40
+- Durchgeführte Prozeduren: 5-570.0, 5-601.0, 8-132.3
+- Nebendiagnosen: N40, Z29.21, R39.1, R31, R33, Z45.6
+
+**Leistungen:**
+1. Zuschlag 1-Bettzimmer mit Bad
+   - Tarif: 3 (39)
+   - Multiplikator: 5
+   - Einheit/EUR: 49,26
+   - Gesamt/EUR: 246,30
+   - Datum: 02.02.22 - 06.02.22
+   - 49,26 EUR pro Tag
+
+**Summe:**
+- Zwischensumme: 246,30 EUR
+
+**Seitenzahlangabe:**
+- Seite 1

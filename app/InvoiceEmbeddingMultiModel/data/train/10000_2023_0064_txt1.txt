@@ -1,0 +1,71 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Kopfzeile:**
+- Firma: Dehner
+- Adresse: 63128 Dietzenbach, Albert-Einstein-Str. 1
+- Öffnungszeiten: dehner.de
+- Vorkasse Auftrag: 219.98 €
+- Auftrags-Nr: 73949043
+
+**Rechnungseinzelpositionen:**
+1. 1 x Active O2: 1.99 €
+2. 1 x Pfand: 0.25 €
+3. 1 x Natura Vogelbad Campo: 24.99 €
+4. 1 x Natura Erdnusskerne: 17.99 €
+5. 1 x Dehner Marienkäferhaus Lady: 12.99 €
+6. 1 x Natura Streufutter: 12.99 €
+7. 1 x Wildlife Insektenhot: 29.99 €
+
+**Summe:** 321.17 €
+
+**Girocard:** 321.17 €
+
+**Steuerbescheinigung:**
+1. UST 0:
+   - Netto: 219.98 €
+   - Steuer: -
+   - Brutto: 219.98 €
+2. UST 1 = 7.00 %:
+   - Netto: 28.95 €
+   - Steuer: 2.03 €
+   - Brutto: 30.98 €
+3. UST 2 = 19.00 %:
+   - Netto: 59.00 €
+   - Steuer: 11.21 €
+   - Brutto: 70.21 €
+
+**Summe:**
+- Netto: 307.93 €
+- Steuer: 13.24 €
+- Brutto: 321.17 €
+
+**Anzahl Artikel:** 7
+
+**Payback Informationen:**
+- Payback Mitgliedsnummer: 240******033
+- Reguläre Punkte: 50
+
+**Transaktionsinformationen:**
+- TSE Transaktionsnummer: 87497
+- Seriennummer Kasse: ers-85-1-bh71
+- Prüfwert: Ezr6h1H31Jg8QDbpneaSCW88.JqpTxq0Ybx2DriEms0fUAVsmIXtvHt9pmY/UEt5+ConkMZ29y9CafkPW1X0PLs21hjW0KLDjpkBEYKQgsYfWuFSYM3k4BMJpx2/d0GY
+- Signaturzähler: 188759
+- Startzeit: 2024-09-17T13:01:39Z
+- Endezeit: 2024-09-17T13:02:26Z
+
+**QR-Code:** 2094261000850012911
+
+**Kasse/Bon:**
+- Kasse/Nr: 1 / 2911
+- Datum/Uhrzeit: 17.09.24 15:01
+- Kassierer: 2222
+
+**Fußzeile:**
+- Vielen Dank für Ihren Einkauf.
+- Dehner Gartencenter GmbH & Co. KG
+- DE 308 158 430
+- Das Leistungsdatum entspricht dem Rechnungsdatum.
+
+**QR-Codes:** (2 QR-Codes am Ende des Dokuments)
+
+**Seitenzahlangabe:** Nicht vorhanden

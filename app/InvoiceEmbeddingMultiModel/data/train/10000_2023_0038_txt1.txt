@@ -1,0 +1,54 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Absender:**
+- Anita Sommer
+- FÄ für Gynäkologie und Geburtshilfe
+- Offenbacher Landstr. 299
+- 60599 Frankfurt
+- Tel. 069/65 48 66
+- Fax. 069/65 76 07
+
+**Empfänger:**
+- Frau Maria Mustermann
+- Musterallee 1
+- 54321 Musterdorf
+
+**Rechnungsdetails:**
+- Rechnungsnummer: 30341
+- Rechnungsdatum: 13.06.2023
+- Diagnose(n): 13.06.23 Ca.-Vorsorge
+
+**Leistungen:**
+1. Ultraschalluntersuchung eines Organs (Uterus)
+   - Datum: 13.06.23
+   - Position: 410
+   - Wert: 11,66
+   - Faktor: 1,400
+   - Betrag: 16,32
+2. Ultraschalluntersuchung von bis zu 3 weiteren Organen im Anschluß Nrn 410 - 418 (Blase, Gefäße, re. Adnexbereich, li. Adnexbereich)
+   - Datum: 13.06.23
+   - Position: 420
+   - Wert: 4,66
+   - Faktor: 1,300
+   - Betrag: 18,18
+3. Zuschlag zu den sonographischen Leistungen bei transkavitärer Untersuchung
+   - Datum: 13.06.23
+   - Position: 403
+   - Wert: 8,74
+   - Faktor: 1,400
+   - Betrag: 12,24
+
+**Gesamtbetrag:**
+- zu zahlender Betrag: EUR 46,74
+
+**Bezahlung:**
+- BEZAHLT am 13.06.2023
+
+**Bankverbindung:**
+- Praxis Anita Sommer
+- APO-Bank Frankfurt (BIC DAAEDEDXXX)
+- IBAN: DE64 300 606 01020 3280 160
+- (umsatzsteuerbefreit nach §4 Nr. 14 UStG)
+
+**Seitenzahlangabe:**
+- Keine Seitenzahlangabe im Bild.

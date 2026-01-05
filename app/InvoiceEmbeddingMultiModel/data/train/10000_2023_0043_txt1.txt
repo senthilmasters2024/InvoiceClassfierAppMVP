@@ -1,0 +1,72 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Kontaktdaten:**
+- Blaseks Brillenladen
+- Inh. me Bernd Blasek
+- Bahnhofstraße 29
+- 63538 Großkrotzenburg
+- Telefon 06186-8953
+- Telefax 06186-8954
+- blasek.brillenladen@t-online.de
+- www.blaseks-brillenladen.de
+
+**Empfänger:**
+- Frau Maria Mustermann
+- Musterallee 1
+- 54321 Musterdorf
+
+**Datum und Ort:**
+- Großkrotzenburg, 22. Mai 2024
+
+**Auftragsnummer:**
+- B 48580
+
+**Seitenzahl:**
+- Seite 1 von 1
+
+**Kostenvorschlag Fern-Brille:**
+
+1. **Fassung**
+   - Fassung Luxottica Ray Ban
+   - 145,00 EUR
+
+2. **Brillenglas rechts Einstärken - Fern Kunststoff**
+   - Sph +8,00 Cyl -2,75 Ach 8°
+   - synchrony ES AS 1.67 Photo Grau, Ø 65
+   - Oberfläche HMC
+   - 145,00 EUR
+   - 36,22 KK
+
+3. **Tönung**
+   - 0,00 EUR
+   - 11,78 KK
+
+4. **Brillenglas links Einstärken - Fern Kunststoff**
+   - Sph +0,50 Cyl -2,50 Ach 9°
+   - synchrony ES AS 1.67 Photo Grau, Ø 65
+   - Oberfläche HMC
+   - 145,00 EUR
+   - 36,22 KK
+
+5. **Tönung**
+   - 0,00 EUR
+   - 11,78 KK
+
+**Summe:**
+- 503,00 EUR
+
+**Krankenkassenanteil:**
+- 96,00 EUR
+
+**Endbetrag:**
+- 407,00 EUR
+
+**Weitere Informationen:**
+- Augenprüfung: 18.05.2024 Herr Bernd Blasek
+- Wir hoffen, dass Ihnen unser Angebot zusagt!
+- Sie wurden von Frau Jessica Preuß beraten.
+
+**Bankverbindung:**
+- Sparkasse Hanau
+- IBAN: DE05 5065 0023 0038 0004 93
+- BIC: HELADEF1HAN

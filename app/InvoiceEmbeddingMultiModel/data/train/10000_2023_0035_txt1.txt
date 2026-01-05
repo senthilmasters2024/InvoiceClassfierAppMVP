@@ -1,0 +1,49 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Apothekeninformationen:**
+- Name: Main Apotheke
+- Apotheker: Naser Nuha
+- Telefon: 06108-73914
+- Fax: 990754
+- Adresse: Hanauer Str 15, 63165 Mühlheim/Main
+- E-Mail: info@mainapo.de
+- Website: www.main-apo-muehlheim.de
+
+**Kassenbon:**
+- Kassenbon-Nummer: A860775
+- Kassen-ID: C3-K3
+- Datum und Uhrzeit: 22.10.2022 09:33:47
+
+**Artikel:**
+1. IBUFLAM 800MG RETARDTABL
+   - RET 50St 1x
+   - Artikelpreis: 18,28 €
+   - Ihr Preis: 5,00 €
+   - Artikelnummer: 07520613
+
+**Zahlungsinformationen:**
+- Endsumme: 5,00 €
+- Zu zahlen: 5,00 €
+- Bar: 5,00 €
+- Rückgeld: 0,00 €
+
+**Steuerinformationen:**
+- Steuernummer: 4484863249
+- Umsatzsteuer-ID: DE343428095
+- Ihre Zuzahlung für das laufende Jahr beträgt: 55,00 Euro
+
+**Transaktionsinformationen:**
+- Kassen-ID: 06083-006
+- Bonnummer: 41760
+- Transaktion: 76178
+- Start: 2022-10-22T07:32:12.000z
+- Ende: 2022-10-22T07:34:26.000z
+- Serien-Nr: ZinXiSvUriCGgxY18Xc9+tg3 6ADMMUD6a8XRw56imo= 207121
+
+**Signatur:**
+- Sign. Zaehler: dopkEiaxnpb9ng2o/Wz9nqtbA NFhSYGDPjX+jXlwCRL5qQrz7m 7j2LOMO6imSOtMMm2nsHuK8Ti HVUyRBkKvbClB3NyZ6Gj4Tw ihk70vhm935sFuZEHBrn+NVQLr jws
+
+**Weitere Informationen:**
+- Es beriet Sie Herr Dr. Michel
+- Wir danken für Ihren Besuch
+- Auf Wiedersehen

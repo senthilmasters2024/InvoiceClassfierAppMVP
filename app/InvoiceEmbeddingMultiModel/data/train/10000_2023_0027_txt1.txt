@@ -1,0 +1,61 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Rechnungsinformationen:**
+- Rechnungsnummer: 130/2023
+- Kundennummer: 126107
+- Projektnummer: 230106
+
+**Firmeninformationen:**
+- Firma: WALTER BAUER GmbH
+- Beschreibung: BAUDERORATION WALTER BAUER
+
+**Tabelleninformationen:**
+
+1. **Tabelle mit Rechnungseinzelpositionen:**
+   1. **Spaltenüberschriften:**
+      1. Pos
+      2. Menge Einh.
+      3. Leistung / Material
+      4. EP [EUR]
+      5. GP [EUR]
+   2. **Einzelpositionen:**
+      1. **Beschichtung Holzflächen Giebelseite**
+         - Vorhandene Beschichtung auf Tragfähigkeit prüfen.
+         - Untergrund reinigen, anschleifen und Lasur in zwei Arbeitsgängen aufbringen.
+         - Farbton: Palisander
+         - Die Bearbeitung der Holzfenster ist nicht Bestandteil des Angebotes.
+      2. **1.5**
+         - nicht ausgeführt
+         - **Taubenabwehr**
+           - Spikes für Taubenabwehr liefern und auf den 3 Längsbalken montieren.
+           - Für vorbeschriebene Leistungen schätzen wir unverbindlich einen Aufwand von
+             - Facharbeiterstunde: 1,00 Std. - 52,20 EUR
+      3. **Summe Malerarbeiten**
+         - 3.830,00 EUR
+
+2. **Tabelle mit Bedarfs- und Wahlpositionen:**
+   1. **Spaltenüberschriften:**
+      1. Titel
+      2. Menge Einh.
+      3. Leistung / Material
+      4. EP [EUR]
+      5. GP [EUR]
+   2. **Einzelpositionen:**
+      1. **2.1**
+         - 0,00 Stck
+         - nicht ausgeführt
+         - **Baustellen WC liefern und vorhalten**
+           - Liefern und vorhalten einer Baustellentoilette (sofern bauseits keine Toilette zur Verfügung steht)
+           - Grundstandzeit 4 Wochen
+           - 120,00 EUR (0,00 EUR)
+      2. **2.2**
+         - nicht ausgeführt
+         - **Facharbeiterstunde**
+           - Für unvorhergesehene Arbeiten, die nicht in diesem Angebot enthalten sind und nur auf besondere Anweisung und gegen Nachweis zur Ausführung gelangen, berechnen wir für eine Facharbeiterstunde (einschließlich Rüst- und Fahrzeit)
+             - Facharbeiterstunde: 1,00 Std. - 52,20 EUR
+             - Materialkosten anteilig: 20,00 % - 10,44 EUR
+      3. **Summe Bedarfs- und Wahlpositionen**
+         - 0,00 EUR
+
+**Seitenzahlangabe:**
+- Seite 2

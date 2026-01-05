@@ -1,0 +1,60 @@
+Hier sind die extrahierten Daten aus dem Dokumentbild:
+
+**Absender:**
+- Herrn
+- Max Mustermann
+- Musterstraße 1
+- 12345 Musterstadt
+
+**Firma:**
+- Petri Heizung · Sanitär
+- Heizungs- und Sanitärinstallation
+- Gas- und Ölbeheizung · Brennwerttechnik
+- Regenerative Energiesysteme · Wartung
+- Planung & Beratung · Notdienst
+
+**Rechnungsdetails:**
+- Nummer: 231449
+- Belegdatum: 02.08.2023
+- Kunden-Nr.: (nicht angegeben)
+- Bearbeiter: Liesa Klein
+
+**Rechnungstext:**
+- Vielen Dank für Ihren Auftrag.
+- Für die geleisteten Arbeiten erlauben wir uns nachfolgend zu berechnen:
+
+**Tabelle der Rechnungseinzelpositionen:**
+1. **Service-Wartung-Hebeanlage**
+   - Menge: 1,00 psch.
+   - Einzelpreis: 95,00 EUR
+   - Gesamtpreis: 95,00 EUR
+
+**Zusammenfassung:**
+- Summe Netto EUR: 95,00
+- 19,00 % MwSt. EUR: 18,05
+- Summe Brutto EUR: 113,05
+
+**Absetzbarer Anteil nach §35a EStG (inkl. MwSt):** 113,05 €
+
+**Zahlungsbedingungen:**
+- Zahlen Sie den o.g. Betrag bis zum 22.08.2023.
+- Unter Abzug von 2,00% (113,05) bis zum 09.08.2023.
+
+**Firmenkontaktdaten:**
+- Petri Heizung & Sanitär GmbH
+- Geschäftsführer Oliver Petri
+- Zeppelinring 31
+- 63165 Mühlheim
+- Telefon: 06108/8256600
+- Fax: 06108/8256601
+- E-Mail: info@PetriGmbH.de
+- Web: www.PetriGmbH.de
+- Commerzbank
+- IBAN: DE42505400280427838800
+- BIC: COBADEFFXXX
+- HRB-Nr.: 46786
+- Amtsgericht: Offenbach am Main
+- USt-IdNr.: DE287271319
+
+**Seitenzahlangabe:**
+- Seite 1 von 1
